@@ -1,0 +1,558 @@
+{
+  "id": "e6",
+  "title": "STO Engine Competency 6",
+  "source": "University of Cebu-METC - Engine",
+  "questionCount": 50,
+  "questions": [
+    {
+      "id": "e6-q01",
+      "question": "Electric propulsion coupling excitation is reduced at slow speed to ________ .",
+      "options": {
+        "A": "prevent coupling overheating",
+        "B": "increase speed control",
+        "C": "increase shaft torque",
+        "D": "prevent coupling slippage"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e6-q02",
+      "question": "An electric tachometer receives the engine speed signal from a_______",
+      "options": {
+        "A": "small generator mounted on the engine",
+        "B": "bimetallic sensing device",
+        "C": "stroboscopic sensing device",
+        "D": "vibrating reed meter generating a voltage proportionate to engine speed"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e6-q03",
+      "question": "Moisture as a result of condensation occurring inside of the cargo winch master switches, can be reduced by______ .",
+      "options": {
+        "A": "using strip heaters inside the switch box",
+        "B": "installing a light bulb in the pedestal stand",
+        "C": "coating the switch box internals with epoxy sealer",
+        "D": "venting the switch box regularly"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e6-q04",
+      "question": "Which of the following conditions will occur if the solenoid coil burns on a cargo winch with an electrical brake?",
+      "options": {
+        "A": "The brake will be set by spring force.",
+        "B": "The motor will overspeed and burn up.",
+        "C": "The load suspended from the cargo boom will fall.",
+        "D": "Nothing will happen; the winch will continue to operate as usual."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e6-q05",
+      "question": "The output voltage of a 440 volt, 60 hertz, AC generator is controlled by the____ .",
+      "options": {
+        "A": "exciter output voltage",
+        "B": "prime mover speed",
+        "C": "load on the alternator",
+        "D": "number of poles"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e6-q06",
+      "question": "Which of the following statements represents an application of a silicon controlled rectifier?",
+      "options": {
+        "A": "To provide DC power for a main propulsion motor.",
+        "B": "For use as a voltage reference diode.",
+        "C": "For sensing flame in an automated burner.",
+        "D": "To eliminate power supply hum."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e6-q07",
+      "question": "Autotransformer starters or compensators are sometimes used with polyphase induction motors to_______ .",
+      "options": {
+        "A": "reduce the voltage applied to the motor during the starting period",
+        "B": "increase the voltage for \"across‐the‐line starting\"",
+        "C": "provide a backup means of voltage regulation for emergency starting",
+        "D": "allow the voltage to be either stepped up or down, depending on the application, to ensure full torque"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e6-q08",
+      "question": "Which of the listed devices is used to measure pressure and convert it to an electrical signal?",
+      "options": {
+        "A": "Transducer",
+        "B": "Reducer",
+        "C": "Transformer",
+        "D": "Rectifier"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e6-q09",
+      "question": "The frequency output of an operating alternator is controlled by the________.",
+      "options": {
+        "A": "relative speed of the rotor poles",
+        "B": "number of turns of wire in the armature coil",
+        "C": "strength of the magnets used",
+        "D": "output voltage"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e6-q10",
+      "question": "Line losses in a distribution circuit are kept to a minimum by _____.",
+      "options": {
+        "A": "using higher voltage and lower current",
+        "B": "adding rubber insulation conductors to the circuit",
+        "C": "using higher current and lower voltage",
+        "D": "increasing the number of thermal relays in the circuit"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e6-q11",
+      "question": "A change in field excitation of an alternator operating in parallel will cause change in its _____.",
+      "options": {
+        "A": "reactive power",
+        "B": "alternator frequency",
+        "C": "phase sequence",
+        "D": "active power"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e6-q12",
+      "question": "Which of the following statements describes the significance of ambient temperature in relation to the service life of electronic components?",
+      "options": {
+        "A": "Increased ambient temperature decreases the service life of electronic components.",
+        "B": "Ambient temperature should be as high as possible to drive off moisture.",
+        "C": "Ambient temperature is not significant as long as the relative humidity is kept low.",
+        "D": "A reduced ambient temperature causes a corresponding reduced service life."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e6-q13",
+      "question": "Two AC generators of the same capacity are operating in parallel. One with zero speed droop setting and the other with a 5% speed droop. If its capacity is not exceeded, the unit whose governor has a zero speed droop setting will ____.",
+      "options": {
+        "A": "maintain the frequency of the system",
+        "B": "assume the smaller share of the load",
+        "C": "have poor sensitivity characteristics",
+        "D": "have poor response"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e6-q14",
+      "question": "An adjustable resistor, whose resistance can be changed without opening the circuit in which it is connected, is called a ____.",
+      "options": {
+        "A": "rheostat",
+        "B": "bleeder resistor",
+        "C": "bridge",
+        "D": "variable shunt strip"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e6-q15",
+      "question": "Which of the listed conditions describes the effect on intrinsic semiconductor operation as a result of a temperature increase?",
+      "options": {
+        "A": "Conductivity will increase",
+        "B": "Capacitive reactance will decrease",
+        "C": "Inductive reactance will decrease",
+        "D": "Resistivity will increase"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e6-q16",
+      "question": "As an armature revolves within a magnetic field, friction is developed between the rotated magnetized particles as they pass though each magnetization cycle. This results in ____.",
+      "options": {
+        "A": "hysteresis loss",
+        "B": "copper loss",
+        "C": "eddy‐current loss",
+        "D": "capacitive reaction"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e6-q17",
+      "question": "A device used in an electrical circuit to change alternating current to direct current, is known as a______.",
+      "options": {
+        "A": "rectifier",
+        "B": "current transformer",
+        "C": "condenser",
+        "D": "shunt"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e6-q18",
+      "question": "A silicon controlled rectifier (SCR) is a solid state device used to change_______.",
+      "options": {
+        "A": "AC to DC and control relatively high load current",
+        "B": "DC to AC and control relatively low load current",
+        "C": "DC to AC and control relatively high load current",
+        "D": "AC to DC and control relatively low load current"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e6-q19",
+      "question": "Which of the following actions must be carried out prior to closing the alternator circuit breaker?",
+      "options": {
+        "A": "Increase the alternator voltage",
+        "B": "Decrease the line voltage",
+        "C": "increase the line voltage",
+        "D": "Decrease the line frequency"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e6-q20",
+      "question": "The arc resulting from the tripping of a circuit breaker is prevented from damaging the contacts by _____.",
+      "options": {
+        "A": "directing the arc into an arc chute",
+        "B": "designing the contacts to open slowly",
+        "C": "an inverse timed thermal trip for short circuit currents",
+        "D": "instantaneous magnetic trip for over load currents"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e6-q21",
+      "question": "Which of the following represents a characteristic of an ungrounded electrical distribution system?",
+      "options": {
+        "A": "Accidental contact between one line and ground does not cause an outage",
+        "B": "Double ground faults on different phases will not cause an outage",
+        "C": "Ground detection systems are unnecessary",
+        "D": "Accidental contact between one line and ground will always cause an outage"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e6-q22",
+      "question": "When two generators are operating in parallel, what will first occur if the engine driving generator #1 suddenly loses power?",
+      "options": {
+        "A": "Generator #2 will motorize",
+        "B": "Generator #1 circuit breaker will trip on overload",
+        "C": "Generator #1 circuit breaker will trip on reverse power",
+        "D": "Generator #2 engine will automatically shut down"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e6-q23",
+      "question": "Regarding and AC generator connected to the main electrical bus; as the electric load and power factor vary, a corresponding change is reflected in the generator armature reaction. These changes in armature reaction are compensated for by the ____.",
+      "options": {
+        "A": "voltage regulator",
+        "B": "governor speed droop setting",
+        "C": "balance coil",
+        "D": "phase‐balance relay"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e6-q24",
+      "question": "For practical purposes, in a simple series circuit employing two resistors, a drop of one half the source voltage will occur across one resistor if it has _____.",
+      "options": {
+        "A": "a resistance equal to the other",
+        "B": "half the resistance value of the other resistor",
+        "C": "at least ten times the resistance of the other",
+        "D": "a partial short circuit"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e6-q25",
+      "question": "The mandatory operating characteristic of a pure amplifiers the______. I. form of the input and output energy must be the same II. ratio of the output change to input change must be a value greater than 1(one)",
+      "options": {
+        "A": "I only",
+        "B": "II only",
+        "C": "Both I and II",
+        "D": "Neither I nor II"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e6-q26",
+      "question": "An alternator is being paralleled with one on the line. At the INSTANT the circuit breaker is closed, the frequency of the incoming alternator will normally ____.",
+      "options": {
+        "A": "decrease",
+        "B": "increase",
+        "C": "not change",
+        "D": "be exactly 60 hertz"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e6-q27",
+      "question": "As load is added to an AC generator provided with constant field excitation, the prime mover slows down with the effect of ___.",
+      "options": {
+        "A": "lowering frequency and lowering generated voltage",
+        "B": "Increasing frequency and increasing generated voltage",
+        "C": "Increasing frequency and lowering generated voltage",
+        "D": "lowering frequency and increasing generated voltage"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e6-q28",
+      "question": "The existing resistance of conductor is dependent upon its length, cross‐sectional area ____.",
+      "options": {
+        "A": "material and temperature",
+        "B": "inductive reactance and insulation",
+        "C": "material and insulation",
+        "D": "capacitive and reactance and material"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e6-q29",
+      "question": "Although saturable reactors are extremely useful in some applications, their gain is low because of _____.",
+      "options": {
+        "A": "core hysteresis losses",
+        "B": "inductive resistance in the control winding",
+        "C": "IR drop throughout the load winding",
+        "D": "all of the above"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e6-q30",
+      "question": "The resistance of a conductor varies ______.",
+      "options": {
+        "A": "directly as its length and inversely as its cross‐sectional area",
+        "B": "inversely as the length and directly as it cross‐sectional area",
+        "C": "directly as its length and directly as its cross‐sectional area",
+        "D": "inversely as its length and inversely as its cross‐sectional area"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e6-q31",
+      "question": "A resistor placed in parallel to the output of a power supply______.",
+      "options": {
+        "A": "aids in output voltage regulation",
+        "B": "is a temperature compensator",
+        "C": "corrects power factor",
+        "D": "prevents excessive currents"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e6-q32",
+      "question": "You have installed a Zener diode in parallel with a load. While measuring the voltage across the Zener diode it is found that it does not change as the current through the load increases. This means that the Zener diode_______.",
+      "options": {
+        "A": "is working as it should",
+        "B": "is shorted",
+        "C": "is open",
+        "D": "does not regulate as it should"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e6-q33",
+      "question": "The heating conductors as a result of resistance in a distribution circuit causes a power loss expressed as _____.",
+      "options": {
+        "A": "line loss",
+        "B": "line droop",
+        "C": "IR drop",
+        "D": "hysteresis"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e6-q34",
+      "question": "The timer element found in a reverse power relay obtains it operating torque via ___",
+      "options": {
+        "A": "a separate battery source",
+        "B": "line voltage",
+        "C": "the main bus",
+        "D": "electromagnets"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e6-q35",
+      "question": "Materials that retain a large part of their magnetization, after the magnetizing force is removed, are said to have ______.",
+      "options": {
+        "A": "high permanence",
+        "B": "low hysteresis loss",
+        "C": "high flux density",
+        "D": "high ductility"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e6-q36",
+      "question": "A current‐carrying conductor makes accidental contact with a wiring conduit. This will be indicated by a ___.",
+      "options": {
+        "A": "darkened switchboard ground detecting lamp",
+        "B": "low switchboard wattmeter reading",
+        "C": "high switchboard wattmeter reading",
+        "D": "darkened switchboard synchronizing lamps"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e6-q37",
+      "question": "AC generator are protected against malfunctions due to prime mover power loss by the use of ____.",
+      "options": {
+        "A": "reverse power relays",
+        "B": "main bus disconnect links",
+        "C": "a separate battery backup",
+        "D": "reverse current relays"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e6-q38",
+      "question": "Nickel‐cadmium batteries are superior to lead‐acid batteries at high discharge rates because they ____.",
+      "options": {
+        "A": "deliver a large amount of power and can be recharged in a shorter time",
+        "B": "need fewer cells in connected series and less mounting space",
+        "C": "have higher output voltages and require no maintenance",
+        "D": "all of the above"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e6-q39",
+      "question": "A switchboard for an AC electrical system requires the use of which of the following devices?",
+      "options": {
+        "A": "Frequency meter",
+        "B": "Ohmmeter",
+        "C": "Induction voltage regulator",
+        "D": "Current transformer governor"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e6-q40",
+      "question": "Alternating current circuits develop resistance, inductance and capacitance. The inductance of a coil is expressed in _____.",
+      "options": {
+        "A": "henrys",
+        "B": "ohms",
+        "C": "mhos",
+        "D": "farads"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e6-q41",
+      "question": "The timer element of a reverse power relay cannot be energized unless ___.",
+      "options": {
+        "A": "the power flow is the same as the tripping direction",
+        "B": "one generator is fully motorized",
+        "C": "the movement of the disk is dampened by a permanent magnet",
+        "D": "the power flow is the opposite to the tripping direction"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e6-q42",
+      "question": "The purpose of a magnetic relay is to ______.",
+      "options": {
+        "A": "remotely open and close contacts",
+        "B": "open a circuit only in the event of overload",
+        "C": "provide overcurrent protection during starting",
+        "D": "relay voltages at increased power"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e6-q43",
+      "question": "Inductance is the property of an electric circuit that _____.",
+      "options": {
+        "A": "opposes any charge in the current flow through the circuit",
+        "B": "opposes any charge in the applied voltage",
+        "C": "aids any changes in the applied voltage",
+        "D": "aids any changes in the current through the circuit"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e6-q44",
+      "question": "To minimize magnetic field interaction between electrical conductors in physical proximity, it is best to keep them ______.",
+      "options": {
+        "A": "at right angles and as far as practicable from each other",
+        "B": "parallel and as close as possible to each other",
+        "C": "at right angles and as close as possible to each other",
+        "D": "parallel to and as far as practicable from each other"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e6-q45",
+      "question": "If a shipboard AC generator experiences voltage failure, the cause may be due to ____.",
+      "options": {
+        "A": "an open in the rotor field circuit",
+        "B": "the brushes shifting out of the neutral plane",
+        "C": "excessive locked‐rotor current",
+        "D": "a rotating slip ring"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e6-q46",
+      "question": "Motorization of an AC generator is undesirable because ____.",
+      "options": {
+        "A": "it puts an excessive load on the bus",
+        "B": "the generator will be damaged when it reverses its rotation",
+        "C": "high voltage pulses may damage the commutator",
+        "D": "all of the above"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e6-q47",
+      "question": "An autotransformer is equipped with a 50% tap, a 65% tap and an 80% tap. Which of the following statements is true concerning a load connected to 50% tap?",
+      "options": {
+        "A": "The load is receiving minimum voltage and maximum current",
+        "B": "The load is receiving minimum voltage and minimum current",
+        "C": "The load is receiving maximum voltage and minimum current",
+        "D": "The load is receiving maximum voltage and maximum current"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e6-q48",
+      "question": "The amount of voltage induced in the stator windings of a modern AC generator depend mainly on ____.",
+      "options": {
+        "A": "the strength of the magnetic field",
+        "B": "the number of fields poles energized",
+        "C": "the number of slip rings connected to the commutator",
+        "D": "all of the above"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e6-q49",
+      "question": "Silicon diodes which are designed for a specific reverse breakdown voltage, and are most often used in electronic power supply voltage regulators, are called________.",
+      "options": {
+        "A": "Zener diodes",
+        "B": "tunnel diodes",
+        "C": "hot ‐carrier diodes",
+        "D": "compensating diodes"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e6-q50",
+      "question": "The purpose of the automatic bus transfer is to ____.",
+      "options": {
+        "A": "provide emergency power to the lighting distribution panel",
+        "B": "Step‐down voltage to the lighting distribution panel",
+        "C": "provide over‐current protection to the lighting distribution panel",
+        "D": "energize the emergency switchboard from the main switchboard"
+      },
+      "correctOptionId": "A"
+    }
+  ]
+}

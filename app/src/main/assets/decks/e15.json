@@ -1,0 +1,558 @@
+{
+  "id": "e15",
+  "title": "STO Engine Competency 15",
+  "source": "University of Cebu-METC - Engine",
+  "questionCount": 50,
+  "questions": [
+    {
+      "id": "e15-q01",
+      "question": "The Oil Record Book on a vessel NOT engaged on a foreign voyage shall be maintained on board for not less than __________.",
+      "options": {
+        "A": "36 months",
+        "B": "12 months",
+        "C": "24 months",
+        "D": "48 months"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e15-q02",
+      "question": "Who is given the authority to carry out assessment for a certification as required by Chapter XI‐2 of SOLAS as amended of the ISPS Code?",
+      "options": {
+        "A": "Recognize Security Organization",
+        "B": "Contracting Gov?t Coast Guards",
+        "C": "Security Administration",
+        "D": "Port State Control"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e15-q03",
+      "question": "According to regulations, all pressure vessels other than unfired steam boilers shall be protected by pressure‐relieving devices that prevent the pressure from rising more than _____ above the maximum, allowable pressure.",
+      "options": {
+        "A": "10 percent",
+        "B": "5 percent",
+        "C": "15 percent",
+        "D": "20 percent"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e15-q04",
+      "question": "According to regulations, a power driven auxiliary steering gear for a vessel capable of a 20 knot service speed, must be capable of producing a specific range of rudder movement at which of the minimum speeds listed below?",
+      "options": {
+        "A": "10 knots",
+        "B": "7 knots",
+        "C": "15 knots",
+        "D": "20 knots"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e15-q05",
+      "question": "According to regulations, all pressure vessels other than unfired steam boilers shall be protected by pressure‐relieving devices that prevent the pressure from rising more than _____ above the maximum, allowable pressure.",
+      "options": {
+        "A": "10 percent",
+        "B": "5 percent",
+        "C": "15 percent",
+        "D": "20 percent"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e15-q06",
+      "question": "According to regulations, a power driven auxiliary steering gear for a vessel capable of a 20 knot service speed, must be capable of producing a specific range of rudder movement at which of the minimum speeds listed below?",
+      "options": {
+        "A": "10 knots",
+        "B": "7 knots",
+        "C": "15 knots",
+        "D": "20 knots"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e15-q07",
+      "question": "Which of the following statements is correct concerning the regulations regarding internal combustion engine exhausts, boiler and galley uptakes, and similar sources of ignition?",
+      "options": {
+        "A": "They shall be kept clear of and suitably insulated from any woodwork or other combustible matter.",
+        "B": "All exhausts and uptakes shall run as close as possible to the vertical and shall exit the machinery space at a point above the highest load line.",
+        "C": "The general construction of the vessel shall be such as to minimize smoke hazards insofar as is reasonable and practicable.",
+        "D": "This protection shall be such as to be capable of preventing an excessive temperature rise in the space containing the emergency source of electric power."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e15-q08",
+      "question": "If accidents are considered as an unexpected contact, you will be able to perform a better job by observing which of the following practices?",
+      "options": {
+        "A": "Doing all the choices",
+        "B": "Looking for unsafe practices.",
+        "C": "Inspecting for unsafe conditions.",
+        "D": "Analyzing jobs for safer methods."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e15-q09",
+      "question": "The regulations regarding hydrostatic testing of main steam piping state that _____.",
+      "options": {
+        "A": "the hydrostatic test shall be applied from the boiler drum to the throttle valve",
+        "B": "not less than fifty percent of the lagging shall be removed each time the hydrostatic test is applied",
+        "C": "the hydrostatic pressure must be maintained on the piping for a minimum of one hour",
+        "D": "a pipe with a nominal size of six inches or more is not required to be hydrostatically tested"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e15-q10",
+      "question": "The master or person in charge of a MODU must record the date of each test of emergency lighting systems, power systems, the condition of each and the performance of the equipment____________.",
+      "options": {
+        "A": "in the official log",
+        "B": "on the Certificate of Inspection",
+        "C": "on the station bill",
+        "D": "in the Operations Manual"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e15-q11",
+      "question": "In accordance with regulations, a steam propelled cargo vessel over 25 gross tons may have a Certificate of Inspection issued for ____________.",
+      "options": {
+        "A": "Any of the choices depending upon the pertinent circumstances",
+        "B": "one voyage only",
+        "C": "a specific period of time to cover a described situation",
+        "D": "a time period not exceeding 2 years"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e15-q12",
+      "question": "If you must enter the water on which there is an oil fire, you should ____________.",
+      "options": {
+        "A": "enter the water on the windward side of the vessel",
+        "B": "protect your lifejacket by holding it above your head",
+        "C": "keep both hands in front of your face to break the water surface when diving head first",
+        "D": "wear very light clothing"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e15-q13",
+      "question": "Hydraulic hose assemblies are permitted by regulation to be installed between two point of relative motion _____.",
+      "options": {
+        "A": "But shall not be subjected to torsional deflection under any conditions of operation",
+        "B": "Provided proper releasing mechanisms are available to enable quick disconnect capabilities",
+        "C": "Provided the entire length of the device is visible to the operator at all times",
+        "D": "To prevent the formation of loading stresses"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e15-q14",
+      "question": "Each pressure vessel containing refrigerants, which may be isolated, shall be ___________.",
+      "options": {
+        "A": "protected by a relief valve set to relieve at a pressure not exceeding the maximum allowable working pressure of the vessel",
+        "B": "subject to annual hyrdrostatic tests to be performed in the presence of a marine inspector",
+        "C": "protected by a relief valve set to relieve at a pressure not exceeding 110 percent of the maximum allowable working pressure of the vessel",
+        "D": "stored in an upright position in addition to being secured so as to prevent accidental release of the refrigerant within a confined space"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e15-q15",
+      "question": "The regulations require a method for the relief of an over pressurized refrigeration system. Which of the following statements complies with these regulations?",
+      "options": {
+        "A": "A rupture disk may be fitted in series with the relief valve.",
+        "B": "The relief valve from the receiver must relieve to the condenser first.",
+        "C": "The relief valve settings shall be 1 1/4 times the maximum allowable working pressure.",
+        "D": "The rupture disk shall burst at a pressure not higher than 10% above the relief valve setting."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e15-q16",
+      "question": "According to regulations, all pressure vessels other than unfired steam boilers shall be protected by pressure‐relieving devices that prevent the pressure from rising more than _____ above the maximum, allowable pressure.",
+      "options": {
+        "A": "10 percent",
+        "B": "5 percent",
+        "C": "15 percent",
+        "D": "20 percent"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e15-q17",
+      "question": "According to regulations, a power driven auxiliary steering gear for a vessel capable of a 20 knot service speed, must be capable of producing a specific range of rudder movement at which of the minimum speeds listed below?",
+      "options": {
+        "A": "10 knots",
+        "B": "7 knots",
+        "C": "15 knots",
+        "D": "20 knots"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e15-q18",
+      "question": "Which of the following statements is correct concerning the regulations regarding internal combustion engine exhausts, boiler and galley uptakes, and similar sources of ignition?",
+      "options": {
+        "A": "They shall be kept clear of and suitably insulated from any woodwork or other combustible matter.",
+        "B": "All exhausts and uptakes shall run as close as possible to the vertical and shall exit the machinery space at a point above the highest load line.",
+        "C": "The general construction of the vessel shall be such as to minimize smoke hazards insofar as is reasonable and practicable.",
+        "D": "This protection shall be such as to be capable of preventing an excessive temperature rise in the space containing the emergency source of electric power."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e15-q19",
+      "question": "If accidents are considered as an unexpected contact, you will be able to perform a better job by observing which of the following practices?",
+      "options": {
+        "A": "Doing all the choices",
+        "B": "Looking for unsafe practices.",
+        "C": "Inspecting for unsafe conditions.",
+        "D": "Analyzing jobs for safer methods."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e15-q20",
+      "question": "The regulations regarding hydrostatic testing of main steam piping state that _____.",
+      "options": {
+        "A": "the hydrostatic test shall be applied from the boiler drum to the throttle valve",
+        "B": "not less than fifty percent of the lagging shall be removed each time the hydrostatic test is applied",
+        "C": "the hydrostatic pressure must be maintained on the piping for a minimum of one hour",
+        "D": "a pipe with a nominal size of six inches or more is not required to be hydrostatically tested"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e15-q21",
+      "question": "The master or person in charge of a MODU must record the date of each test of emergency lighting systems, power systems, the condition of each and the performance of the equipment____________.",
+      "options": {
+        "A": "in the official log",
+        "B": "on the Certificate of Inspection",
+        "C": "on the station bill",
+        "D": "in the Operations Manual"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e15-q22",
+      "question": "In accordance with regulations, a steam propelled cargo vessel over 25 gross tons may have a Certificate of Inspection issued for ____________.",
+      "options": {
+        "A": "Any of the choices depending upon the pertinent circumstances",
+        "B": "one voyage only",
+        "C": "a specific period of time to cover a described situation",
+        "D": "a time period not exceeding 2 years"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e15-q23",
+      "question": "Hydraulic hose assemblies are permitted by regulation to be installed between two point of relative motion _____.",
+      "options": {
+        "A": "But shall not be subjected to torsional deflection under any conditions of operation",
+        "B": "Provided proper releasing mechanisms are available to enable quick disconnect capabilities",
+        "C": "Provided the entire length of the device is visible to the operator at all times",
+        "D": "To prevent the formation of loading stresses"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e15-q24",
+      "question": "Each pressure vessel containing refrigerants, which may be isolated, shall be ___________.",
+      "options": {
+        "A": "protected by a relief valve set to relieve at a pressure not exceeding the maximum allowable working pressure of the vessel",
+        "B": "subject to annual hyrdrostatic tests to be performed in the presence of a marine inspector",
+        "C": "protected by a relief valve set to relieve at a pressure not exceeding 110 percent of the maximum allowable working pressure of the vessel",
+        "D": "stored in an upright position in addition to being secured so as to prevent accidental release of the refrigerant within a confined space"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e15-q25",
+      "question": "The regulations require a method for the relief of an over pressurized refrigeration system. Which of the following statements complies with these regulations?",
+      "options": {
+        "A": "A rupture disk may be fitted in series with the relief valve.",
+        "B": "The relief valve from the receiver must relieve to the condenser first.",
+        "C": "The relief valve settings shall be 1 1/4 times the maximum allowable working pressure.",
+        "D": "The rupture disk shall burst at a pressure not higher than 10% above the relief valve setting."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e15-q26",
+      "question": "Regulations require that an indicating light, located at the propulsion control station, be illuminated if there is an overload what would cause overheating of the _____.",
+      "options": {
+        "A": "Steering gear motor",
+        "B": "Forced draft blower motor",
+        "C": "Fuel pump motor",
+        "D": "Condensate pump motor"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e15-q27",
+      "question": "The duties of a chief engineer upon taking charge of the department include _____________.",
+      "options": {
+        "A": "determining if any vital engine room equipment is inoperative",
+        "B": "preparing a list of engine department personnel for the Masters signature",
+        "C": "taking a complete personal inventory of all engine room spare parts",
+        "D": "obtaining a valid Certification of Inspection from the Coast Guard"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e15-q28",
+      "question": "The regulations require that all electric and electro‐hydraulic steering gear motors shall be _____.",
+      "options": {
+        "A": "Served by two electric power feeder circuits",
+        "B": "Provided with a motor running overcurrent protection device",
+        "C": "Protected by a circuit breaker and a thermal overload device",
+        "D": "Served by a single two conductor cable"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e15-q29",
+      "question": "Regulations require that an indicating light, located at the propulsion control station, be illuminated if there is an overload what would cause overheating of the _____.",
+      "options": {
+        "A": "Steering gear motor",
+        "B": "Forced draft blower motor",
+        "C": "Fuel pump motor",
+        "D": "Condensate pump motor"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e15-q30",
+      "question": "What is the minimum number of fire pumps required on a cargo vessel of 900 GT?",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e15-q31",
+      "question": "Under SOLAS passenger ships and ships other than passenger ships of ______ and upwards constructed on or after 2002 must carry Voyage Data Recorders (VDR) to assist in accident investigation.",
+      "options": {
+        "A": "3,000 GRT",
+        "B": "4,000 GRT",
+        "C": "2,000 GRT",
+        "D": "10,000 GRT"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e15-q32",
+      "question": "According to Coast Guard Regulations (46 CFR), a power driven auxiliary steering gear for a vessel capable of a 12 knot service speed, must be able to meet the rudder movement requirements at which of the minimum vessel speeds listed below?",
+      "options": {
+        "A": "7 knots",
+        "B": "6 knots",
+        "C": "9 knots",
+        "D": "12 knots"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e15-q33",
+      "question": "As per SOLAS Regulation, the minimum Fuel supply for fast Rescue Boat shall last for______.",
+      "options": {
+        "A": "4 hours",
+        "B": "8 hours",
+        "C": "12 hours",
+        "D": "16 hours"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e15-q34",
+      "question": "Coast Guard Regulations (46 CFR) require that electric and electro‐hydraulic steering gear motors shall be",
+      "options": {
+        "A": "served by two electric power feeder circuits",
+        "B": "provided with a motor running overcurrent protection device",
+        "C": "protected by a circuit breaker and a thermal overload device",
+        "D": "served by a single two conductor cable"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e15-q35",
+      "question": "Under the New Regulations, what does SOLAS Chapter XI‐1 deals with?",
+      "options": {
+        "A": "Special measures to enhance Maritime Safety",
+        "B": "Security planning and Ship and Port Facility",
+        "C": "Special provisions for Ship Security and Port Facilities",
+        "D": "Additional provisions to combat Terrorism"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e15-q36",
+      "question": "According to regulations, the master or person‐in‐charge of a vessel is required to submit a report of a loss of life _____________.",
+      "options": {
+        "A": "to the nearest Marine Safety or Marine Inspection Office",
+        "B": "only when it happens while underway",
+        "C": "to the next of kin",
+        "D": "to the nearest coroner"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e15-q37",
+      "question": "In accordance with regulations, the hailing port marked on the stern of a vessel indicates ____________.",
+      "options": {
+        "A": "the port where the vessel is permanently documented",
+        "B": "the place in the same marine inspection zone where the vessel was built",
+        "C": "where one or more of the owners reside",
+        "D": "all of the above"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e15-q38",
+      "question": "The duties of a chief engineer upon taking charge of the department include _____________.",
+      "options": {
+        "A": "determining if any vital engine room equipment is inoperative",
+        "B": "preparing a list of engine department personnel for the Masters signature",
+        "C": "taking a complete personal inventory of all engine room spare parts",
+        "D": "obtaining a valid Certification of Inspection from the Coast Guard"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e15-q39",
+      "question": "If you must enter the water on which there is an oil fire, you should ____________.",
+      "options": {
+        "A": "enter the water on the windward side of the vessel",
+        "B": "protect your lifejacket by holding it above your head",
+        "C": "keep both hands in front of your face to break the water surface when diving head first",
+        "D": "wear very light clothing"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e15-q40",
+      "question": "The regulations require that all electric and electro‐hydraulic steering gear motors shall be _____.",
+      "options": {
+        "A": "Served by two electric power feeder circuits",
+        "B": "Provided with a motor running overcurrent protection device",
+        "C": "Protected by a circuit breaker and a thermal overload device",
+        "D": "Served by a single two conductor cable"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e15-q41",
+      "question": "In accordance with regulations, the hailing port marked on the stern of a vessel indicates ____________.",
+      "options": {
+        "A": "the port where the vessel is permanently documented",
+        "B": "the place in the same marine inspection zone where the vessel was built",
+        "C": "where one or more of the owners reside",
+        "D": "all of the above"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e15-q42",
+      "question": "What is the minimum number of fire pumps required on a cargo vessel of 2,000 GT?",
+      "options": {
+        "A": "2",
+        "B": "1",
+        "C": "3",
+        "D": "4"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e15-q43",
+      "question": "Lifeboats for ocean‐going vessels shall carry in excess of the required regulation by________.",
+      "options": {
+        "A": "50% of persons on board",
+        "B": "75% of persons on board",
+        "C": "100% of persons on board",
+        "D": "25% of persons on board"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e15-q44",
+      "question": "Part C, Chapter VI of SOLAS deals with:",
+      "options": {
+        "A": "carriage of grain",
+        "B": "bulk cargoes other than grain",
+        "C": "radioactive materials",
+        "D": "General Provision"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e15-q45",
+      "question": "The ISPS Code was Adopted by Contracting Government with Part A & B. The mandatory requirements & guidance is under the provisions of _______ of the SOLAS as amended.",
+      "options": {
+        "A": "Chapter XI‐2",
+        "B": "Chapter X‐1",
+        "C": "Chapter XX‐1",
+        "D": "Chapter IX‐2"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e15-q46",
+      "question": "Any completed pages of the Oil Record Book must counter sign by the_________.",
+      "options": {
+        "A": "Master",
+        "B": "Chief Engineer",
+        "C": "Designated Officer",
+        "D": "Master and Chief Engineer"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e15-q47",
+      "question": "When oily ballast has been pumped overboard, an entry must be made in the __________.",
+      "options": {
+        "A": "Oil Record Book",
+        "B": "Official Logbook",
+        "C": "deck rough log",
+        "D": "engine rough log"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e15-q48",
+      "question": "What form of oil discharge in large quantities that affects birds at sea and may strand on beaches if these do not disperse into the water?",
+      "options": {
+        "A": "slicks",
+        "B": "patches",
+        "C": "spills",
+        "D": "emulsions"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e15-q49",
+      "question": "According to SOLAS requirement for lifeboat fall, what action must be taken with the fall at interval of not more than 5 years?",
+      "options": {
+        "A": "Renewed",
+        "B": "Proof tested",
+        "C": "weight tested",
+        "D": "reverse"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e15-q50",
+      "question": "Coast Guard regulations (46 CFR) require the upper ends of sounding tubes, terminating at the weather deck, to be closed by a",
+      "options": {
+        "A": "screwed cap",
+        "B": "quick‐closing valve",
+        "C": "globe valve",
+        "D": "self‐closing gate valve"
+      },
+      "correctOptionId": "A"
+    }
+  ]
+}

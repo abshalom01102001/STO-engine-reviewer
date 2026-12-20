@@ -1,0 +1,558 @@
+{
+  "id": "e4",
+  "title": "STO Engine Competency 4",
+  "source": "University of Cebu-METC - Engine",
+  "questionCount": 50,
+  "questions": [
+    {
+      "id": "e4-q01",
+      "question": "In a refrigeration system, the amount of superheat absorbed by the refrigerant is adjusted at the _________.",
+      "options": {
+        "A": "expansion valve",
+        "B": "evaporator",
+        "C": "compressor",
+        "D": "condenser"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e4-q02",
+      "question": "Refrigerant is circulated through a refrigeration system by the ___________.",
+      "options": {
+        "A": "compressor",
+        "B": "expansion valve",
+        "C": "evaporator",
+        "D": "condenser"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e4-q03",
+      "question": "Salinity cell is installed in the distilling unit to indicate the ____________.",
+      "options": {
+        "A": "quality of water produced",
+        "B": "quantity of freshwater produced",
+        "C": "leaking tube",
+        "D": "amount of chemical to be added"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e4-q04",
+      "question": "Which of the following statements regarding low pressure, reciprocating, air compressor valves is correct?",
+      "options": {
+        "A": "Due to the physical construction of the valves, a rel",
+        "B": "A relatively large cylinder clearance space is require",
+        "C": "Mechanical operating valve gear is required to ope",
+        "D": "Only the suction valve requires a push rod and rock"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e4-q05",
+      "question": "In a low pressure air compressor, the loss of volumetric efficiency normally results from _____.",
+      "options": {
+        "A": "heating of the air leaving the cylinders",
+        "B": "adiabatic compression in the intercooler",
+        "C": "inaccurate valve timing",
+        "D": "constant enlargement of the clearance expansion v"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e4-q06",
+      "question": "An eccentric reducer, used as a transition piece between a centrifugal pump suction flange and the suction piping flange, must be installed with the eccentric portion below the suction pipe centerline to _____.",
+      "options": {
+        "A": "prevent the formation of air pockets",
+        "B": "allow sediment to settle on the bottom",
+        "C": "reduce vapour pressure of the water entering the p",
+        "D": "slope the suction line upward the pump"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e4-q07",
+      "question": "When renewing the shaft packing on a centrifugal pump equipped with an external liquid sealing supply, you should _____?",
+      "options": {
+        "A": "ensure that the lantern ring is aligned with the seali",
+        "B": "always turn down the shaft in a lathe to ensure a sn",
+        "C": "check the stuffing box for irregularities with a dial i",
+        "D": "make sure the seal cage is always positioned at the"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e4-q08",
+      "question": "When installing a new rotary pump, the suction piping should _____.",
+      "options": {
+        "A": "be at least one size larger than the pump suction co",
+        "B": "be of same diameter as the pump suction connecti",
+        "C": "be the next size smaller than the pump suction con",
+        "D": "be sloped to the pump"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e4-q09",
+      "question": "To prevent air pockets from forming in a centrifugal pump suction line installed angled from normal, any gate valve should be installed with the _____.",
+      "options": {
+        "A": "stem horizontal or pointing downward below the pi",
+        "B": "bonnet above suction pipe centreline",
+        "C": "centreline above the suction pipe centreline",
+        "D": "stem pointing upward at right angles to the pipe"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e4-q10",
+      "question": "On a medium pressure, differential piston, reciprocating air compressor, lubrication of the pistons/cylinders is usually accomplished _____________.",
+      "options": {
+        "A": "with metering type cylinder lubricators",
+        "B": "by the splash method",
+        "C": "gravity fed lubricators",
+        "D": "lube oil flow from the bearing lube oil system"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e4-q11",
+      "question": "When air compressors are arranged for automatic operation, the cylinders can be unloaded during starting by _____.",
+      "options": {
+        "A": "fitting depressors which hold the suction valve plat",
+        "B": "bypassing the discharge valves",
+        "C": "applying reduced voltage to the motor",
+        "D": "all of the above"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e4-q12",
+      "question": "Cylinder inlet valve failure in a low pressure air compressor can be caused by ______.",
+      "options": {
+        "A": "sticking valves due to carbon buildup on the seats",
+        "B": "carbon buildup on the pistons from excessive lubric",
+        "C": "compressor overspeeding due to mechanical failure",
+        "D": "valve pounding due to valve covers being excessivel"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e4-q13",
+      "question": "The static suction lift of a pump is the difference in elevation between the _____.",
+      "options": {
+        "A": "centreline of the pump and the level of the liquid in",
+        "B": "centreline of the pump and the suction liquid level",
+        "C": "centreline of the pump and the level of the dischar",
+        "D": "liquid levels of the suction and discharge"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e4-q14",
+      "question": "Why is the discharge pressure of a herringbone gear pump steadier than the discharge pressure of a simple spur gear?",
+      "options": {
+        "A": "One discharge phase begins before the previous dis",
+        "B": "Clearance between the gear teeth and casing is sm",
+        "C": "The gear teeth are smaller than those of the simple",
+        "D": "The herringbone gear pump has four spur gears ins"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e4-q15",
+      "question": "If an air compressor is used to supply compressed air to outlets throughout the engine room and on deck of a vessel, the system is known as the _____.",
+      "options": {
+        "A": "ships service air system",
+        "B": "combustion control air system",
+        "C": "supply air system",
+        "D": "low pressure air system"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e4-q16",
+      "question": "The capacity of a rotary pump, delivering a constant viscosity fluid, will decrease when the discharge pressure is increased, due to________.",
+      "options": {
+        "A": "increased slippage",
+        "B": "decreased suction pressure",
+        "C": "increased suction pressure",
+        "D": "reduced slippage"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e4-q17",
+      "question": "A recirculating, or bleed off line is installed on a centrifugal pump in order to _____.",
+      "options": {
+        "A": "prevent the pump from overheating when operatin",
+        "B": "establish a back pressure at the labyrinth seal to eli",
+        "C": "equalize pressure on both sides of the suction valve",
+        "D": "decrease the net positive suction head"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e4-q18",
+      "question": "If a centrifugal pump operating with a positive suction head vibrates, or becomes noisy, the cause could be ____________.",
+      "options": {
+        "A": "insufficient venting",
+        "B": "excessive pump speed",
+        "C": "worn wearing rings",
+        "D": "air leakage into suction line"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e4-q19",
+      "question": "If an air compressor is used to supply air primarily to the combustion control system and other pneumatic controllers, the entire system is known as the _____.",
+      "options": {
+        "A": "control air system",
+        "B": "forced draft air system",
+        "C": "supply air system",
+        "D": "ships service system"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e4-q20",
+      "question": "It is possible to mount a double suction centrifugal pump impeller with the vanes facing the wrong direction. This would cause the pump _____.",
+      "options": {
+        "A": "efficiency to decrease",
+        "B": "head capacity to improve",
+        "C": "discharge to be reversed",
+        "D": "slippage to decrease"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e4-q21",
+      "question": "Which of the following statements is true concerning the overall efficiency of air compressors?",
+      "options": {
+        "A": "Two stage compressors are generally more efficient",
+        "B": "High pressure compressors are more efficient than",
+        "C": "Mechanical efficiency divided by compressor efficie",
+        "D": "The volumetric efficiency is decreased in multistage"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e4-q22",
+      "question": "A compressor operating with an accumulation of dust and grease on the surfaces of an intercooler would result in _________. I. a decrease in volumetric efficiency of the compressor II. higher volume of air to be discharged to the receiver",
+      "options": {
+        "A": "Neither I nor II",
+        "B": "I only",
+        "C": "II only",
+        "D": "Both I and II"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e4-q23",
+      "question": "A compressor operating with an accumulation of dust and grease on the surface of an intercooler would result in _____. I. a high consumption of lube oil II. higher than normal air pressure in the reciever",
+      "options": {
+        "A": "II only",
+        "B": "I only",
+        "C": "Both I and II",
+        "D": "Neither I nor II"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e4-q24",
+      "question": "What would be the result of throttling the suction valve to the point where the flow was less than that recommended by a centrifugal pump manufacture? I. The discharge head would be reduced II. The pump would begin to cavitate",
+      "options": {
+        "A": "II only",
+        "B": "I only",
+        "C": "Both I and II",
+        "D": "Neither I nor II"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e4-q25",
+      "question": "What would be the result of throttling the suction valve to the point where the flow was less than that recommended by the centrifugal pump? I. The designed total net head would be reduced II. The pump would begin to cavitate",
+      "options": {
+        "A": "II only",
+        "B": "I only",
+        "C": "both I and II",
+        "D": "neither I nor II"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e4-q26",
+      "question": "If a reciprocating air compressor has a knock occurring in frequency with its operating RPM, the cause is probably ____________.",
+      "options": {
+        "A": "misalignment or worn main bearings",
+        "B": "insufficient cylinder lubrication",
+        "C": "defective or poorly fitted valves",
+        "D": "all of the above"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e4-q27",
+      "question": "When renewing spiral packaging in a centrifugal pump stuffing box, after the packing is firmly seated, the packing gland nuts should be _____.",
+      "options": {
+        "A": "loosened, and then retightened until they are only f",
+        "B": "left in that position",
+        "C": "loosened until the gland clears the stuffing box",
+        "D": "tightened an additional 10% to compress the packi"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e4-q28",
+      "question": "To prevent overheating and scoring of the shaft after repacking the stuffing box, which of the following procedures should be carried out?",
+      "options": {
+        "A": "Tighten the packing in small increments while the p",
+        "B": "Lubricate the lantern ring with cylinder oil before in",
+        "C": "Tightening the gland in all the way and then backin",
+        "D": "Operating the pump slowly and applying oil freely t"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e4-q29",
+      "question": "An advantage of a helical gear pump over a simple gear pump is that the helical gear pump is capable of _____.",
+      "options": {
+        "A": "producing a smoother discharge flow",
+        "B": "maintaining a steadier speed",
+        "C": "delivering liquids over greater distances",
+        "D": "operating for longer periods of time"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e4-q30",
+      "question": "Which of the following statements is correct with regards to the operation of a centrifugal cargo pump?",
+      "options": {
+        "A": "The discharge capacity varies directly with the spee",
+        "B": "Oil is discharged from the center of the impeller thr",
+        "C": "Gravity causes the oil to flow toward the discharge.",
+        "D": "The self‐priming feature of the centrifugal pump en"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e4-q31",
+      "question": "The function of the spring used with channel or plate‐type valves for reciprocating air compressors is to _____.",
+      "options": {
+        "A": "provide positive closing of the valves",
+        "B": "open the valves during downward stroke",
+        "C": "reduce compressor discharge pulsations",
+        "D": "reduce air intake and exhaust pulsations"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e4-q32",
+      "question": "A first stage unloader installed in a low pressure air compressor is unable to completely retract. This will result in _____.",
+      "options": {
+        "A": "an abnormally low intercooler pressure",
+        "B": "overheating of the discharge valve",
+        "C": "loss of moisture in the air charge in the receiver",
+        "D": "frequent lifting of the intercooler relief valve"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e4-q33",
+      "question": "Liquid is kept from leaking out of the shaft ends of a helical gear pump by _____.",
+      "options": {
+        "A": "a stuffing box",
+        "B": "overlapping spaces between gear teeth",
+        "C": "a roller bearing",
+        "D": "the use of shaft end caps"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e4-q34",
+      "question": "In a centrifugal pump, the seal piping directs liquid from the discharge side of the pump to the _____________________.",
+      "options": {
+        "A": "lantern ring",
+        "B": "packing gland",
+        "C": "wearing ring",
+        "D": "stuffing"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e4-q35",
+      "question": "Which of the listed conditions can lead to cavitations in a centrifugal pump?",
+      "options": {
+        "A": "Vapor pockets formed in the suction flow stream",
+        "B": "Rough casing volute surfaces",
+        "C": "Worn wearing rings",
+        "D": "Partial restriction in the discharge valve"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e4-q36",
+      "question": "The leakage of air into the pump casing by way of the packing gland of a condensate pump, is prevented by_____.",
+      "options": {
+        "A": "a water seal line to the packing gland",
+        "B": "special packing in the stuffing box",
+        "C": "an air seal line from the compressed air line",
+        "D": "the vacuum in the pump suction"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e4-q37",
+      "question": "The net positive suction head of a boiler centrifugal feed pump should be calculated over and above the _____.",
+      "options": {
+        "A": "feedwater vapor pressure",
+        "B": "speed of the impeller",
+        "C": "pump capacity in GPM",
+        "D": "impeller ratio in the pump"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e4-q38",
+      "question": "Which of the listed parts is used in a lobe‐type rotay pump to allow for wear on the lobe edges?",
+      "options": {
+        "A": "replaceable gib inserts",
+        "B": "spur gear adjusters",
+        "C": "casing gear thrust bearings",
+        "D": "replaceable liner plates"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e4-q39",
+      "question": "An unloader is installed on an air compressor to _____.",
+      "options": {
+        "A": "remove the compression load as the compressor co",
+        "B": "bypass the high pressure stage to the intercooler",
+        "C": "prevent excessive interstage pressure buildup",
+        "D": "control compressor discharge pressure"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e4-q40",
+      "question": "Which of the following statements describes the function of an air compressor intake filter?",
+      "options": {
+        "A": "Protects against the damaging effects of airborne s",
+        "B": "Protects against suction valve float.",
+        "C": "Provides a positive pressure on the air inlet valves.",
+        "D": "Prevents lubricating oil contamination of the compr"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e4-q41",
+      "question": "What would probably occur if excessive misalignment existed between a centrifugal pump and its power source?",
+      "options": {
+        "A": "shaft bearing will overheat",
+        "B": "pump cavitation will increase",
+        "C": "power consumption will be reduced",
+        "D": "flashing will occur at the impeller eye"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e4-q42",
+      "question": "The initial unloading (at start‐up) of the device shown in the illustration is accomplished by ____________.",
+      "options": {
+        "A": "discharging the compressed air to the receiver with",
+        "B": "temporarily discharging the compressed air to the a",
+        "C": "holding open the high pressure stage reed‐type suc",
+        "D": "the use of an intercooler relief device"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e4-q43",
+      "question": "Two individual centrifugal pump impellers of the same diameter, width, and rotating speed are to be compared, one is cast with straight vanes, the other with curved vanes. Which of the following statements is correct?",
+      "options": {
+        "A": "The curved vane impeller is less likely to develop ca",
+        "B": "The straight vane impeller always develops a higher",
+        "C": "The straight vane impeller always has a greater cap",
+        "D": "The curved vane impeller will be easier to balance"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e4-q44",
+      "question": "How can we quickly reduce high water level in a steaming boiler?",
+      "options": {
+        "A": "By the used of surface blow valve",
+        "B": "By the used of bottom blow valve",
+        "C": "By the used of safety valves",
+        "D": "By the used of water column valve"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e4-q45",
+      "question": "If the discharge valve is closed before the drive motor is stopped, which type of pump will most likely be damaged?",
+      "options": {
+        "A": "Gear pump",
+        "B": "Reciprocating pump",
+        "C": "Centrifugal pump",
+        "D": "Turbine pump"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e4-q46",
+      "question": "One of the main functions of wearing rings, as used in a centrifugal pumps, is to _____.",
+      "options": {
+        "A": "allow for economical replacement of worn internal",
+        "B": "maintain radial alignment between the pump impel",
+        "C": "absorb all impeller shaft end thrust",
+        "D": "prevent water leakage to the atmosphere"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e4-q47",
+      "question": "A centrifugal pump operating against a closed discharge valve has a/an _____.",
+      "options": {
+        "A": "efficiency of 0%",
+        "B": "capacity of 100%",
+        "C": "internal slippage of 0%",
+        "D": "shut off horsepower rating of 100%"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e4-q48",
+      "question": "The function of a centrifugal pump double volute casing is to _____.",
+      "options": {
+        "A": "reduce radial thrust on the impeller",
+        "B": "double the liquid velocity through the pump when",
+        "C": "reduce hydraulic end thrust",
+        "D": "provide the effect of multi‐staging"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e4-q49",
+      "question": "Which of the following changes in pump operating parameters will lead to pump cavitation in a centrifugal pump that is operating in an open system?",
+      "options": {
+        "A": "steadily increasing pump inlet temperature",
+        "B": "steadily decreasing pump speed",
+        "C": "steadily increasing pump suction pressure",
+        "D": "steadily increasing pump discharge pressure"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e4-q50",
+      "question": "What should be done if localized scoring is discovered on a pump shaft sleeve during routine maintenance inspection?",
+      "options": {
+        "A": "Correct the cause of scoring and install a new shaft",
+        "B": "Reassemble the pump and provide more water leak",
+        "C": "Check for parallel alignment of sleeve radial face to",
+        "D": "Reassemble the pump and set the governor to obta"
+      },
+      "correctOptionId": "A"
+    }
+  ]
+}

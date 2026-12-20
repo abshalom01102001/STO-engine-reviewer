@@ -1,0 +1,558 @@
+{
+  "id": "e2",
+  "title": "STO Engine Competency 2",
+  "source": "University of Cebu-METC - Engine",
+  "questionCount": 50,
+  "questions": [
+    {
+      "id": "e2-q01",
+      "question": "Which is a roof like canopy of canvas suspended above a vessel's decks, bridges, etc., for protection against sun and weather?",
+      "options": {
+        "A": "Awning",
+        "B": "Back stay",
+        "C": "Canvas roof",
+        "D": "Sun roof"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e2-q02",
+      "question": "What is the term applied where one flange of a bar is bent to form an acute angle with the other flange?",
+      "options": {
+        "A": "Bevel closed",
+        "B": "Bar Angle",
+        "C": "Bevel open",
+        "D": "Bight"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e2-q03",
+      "question": "Which is a black tarlike' composition largely asphalt containing such other ingredients as rosin, portland cement, slaked lime, petroleum that is used as a protective coating in ballast and trimming tanks, chain lockers, shaft alleys, etc.?",
+      "options": {
+        "A": "Bitumastic",
+        "B": "Base petroleum primer",
+        "C": "Base asphalt primer",
+        "D": "Base primer"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e2-q04",
+      "question": "What is the term applied where one flange of a bar is bent to form an obtuse angle with the other flange?",
+      "options": {
+        "A": "Bevel Open",
+        "B": "Bevel Closed",
+        "C": "Bight",
+        "D": "Angle bar"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e2-q05",
+      "question": "Which of the following is a block having two sheaves of different diameters, placed in the same plane one above the other?",
+      "options": {
+        "A": "Block Fiddle",
+        "B": "Block cheek",
+        "C": "Block Snatch",
+        "D": "Bobstay"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e2-q06",
+      "question": "Which is a single sheave block having one side of the frame hinged so that it can be opened to allow the bight of a rope to be placed on the sheave, thus avoiding the necessity of threading the end of the rope through the swallow of the block?",
+      "options": {
+        "A": "Block Snatch",
+        "B": "Block cheek",
+        "C": "Block Fiddle",
+        "D": "Bobstay"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e2-q07",
+      "question": "Which is a half shell block with a single sheave bolted to a mast or other object which serves as the other half shell?",
+      "options": {
+        "A": "Block cheek",
+        "B": "Block Fiddle",
+        "C": "Block Snatch",
+        "D": "Bobstay"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e2-q08",
+      "question": "Which of the following is an outside area on a vessel's hull from bow to stern between certain waterlines to which special air, water, and grease‐resisting paint is applied?",
+      "options": {
+        "A": "Boot topping",
+        "B": "Boom table",
+        "C": "Boom topping",
+        "D": "Bosom plate"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e2-q09",
+      "question": "Which of the following is a structure built up around a mast from the deck to support the heel bearings of booms and to provide proper working clearances when a number of booms are installed on or around one mast?",
+      "options": {
+        "A": "Boom table",
+        "B": "Boom topping",
+        "C": "Boot topping",
+        "D": "Bolster plate"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e2-q10",
+      "question": "Which is a piece of plate adjoining the hawse hole, to prevent the chafing of the hawser against the cheek of a ship's bow?",
+      "options": {
+        "A": "Bolster plate",
+        "B": "Bosom plate",
+        "C": "Bolting plate",
+        "D": "Bobstay plate"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e2-q11",
+      "question": "Which is a triangular‐shaped plate fitted parallel to and between decks or side stringers in the bow for the purpose of rigidly fastening together the peak frames, stem, and outside plating?",
+      "options": {
+        "A": "Breast hook",
+        "B": "Brace",
+        "C": "Bracket",
+        "D": "Bow lines"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e2-q12",
+      "question": "Which is a spar projecting forward over the bow for the purpose of holding the lower ends of the head sails?",
+      "options": {
+        "A": "Bow sprit",
+        "B": "Breast hook",
+        "C": "Brace",
+        "D": "Bow lines"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e2-q13",
+      "question": "Which of the following is a gangplank usually fitted with rollers at the end resting on the wharf to allow for the movement of the vessel with the tide?",
+      "options": {
+        "A": "Brow",
+        "B": "Buckler",
+        "C": "Buckle",
+        "D": "Buckling"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e2-q14",
+      "question": "Which of the following is a distortion, such as a bulge; to become distorted; to bend out of its own plane?",
+      "options": {
+        "A": "Buckle",
+        "B": "Buckler",
+        "C": "Brow",
+        "D": "Buckling"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e2-q15",
+      "question": "Which is a departure of a plate, shape, or stanchion from its designed plane or axis when subjected to load?",
+      "options": {
+        "A": "Buckling",
+        "B": "Buckler",
+        "C": "Brow",
+        "D": "Buckle"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e2-q16",
+      "question": "Which of the following is a four‐ to six‐inch angle bar welded temporarily to floors, plates, webs, etc. It is used as a hold‐fast which, with the aid of a bolt, pulls objects up close in fitting?",
+      "options": {
+        "A": "Cup",
+        "B": "Collar",
+        "C": "Club foot",
+        "D": "Close butt"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e2-q17",
+      "question": "What are pieces of timber of which a frame in a wood ship is composed called?",
+      "options": {
+        "A": "Futtocks",
+        "B": "Foul",
+        "C": "Farefoot",
+        "D": "Flukes"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e2-q18",
+      "question": "Which is an inclined platform, fitted at the intersection of the forward weather deck and the shell, for stowing an anchor?",
+      "options": {
+        "A": "Billboard",
+        "B": "Poop deck",
+        "C": "Forecastle",
+        "D": "Orlop deck"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e2-q19",
+      "question": "A pumproom is suspected of accumulating gases after a ventilation machinery breakdown. Where should the combustible gas indicator case be placed when testing the pumproom atmosphere for combustible gases?",
+      "options": {
+        "A": "On the deck outside the pumproom",
+        "B": "In the lower level of the pumproom",
+        "C": "In the middle level of the pumproom",
+        "D": "In the upper level of the pumproom"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e2-q20",
+      "question": "What is generally, but not exclusively, applied to various devices used to prevent water from entering hawse and chain pipes, etc.?",
+      "options": {
+        "A": "Buckler",
+        "B": "Brow",
+        "C": "Buckle",
+        "D": "Buckling"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e2-q21",
+      "question": "Which of the following is a hatchway or opening in a deck provided with a set of steps or ladders leading from one deck level to another for the use of personnel?",
+      "options": {
+        "A": "Companionway",
+        "B": "Counter",
+        "C": "Cordage",
+        "D": "Cradle"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e2-q22",
+      "question": "Which of the following is a support of wood or metal shaped to fit the object which is stowed upon it?",
+      "options": {
+        "A": "Cradle",
+        "B": "Counter",
+        "C": "Cordage",
+        "D": "Companionway"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e2-q23",
+      "question": "What is the comprehensive term used for all ropes of whatever size or kind on board a ship?",
+      "options": {
+        "A": "Cordage",
+        "B": "Cradle",
+        "C": "Counter",
+        "D": "Companionway"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e2-q24",
+      "question": "What are foundations of heavy blocks and timbers for supporting a vessel during the period of construction?",
+      "options": {
+        "A": "Cribbing",
+        "B": "Crown",
+        "C": "Crutch",
+        "D": "Cross trees"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e2-q25",
+      "question": "Which of the following is a riveted joint in which the ends of the connected members are brought into metal‐to‐metal contact by grinding and pulling tight by clips or other means before the rivets are driven?",
+      "options": {
+        "A": "Close butt",
+        "B": "Cup",
+        "C": "Collar",
+        "D": "Club foot"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e2-q26",
+      "question": "The lower end of a vessel's stem which is stepped on the keel and the point in the forward end of the keel about which the boat pivots in an endwise launching is called _______.",
+      "options": {
+        "A": "Farefoot",
+        "B": "Foul",
+        "C": "Futtocks",
+        "D": "Flukes"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e2-q27",
+      "question": "Which of the following are strips of timber, metal, or boards fastened to frames, joists, etc., in order to bring their faces to the required shape or level, for attachment of sheathing, ceiling, flooring, etc.?",
+      "options": {
+        "A": "Furrings",
+        "B": "Foul",
+        "C": "Farefoot",
+        "D": "Flukes"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e2-q28",
+      "question": "Which of the following is a frame that is bent to fit around the boss in the way of a stern tube or shaft?",
+      "options": {
+        "A": "Frame, Boss",
+        "B": "Frame, Line",
+        "C": "Frame, Spacing",
+        "D": "Frame, Stiffener"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e2-q29",
+      "question": "What language shall the issuing country use in medical certificates ?",
+      "options": {
+        "A": "Official language of the issuing country",
+        "B": "English",
+        "C": "Spanish",
+        "D": "French"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e2-q30",
+      "question": "In case of accident ______ the risk of sinking, all effective measures shall be taken to steer clear of the fairway to avoid ______ the traffic?",
+      "options": {
+        "A": "involving/impeding",
+        "B": "involved/to impede",
+        "C": "involving/to impede",
+        "D": "involved?impeding"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e2-q31",
+      "question": "An accident came ______ my mind when I saw the broken case?",
+      "options": {
+        "A": "to",
+        "B": "with",
+        "C": "in",
+        "D": "on"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e2-q32",
+      "question": "What is the curve representing vertical sections parallel to the central longitudinal vertical plane of the bow end of a ship?",
+      "options": {
+        "A": "Bow lines",
+        "B": "Breast hook",
+        "C": "Brace",
+        "D": "Bow sprit"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e2-q33",
+      "question": "What is the term applied to boards or a movable platform used in transferring passengers or cargo from a vessel to or from a dock?",
+      "options": {
+        "A": "Gangplank",
+        "B": "Gantline",
+        "C": "Gangway",
+        "D": "Girtline"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e2-q34",
+      "question": "After being rescued from the vessel accident, the people agreed that they had much to ______.",
+      "options": {
+        "A": "thank",
+        "B": "be thankful",
+        "C": "be thanked",
+        "D": "be thankful for"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e2-q35",
+      "question": "How can the error be corrected when writing in the official log book?",
+      "options": {
+        "A": "Cross out the error with a single line and rewrite the entry correctly",
+        "B": "Blot out the error completely and rewrite the entry correctly",
+        "C": "Remove this page of the log book and rewrite all entries on a clean page",
+        "D": "Carefully and neatly erase the entry and rewrite it correctly"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e2-q36",
+      "question": "An accidental grounding is called _______.",
+      "options": {
+        "A": "stranding",
+        "B": "breaching",
+        "C": "grounding",
+        "D": "squatting"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e2-q37",
+      "question": "When a vessel is entering or leaving a port, record of engine speed is kept in the ______.",
+      "options": {
+        "A": "bell book",
+        "B": "deck rough log",
+        "C": "Official Logbook",
+        "D": "engine rough log"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e2-q38",
+      "question": "When oil is discharged overboard?an entry is required in the ______.",
+      "options": {
+        "A": "Oil Record Book",
+        "B": "engine rough log",
+        "C": "Official Logbook",
+        "D": "deck rough log"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e2-q39",
+      "question": "The Mariner's Handbook ______ general information affecting navigation and is complementary to the Sailing Directions?",
+      "options": {
+        "A": "gives",
+        "B": "giving",
+        "C": "give",
+        "D": "given"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e2-q40",
+      "question": "The accident ______ caused damage to ship's hull?",
+      "options": {
+        "A": "has",
+        "B": "have",
+        "C": "is",
+        "D": "will"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e2-q41",
+      "question": "Let ______ the real fact of the accident?",
+      "options": {
+        "A": "me tell you",
+        "B": "I tell you",
+        "C": "me to tell you",
+        "D": "I to tell you"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e2-q42",
+      "question": "Dunnage may be used to protect a cargo from loss or damage by ______.",
+      "options": {
+        "A": "ship's sweat",
+        "B": "inherent vice",
+        "C": "tainting",
+        "D": "hygroscopic absorption"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e2-q43",
+      "question": "Which is not a required entry in the ship's Official Logbook?",
+      "options": {
+        "A": "Drydocking of the vessel",
+        "B": "Inspections of cargo gear",
+        "C": "Medical treatment of an injury",
+        "D": "Sale of effects of a deceased crew member"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e2-q44",
+      "question": "The damage to winches is due to ______.",
+      "options": {
+        "A": "rough handling",
+        "B": "insufficiency of packaging",
+        "C": "inherent vice of the cargo",
+        "D": "insufficiency of packaging"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e2-q45",
+      "question": "Please get everything ready prior ______ shifting?",
+      "options": {
+        "A": "to",
+        "B": "on",
+        "C": "at",
+        "D": "for"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e2-q46",
+      "question": "As soon as the ship is berthed?you should lower the gangway and stretch a net ______.",
+      "options": {
+        "A": "underneath",
+        "B": "over",
+        "C": "besides",
+        "D": "near"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e2-q47",
+      "question": "He must have had an accident?or he ______ then?",
+      "options": {
+        "A": "would have been here",
+        "B": "should be here",
+        "C": "had to be here",
+        "D": "would be here"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e2-q48",
+      "question": "Steam smoke will occur when ______.",
+      "options": {
+        "A": "extremely cold air from shore passes over warmer water",
+        "B": "warm dry air from shore passes over cooler water",
+        "C": "cold ocean water evaporates into warm air",
+        "D": "cool rain passes through a warm air mass"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e2-q49",
+      "question": "Which of the following is a fore foot in which displacement or volume is placed near the keel and close to the forward perpendicular, resulting in full water lines below water and fine lines at and near the designed waterline, the transverse sections bein",
+      "options": {
+        "A": "Club foot",
+        "B": "Cup",
+        "C": "Close butt",
+        "D": "Collar"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e2-q50",
+      "question": "If you do not wear goggles and helmet, your chances of being ______ will be greater?",
+      "options": {
+        "A": "hurt",
+        "B": "beaten",
+        "C": "damaged",
+        "D": "stricken"
+      },
+      "correctOptionId": "A"
+    }
+  ]
+}

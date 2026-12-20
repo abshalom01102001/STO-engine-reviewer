@@ -1,0 +1,558 @@
+{
+  "id": "e10",
+  "title": "STO Engine Competency 10",
+  "source": "University of Cebu-METC - Engine",
+  "questionCount": 50,
+  "questions": [
+    {
+      "id": "e10-q01",
+      "question": "The operator of each vessel subject to the pollution regulations is NOT required to keep written records of __________.",
+      "options": {
+        "A": "cargoes carried and dates delivered, including destinations",
+        "B": "hose information not marked on the hose",
+        "C": "the date and results of the most recent equipment inspection",
+        "D": "the name of each person designated as a person in charge"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e10-q02",
+      "question": "An ocean going ship of 4000 gross tons must be fitted with a standard discharge shore connection for the discharge of oily wastes to a reception facility. The dimensions for the connection are specified in the Pollution Prevention Regulations under Part _",
+      "options": {
+        "A": "155",
+        "B": "151",
+        "C": "153",
+        "D": "154"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e10-q03",
+      "question": "An ocean going ship of 4000 gross tons must be fitted with a standard discharge shore connection for the discharge of oily wastes to a reception facility. The dimensions for the connection are specified in the Pollution Prevention Regulations under Part _",
+      "options": {
+        "A": "155",
+        "B": "151",
+        "C": "153",
+        "D": "154"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e10-q04",
+      "question": "An ocean going ship of over 400 gross tons must be fitted with a standard discharge shore connection. What size bolt circle diameter is required for this shore connection to transfer oily ballast to a shore side reception facility?",
+      "options": {
+        "A": "183 mm",
+        "B": "125 mm",
+        "C": "215 mm",
+        "D": "250 mm"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e10-q05",
+      "question": "Pollution Prevention Regulations state that no person may transfer oil to or from a vessel unless _____________.",
+      "options": {
+        "A": "hoses are supported so that couplings have no strain on them",
+        "B": "a sample has been taken from the oil being received",
+        "C": "an oil containment boom is available for immediate use",
+        "D": "each part of the transfer system is blown through with air"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e10-q06",
+      "question": "According to regulations, when loading, or discharging oil in bulk at a dock, which of the following signals must be displayed?",
+      "options": {
+        "A": "A red flag (day), red light (night)",
+        "B": "A yellow flag (day), red light (night)",
+        "C": "A green flag (day), green light (night)",
+        "D": "A signal is not required for discharging oil, only gasoline"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e10-q07",
+      "question": "A shipboard oil pollution emergency plan is required of ______________.",
+      "options": {
+        "A": "an oil tanker of 150 gross tons or above, or other ship of 400 gross tons or above",
+        "B": "all vessels, regardless of size and commercial application",
+        "C": "any barge or other ship which is constructed or operated in such a manner that no oil in any form can be carried aboard",
+        "D": "an oil tanker of 400 gross tons and above, or other ships of 10 gross tons and above"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e10-q08",
+      "question": "Shipboard oil pollution emergency plans must be reviewed ___________.",
+      "options": {
+        "A": "annually by the owner and submit a letter to the Coast Guard within one month of the anniversary date of the plan approval",
+        "B": "annually by the owner and a letter sumitted six months prior to expiration",
+        "C": "only once every five years and a letter submitted six months prior to expiration",
+        "D": "and the entire plan resubmitted for approval once every five years, six months prior to expiration"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e10-q09",
+      "question": "Coast Guard Regulations require the emergency bilge system to _____.",
+      "options": {
+        "A": "be independent of the main bilge system",
+        "B": "be a part of the independent bilge system",
+        "C": "have an independent priming pump",
+        "D": "have a cross connection to the ballast system"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e10-q10",
+      "question": "Coast Guard regulations require a shipboard oil pollution emergency plan to be reviewed _____________.",
+      "options": {
+        "A": "annually only",
+        "B": "biennially only",
+        "C": "quad‐annually only",
+        "D": "only one every five years"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e10-q11",
+      "question": "The term arrival ballast refers to ___________.",
+      "options": {
+        "A": "clean ballast",
+        "B": "brackish water ballast",
+        "C": "dirty ballast",
+        "D": "any form of sea water ballast"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e10-q12",
+      "question": "Water ballast placed in a tank that has been crude oil washed, but not water rinsed, shall be regarded as ________.",
+      "options": {
+        "A": "dirty ballast",
+        "B": "clean ballast",
+        "C": "segregated ballast",
+        "D": "crude oil"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e10-q13",
+      "question": "Regulations, state that ocean going ships of 400 gross tons and above must be fitted with a standard discharge shore connection for the discharge of oily waste from machinery space bilges to reception facilities. The flange of this discharge connection mu",
+      "options": {
+        "A": "suitable for a service pressure of 6 kg/cm2",
+        "B": "designed to accept pipes up to a maximum internal diameter of 100mm",
+        "C": "10 mm in thickness",
+        "D": "slotted to receive eight bolts and 20 mm in diameter"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e10-q14",
+      "question": "In an oil pumping operation where pumping connections are made up of flanged hoses the weakest link is the _________.",
+      "options": {
+        "A": "hose",
+        "B": "flange",
+        "C": "stud",
+        "D": "bolt hole"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e10-q15",
+      "question": "The term segregated ballast is defined in the Pollution Prevention Regulations as ballast water introduced into a/an ____________.",
+      "options": {
+        "A": "tank that is completely separated from the cargo oil and fuel oil systems",
+        "B": "fuel settling tank for segregation from lighter fluids",
+        "C": "oily water separator for segregation",
+        "D": "isolated tank for analysis because of its noxious properties"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e10-q16",
+      "question": "Pollution Prevention Regulations require that on the completion of oil transfer operations all _____________.",
+      "options": {
+        "A": "valves used during transfer shall be closed",
+        "B": "hoses shall be blown down with air",
+        "C": "soundings shall be entered in the oil record book",
+        "D": "persons on duty during oil transfer shall be accounted for"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e10-q17",
+      "question": "Remote control for stopping machinery driving fuel oil service pumps is required. These controls shall be _______.",
+      "options": {
+        "A": "protected against accidental operation",
+        "B": "located at the control platform",
+        "C": "provided with a locked cover",
+        "D": "accessible to authorized personnel only"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e10-q18",
+      "question": "According to Regulations (46 CFR), no vessel can come alongside or remain alongside a tank vessel while it is loading A, B, or C grade cargo without having the permission of the ____________.",
+      "options": {
+        "A": "officer‐in‐charge of the vessel which is loading",
+        "B": "USCG captain of the port",
+        "C": "terminal manager",
+        "D": "tank ship owner"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e10-q19",
+      "question": "To avoid oil from discharge into the sea when ballasting _______________.",
+      "options": {
+        "A": "start the cargo p/p then close sea suction valve",
+        "B": "start cargo p/p then open sea discharge valve",
+        "C": "start cargo p/p then open sea strainer valve",
+        "D": "start the cargo p/p then open sea suction valve"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e10-q20",
+      "question": "Which of the following liquids can ordinarily be discharge overboard without being processed through an oily water separator?",
+      "options": {
+        "A": "Segregated ballast",
+        "B": "Cargo tank ballast",
+        "C": "Engine room bilges",
+        "D": "Cargo pumproom bilges"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e10-q21",
+      "question": "No person may transfer oil to or from a vessel unless the person in charge _____________.",
+      "options": {
+        "A": "is in the immediate vicinity and immediately available to the oil transfer personnel",
+        "B": "has in his or her possession a copy of the vessels Oil Record Book",
+        "C": "has notified the captain of the port at least 24 hours before beginning each oil transfer operation",
+        "D": "has in his or her possession a valid Certificate of Inspection or Tank Vessel Examination Letter"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e10-q22",
+      "question": "When completing the ballasting operation of a contaminated tank, which of the following problems must be guarded against?",
+      "options": {
+        "A": "Back flow of contaminated water",
+        "B": "Loss of pump suction",
+        "C": "Insufficient pump pressure when topping off",
+        "D": "Motor overload due to high discharge head"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e10-q23",
+      "question": "To prevent oil from escaping into the sea when ballasting through the cargo piping system, you should FIRST _________.",
+      "options": {
+        "A": "start the cargo pump, then open sea suction valves",
+        "B": "open sea suction valves, then start the cargo pump",
+        "C": "open block valves, then start the cargo pump",
+        "D": "open sluice valves, then start the cargo pump"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e10-q24",
+      "question": "During topping off of bunker tanks, the loading rate must be personally supervised by the ____________.",
+      "options": {
+        "A": "person‐in‐charge",
+        "B": "terminal operator",
+        "C": "master",
+        "D": "chief engineer"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e10-q25",
+      "question": "The minimum number of bolts necessary for a standard ANSI oil transfer hose temporary flange coupling (eight bolt hole flange) is ____________________.",
+      "options": {
+        "A": "four bolts",
+        "B": "two bolts",
+        "C": "six bolts",
+        "D": "eight bolts"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e10-q26",
+      "question": "According to Pollution Prevention Regulations, when may a person serve as the person‐in‐charge of both a vessel and a facility during oil transfer operations?",
+      "options": {
+        "A": "When authorized by the Captain of the Port.",
+        "B": "When licensed as a certified refueling officer.",
+        "C": "Whenever the vessel is short of manpower.",
+        "D": "Whenever the facility is unmanned."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e10-q27",
+      "question": "Which significant combustion elements of fuel oil is a major source of air pollution/",
+      "options": {
+        "A": "Sulphur",
+        "B": "Hydrogen",
+        "C": "Carbon",
+        "D": "Nitrogen"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e10-q28",
+      "question": "Which list is not required to be provided as part of the appendices of the Shipboard Oil Pollution Emergency Plan?",
+      "options": {
+        "A": "A list of personnel duty assignments.",
+        "B": "A list specifying who will be responsible for informing the parties listed and the priority in which they must be notified.",
+        "C": "A list of agencies or officials in regularly visited ports.",
+        "D": "A list of agencies or officials of Coastal State Administrators responsible for receiving and processing incident reports."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e10-q29",
+      "question": "Why is it important for fuel oil tank not to be topped off when loading cold oil?",
+      "options": {
+        "A": "The change in its specific volume when heated may cause an overflow",
+        "B": "Air pockets may cause the fuel oil to bubble out of the ullage hole",
+        "C": "Increased viscosity of the product needs higher loading pressure which increases the chance of spill",
+        "D": "The fuelling valve may become stuck closed and cause the fuel oil to spill before the valve can be opened"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e10-q30",
+      "question": "The Shipboard Oil Pollution Emergency Plan must include __________.",
+      "options": {
+        "A": "an explanation and purpose of the plan",
+        "B": "all information ordinarily provided in the Oil Record Book",
+        "C": "a one‐line schematic of the plan to be implemented",
+        "D": "the operating instructions for any and all oily‐water separators installed aboard the vessel"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e10-q31",
+      "question": "Before a vessel can pump oily water within a Special Area, it has to comply with the following conditions except_________.",
+      "options": {
+        "A": "it must be more than 12 miles from the nearest coast",
+        "B": "be underway",
+        "C": "have an oily water separating system in operation",
+        "D": "that the filter system have an automatic cut‐off when the wastes are found to exceed 15 ppm of oily residue"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e10-q32",
+      "question": "If you observe any situation which presents a safety or pollution hazard during fuel transfer operations which action should you take first?",
+      "options": {
+        "A": "Shut down the operation.",
+        "B": "Close the valves at the manifold.",
+        "C": "Notify the person in charge of the shore facility.",
+        "D": "Sound the general alarm."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e10-q33",
+      "question": "To whom is the first report rendered in the oil pollution contingency plan of the vessel?",
+      "options": {
+        "A": "Port authorities",
+        "B": "Coast guard",
+        "C": "Ship's agent",
+        "D": "Ship's owner"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e10-q34",
+      "question": "On a tanker ship, sanitary inspections of the crew's quarters are the responsibility of the __________.",
+      "options": {
+        "A": "Master and Chief Engineer",
+        "B": "Master and Second Mate",
+        "C": "Master and union delegate",
+        "D": "Master and Chief Mate"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e10-q35",
+      "question": "Among other restrictions, an oil tanker may not discharge an oily mixture into the sea from a cargo tank, slop tank, or cargo pump room bilge unless the vessel is_________ .",
+      "options": {
+        "A": "discharging at an instantaneous rate of oil content not exceeding 30 liters per nautical mile",
+        "B": "more than 12 nautical miles from the nearest land",
+        "C": "at anchor or stopped",
+        "D": "is within \"Special Areas\" defined in Regulation 1 (10) of Annex I to MARPOL 73/78"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e10-q36",
+      "question": "Under the Pollution Regulations, when you dump garbage in to the sea you must __________.",
+      "options": {
+        "A": "keep a record for two years",
+        "B": "notify the U.S. Coast Guard",
+        "C": "make an entry in the Official Logbook",
+        "D": "No action is required if you are more than 25 miles from land and no plastic materials are dumped."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e10-q37",
+      "question": "When amendments are made to the Shipboard Oil Pollution Emergency Plan, the revisions must be submitted to the administration __________.",
+      "options": {
+        "A": "and cannot be implemented without approval",
+        "B": "one month before the anniversary date of the plan",
+        "C": "six months before the end of the approval period",
+        "D": "and can be implemented without immediate approval as long as final approval is received within six months of submission"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e10-q38",
+      "question": "Which is a mandatory section of the shipboard Oil Pollution Emergency Plan?",
+      "options": {
+        "A": "Reporting requirements",
+        "B": "Removal equipment list",
+        "C": "Planned exercises",
+        "D": "List of individuals required to respond"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e10-q39",
+      "question": "Which is not a mandatory part of the Shipboard Oil Pollution Emergency Plan?",
+      "options": {
+        "A": "Diagrams",
+        "B": "Reporting requirements",
+        "C": "Steps to control a discharge",
+        "D": "National and local coordination"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e10-q40",
+      "question": "Pollution regulation requires that each scupper in an enclosed deck area have a __________.",
+      "options": {
+        "A": "mechanical means of closing",
+        "B": "wooden plug",
+        "C": "soft rubber plug",
+        "D": "two‐piece soft patch"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e10-q41",
+      "question": "According to the Coast Guard Pollution Prevention Regulations (33 CFR), what is the minimum number of bolts required in a temporarily connected standard ANSI coupling?",
+      "options": {
+        "A": "4 bolts",
+        "B": "2 bolts",
+        "C": "6 bolts",
+        "D": "8 bolts"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e10-q42",
+      "question": "Pollution Prevention Regulations, state that no person may transfer oil to or from a vessel unless _____________.",
+      "options": {
+        "A": "all parts of the transfer system have been properly lined up",
+        "B": "oil residue has been drained from all hoses",
+        "C": "an oil containment boom is available for immediate use",
+        "D": "a representative sample has been taken from the oil being received"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e10-q43",
+      "question": "According to the Pollution Prevention Regulations, the declaration of inspection is the ____________.",
+      "options": {
+        "A": "document signed by vessel and shore facility persons‐in‐charge declaring that all transfer requirements have been met",
+        "B": "paper issued by the Coast Guard marine inspector which allows you to conduct a transfer operation",
+        "C": "application you must complete and submit to the Coast Guard to have an inspector visit your vessel",
+        "D": "annual report submitted by vessel personnel to the Coast Guard declaring that all transfer equipment has been inspected"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e10-q44",
+      "question": "According to the Pollution Prevention Regulations, who makes the final decision of when oil transfer may begin?",
+      "options": {
+        "A": "The designated personin‐charge",
+        "B": "The senior deck officer present",
+        "C": "The captain of the port",
+        "D": "Any local Coast Guard representative"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e10-q45",
+      "question": "According to Pollution Prevention Regulations, if a cargo hose shows a small leak in its fabric, you may transfer oil after______________.",
+      "options": {
+        "A": "the hose is replaced",
+        "B": "the terminal foreman is notified",
+        "C": "the hose leak is securely wrapped",
+        "D": "a drip pan is placed under the leak"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e10-q46",
+      "question": "According to Pollution Prevention Regulations (33 CFR), the minimum number of bolts permitted in an ANSI standard flange on an oil hose is_______________.",
+      "options": {
+        "A": "four",
+        "B": "three",
+        "C": "six",
+        "D": "nine"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e10-q47",
+      "question": "The standard outside diameter pipelines to enable pipes of reception facilities to be connected with the ships discharge pipelines for residues from machinery bilges should be_________.",
+      "options": {
+        "A": "215 mm",
+        "B": "225 mm",
+        "C": "235 mm",
+        "D": "250 mm"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e10-q48",
+      "question": "Plastic material may be discharged overboard from a vessel if it is __________.",
+      "options": {
+        "A": "Prohibited to throw overboard",
+        "B": "3 miles from shore",
+        "C": "12 miles from shore",
+        "D": "25 miles from shore"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e10-q49",
+      "question": "One of the requirements for an oil tanker operating with Dedicated Clean Ballast shall be that it is equipped with_________.",
+      "options": {
+        "A": "An oil content meter",
+        "B": "A COW system",
+        "C": "Segregated Ballast Tanks and PL",
+        "D": "Two separate slop tanks"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e10-q50",
+      "question": "Why is it important for fuel oil tank not to be topped off when loading cold oil?",
+      "options": {
+        "A": "The change in its specific volume when heated may cause an overflow",
+        "B": "Air pockets may cause the fuel oil to bubble out of the ullage hole",
+        "C": "Increased viscosity of the product needs higher loading pressure which increases the chance of spill",
+        "D": "The fuelling valve may become stuck closed and cause the fuel oil to spill before the valve can be opened"
+      },
+      "correctOptionId": "A"
+    }
+  ]
+}

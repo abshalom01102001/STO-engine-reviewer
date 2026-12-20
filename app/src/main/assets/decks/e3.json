@@ -1,0 +1,558 @@
+{
+  "id": "e3",
+  "title": "STO Engine Competency 3",
+  "source": "University of Cebu-METC - Engine",
+  "questionCount": 50,
+  "questions": [
+    {
+      "id": "e3-q01",
+      "question": "With the squelch mode on the VHF__________",
+      "options": {
+        "A": "undesirable noise is suppressed",
+        "B": "another channel is chosen",
+        "C": "range is increased",
+        "D": "range is fixed"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e3-q02",
+      "question": "A polarisation of a radio wave is determined by a__________",
+      "options": {
+        "A": "position of the aerial",
+        "B": "length of the aerial",
+        "C": "height of the aerial",
+        "D": "width of the aerial"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e3-q03",
+      "question": "A VHF transmission range is mainly determined by__________",
+      "options": {
+        "A": "the height of the aerial",
+        "B": "the right position of the squelch‐adjustment",
+        "C": "the moment of propagation",
+        "D": "length of the aerial"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e3-q04",
+      "question": "Which radio frequency/channels are reserved for emergency communications?",
+      "options": {
+        "A": "2182 kHz/VHF channel 16",
+        "B": "2128 kHz/VHF channel 16",
+        "C": "2182 kHz/VHF channel 6",
+        "D": "2188 kHz/VHF channel 8"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e3-q05",
+      "question": "Wire antenna of 12 meters long is probably ___________.",
+      "options": {
+        "A": "A MF/HF‐antenna",
+        "B": "A VHS‐antenna",
+        "C": "An Inmarsat‐antenna",
+        "D": "None of the above"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e3-q06",
+      "question": "With the DCS format specified geographical area call besides a reference position the number of the full degree difference in longitude and latitude must be fed in:",
+      "options": {
+        "A": "Westerly and northerly direction",
+        "B": "All of the above",
+        "C": "Easterly and northerly direction",
+        "D": "Southerly and easterly direction"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e3-q07",
+      "question": "With the squelch mode on the VHF:",
+      "options": {
+        "A": "Undesirable noises is suppressed",
+        "B": "Another channel is choosen",
+        "C": "Range is increased",
+        "D": "Any of the above"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e3-q08",
+      "question": "Which VHF channel should be used for internship navigation safety communications?",
+      "options": {
+        "A": "Ch. 13",
+        "B": "Ch. 16",
+        "C": "Ch. 12",
+        "D": "Ch. 06"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e3-q09",
+      "question": "You are making ship‐to‐shore telephone calls on VHF. You should use the:",
+      "options": {
+        "A": "VHF‐FM service",
+        "B": "Emergency broadcast services",
+        "C": "Coastal harbor service",
+        "D": "High seas service"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e3-q10",
+      "question": "What do you call the communication within the ships emergency organization or communication within the shore emergency response team?",
+      "options": {
+        "A": "Internal communication",
+        "B": "External",
+        "C": "Shore to ship communication",
+        "D": "Shipboard communication"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e3-q11",
+      "question": "Calls, announcement and conversations from one station to another on board should be as brief as possible and consistent with _______ .",
+      "options": {
+        "A": "Intelligibility",
+        "B": "good message",
+        "C": "understandable",
+        "D": "loud"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e3-q12",
+      "question": "What is/are the content of table #1 of radiotelephony procedures? I. Nature of distress in code from the International code of signals II. Phonetic alphabets and figure spelling III. Position in code from the International code of signals",
+      "options": {
+        "A": "II only",
+        "B": "I only",
+        "C": "III only",
+        "D": "I, II &amp; III"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e3-q13",
+      "question": "What is/are the content of table #2 of radiotelephony procedures? I. Nature of distress in code from the International code of signals II. Phonetic alphabets and figure spelling III. Position in code from the International code of signals",
+      "options": {
+        "A": "III only",
+        "B": "I only",
+        "C": "II only",
+        "D": "I, II &amp; III"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e3-q14",
+      "question": "Vessel with an EPIRB, you must check _________.",
+      "options": {
+        "A": "the working of the charger and check the loaded condition of the battery",
+        "B": "if it is attached properly to e.g. the railing with the required line",
+        "C": "the date that the battery must be replaced",
+        "D": "Any of the above"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e3-q15",
+      "question": "What are the basic rules in training communications? I. Know what to say II. Get your idea across. III. Trainees must know you",
+      "options": {
+        "A": "I and II",
+        "B": "II only",
+        "C": "I only",
+        "D": "I, II and III"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e3-q16",
+      "question": "Which radio frequency/channels are reserved for emergency communications?",
+      "options": {
+        "A": "2182 kHz/VHF channel 16",
+        "B": "2128 kHz/VHF channel 16",
+        "C": "2182 kHz/VHF channel 6",
+        "D": "2188 kHz/VHF channel 8"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e3-q17",
+      "question": "You are underway and hear a vessel continuously sounding her fog whistle. This indicates the Other vessel:",
+      "options": {
+        "A": "Is in distress",
+        "B": "Desire to communicate by radio",
+        "C": "Desires a pilot",
+        "D": "Is aground"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e3-q18",
+      "question": "What is/are the content of table #3 of radiotelephony procedures? I. Nature of distress in code from the International code of signals II. Phonetic alphabets and figure spelling III. Position in code from the International code of signals",
+      "options": {
+        "A": "I only",
+        "B": "II only",
+        "C": "III only",
+        "D": "I, II &amp; III"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e3-q19",
+      "question": "Within territorial waters the use of transmitters is prohibited. In general this does not apply for:",
+      "options": {
+        "A": "Inmarsat‐C equipment",
+        "B": "MF‐equipment",
+        "C": "HF‐equipment",
+        "D": "All of the above"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e3-q20",
+      "question": "You are approaching a port when you see three lights in a vertical line. The upper and lower are green and the middle white. What does this mean?",
+      "options": {
+        "A": "A vessel may proceed only when it has received specific orders to do so.",
+        "B": "You may proceed with caution.",
+        "C": "Vessels may proceed. One way traffic",
+        "D": "Vessels may proceed. Two way traffic."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e3-q21",
+      "question": "You receive via the 8 MHz a DCS distress alert. The received DCS message is however distorted. The MMSI as well as the position are illegible. After listening at the 8 MHz telephone distress frequency, nothing is heard. This is because:",
+      "options": {
+        "A": "First an acknowledgement of a coastguard station must be received via the 8MHz",
+        "B": "You should have listened on the 2182 kHz",
+        "C": "Telephone signals in the same frequency band are generally weaker than DCS signals",
+        "D": "Choices presented are not possible"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e3-q22",
+      "question": "Acoustic feedback can arise__________",
+      "options": {
+        "A": "because the volume adjustment of the speaker is too high",
+        "B": "because outside noise is amplified by the loudspeaker in the microphone",
+        "C": "because the loudspeaker works as a microphone",
+        "D": "because the battery is strong"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e3-q23",
+      "question": "When onboard channel 16 is used for a shore radio‐connection, you always work__________.",
+      "options": {
+        "A": "simplex",
+        "B": "duplex",
+        "C": "semi‐duplex",
+        "D": "triplex"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e3-q24",
+      "question": "Automatic amplifier regulation is used to__________",
+      "options": {
+        "A": "reduce distortion of weak incoming signals",
+        "B": "reduce distortion of the strong incoming signal",
+        "C": "reduce noise if there is no signal",
+        "D": "increase incoming signal"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e3-q25",
+      "question": "You received a distress alert on HF Radio. What should you do?",
+      "options": {
+        "A": "Wait three minutes and if no acknowledgement is heard from a coast station you should relay the alert",
+        "B": "Relay the message immediately on 2182 kHz",
+        "C": "No response is necessary providing the vessel is more than 24 hours away",
+        "D": "Acknowledge receipt"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e3-q26",
+      "question": "With a distress alert via an Inmarsat‐A terminal it is recommended to use the telex‐mode because:",
+      "options": {
+        "A": "All vessels in the Ocean Region concerned can read it",
+        "B": "The telephone can cause misunderstanding through language problems or wrong interpretations",
+        "C": "The telephone is slower and more prone to interference",
+        "D": "None of the above"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e3-q27",
+      "question": "With the use of INMARSAT and digital selective calling, distress alerts can be received:",
+      "options": {
+        "A": "With the NAVTEX",
+        "B": "With reliability",
+        "C": "With ambiguity",
+        "D": "Manually"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e3-q28",
+      "question": "Which wave length applies to a frequency of 2000 kHz?",
+      "options": {
+        "A": "1500 meters",
+        "B": "15 meters",
+        "C": "150 meters",
+        "D": "200 mtr"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e3-q29",
+      "question": "What is the maximum range of a VHF radio‐set from ship to ship at sea.",
+      "options": {
+        "A": "200 Nautical Miles",
+        "B": "2 Nautical Miles",
+        "C": "20 Nautical Miles",
+        "D": "2000 Nautical miles"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e3-q30",
+      "question": "The legal type VHF‐antenna has a length of__________.",
+      "options": {
+        "A": "1 meter",
+        "B": "3.5 meters",
+        "C": "7 meters",
+        "D": "10 meters"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e3-q31",
+      "question": "The typical ?daylight‐frequencies? for long distance transmission are located in the__________",
+      "options": {
+        "A": "8 or 12 MHz‐band",
+        "B": "4 or 6 MHz‐band",
+        "C": "16 or 22 MHz‐band",
+        "D": "24 ‐ 26 MHz‐band"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e3-q32",
+      "question": "The squelch on the control panel of a VHF‐sat serves to__________",
+      "options": {
+        "A": "adjust the threshold level for admitting signals and refusing noise",
+        "B": "adjust the sound level of the signal received",
+        "C": "adjust the proportion of atmospheric noise in receiving the spoken word",
+        "D": "adjust the volume"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e3-q33",
+      "question": "Before a mariphone is installed on board, __________",
+      "options": {
+        "A": "a license must be issued",
+        "B": "contribution must be paid",
+        "C": "a letter of registration must be applied for",
+        "D": "the ship must pass the port state control inspection"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e3-q34",
+      "question": "Squelch mode serves to suppress__________",
+      "options": {
+        "A": "noise in speech‐breaks in an SSB‐signal",
+        "B": "noise in absence of an FM‐signal",
+        "C": "background noise in receiving a weak FM‐signal",
+        "D": "noise in transmission"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e3-q35",
+      "question": "What is meant by frequency?",
+      "options": {
+        "A": "time lapse of vibrations.",
+        "B": "number of vibrations",
+        "C": "number of vibrations per unit of time",
+        "D": "time of propagation"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e3-q36",
+      "question": "The sound‐level of the speaker on a MF/HF radiotelephony installation is adjusted through _________.",
+      "options": {
+        "A": "AF‐Gain",
+        "B": "RF‐Gain",
+        "C": "can not be adjusted",
+        "D": "trickle knob"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e3-q37",
+      "question": "What is the recommended connection between antenna and VHF?",
+      "options": {
+        "A": "coax cable connection",
+        "B": "three vein cable connection",
+        "C": "band cable connection",
+        "D": "single vein cable connection"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e3-q38",
+      "question": "What should you include in the body of a radio message seeking advice for a medical emergency at sea? I. the name and owner of the ship, its position and destination II. The patients name and next of kin III. The patients age, sex, nature of the emergency",
+      "options": {
+        "A": "I, II &amp; III",
+        "B": "I only",
+        "C": "II &amp; III",
+        "D": "I &amp; III"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e3-q39",
+      "question": "With all the responsibilities and work his position entails, the Master needs the _____ from his staffs? I. Acceptance and recognition II. Respect and compliance III. Support",
+      "options": {
+        "A": "I, II &amp; III",
+        "B": "I only",
+        "C": "I &amp; II",
+        "D": "II &amp; III"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e3-q40",
+      "question": "Long distance communication in the HF‐bands depends on__________",
+      "options": {
+        "A": "satellites",
+        "B": "ground wave",
+        "C": "ionisation layers",
+        "D": "dimmer setting"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e3-q41",
+      "question": "Which wave length applies to a frequency of 2000 kHz?",
+      "options": {
+        "A": "1500 meters",
+        "B": "15 meters",
+        "C": "150 meters",
+        "D": "200 mtr"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e3-q42",
+      "question": "What is the maximum range of a VHF radio‐set from ship to ship at sea.",
+      "options": {
+        "A": "200 Nautical Miles",
+        "B": "2 Nautical Miles",
+        "C": "20 Nautical Miles",
+        "D": "2000 Nautical miles"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e3-q43",
+      "question": "Which radio frequency/channels are reserved for emergency communications?",
+      "options": {
+        "A": "2182 kHz/VHF channel 16",
+        "B": "2128 kHz/VHF channel 16",
+        "C": "2182 kHz/VHF channel 6",
+        "D": "2188 kHz/VHF channel 8"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e3-q44",
+      "question": "The legal type VHF‐antenna has a length of__________.",
+      "options": {
+        "A": "1 meter",
+        "B": "3.5 meters",
+        "C": "7 meters",
+        "D": "10 meters"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e3-q45",
+      "question": "The typical “daylight‐frequencies” for long distance transmission are located in the__________",
+      "options": {
+        "A": "8 or 12 MHz‐band",
+        "B": "4 or 6 MHz‐band",
+        "C": "16 or 22 MHz‐band",
+        "D": "24 ‐ 26 MHz‐band"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e3-q46",
+      "question": "You hear on radiotelephone the word “SECURITE” spoken three times. This indicated that",
+      "options": {
+        "A": "A message about the safety of navigation will follow",
+        "B": "A message of an urgent nature about the safety of a ship will follow",
+        "C": "The sender is in distress and requests immediate assistance",
+        "D": "You should secure your radiotelephone"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e3-q47",
+      "question": "Wire antenna of 12 meters long is probably ___________.",
+      "options": {
+        "A": "A MF/HF‐antenna",
+        "B": "A VHS‐antenna",
+        "C": "An Inmarsat‐antenna",
+        "D": "None of the above"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e3-q48",
+      "question": "The squelch on the control panel of a VHF‐sat serves to__________",
+      "options": {
+        "A": "adjust the threshold level for admitting signals and refusing noise",
+        "B": "adjust the sound level of the signal received",
+        "C": "adjust the proportion of atmospheric noise in receiving the spoken word",
+        "D": "adjust the volume"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e3-q49",
+      "question": "With the DCS format specified geographical area call besides a reference position the number of the full degree difference in longitude and latitude must be fed in:",
+      "options": {
+        "A": "Westerly and northerly direction",
+        "B": "All of the above",
+        "C": "Easterly and northerly direction",
+        "D": "Southerly and easterly direction"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e3-q50",
+      "question": "With the VHF on board there has to be:",
+      "options": {
+        "A": "A license",
+        "B": "An updated copy of the “Wet op de telecomuniactievoorzieningen”",
+        "C": "A document showing that the radio equipment has been firm or person",
+        "D": "None of the above"
+      },
+      "correctOptionId": "A"
+    }
+  ]
+}

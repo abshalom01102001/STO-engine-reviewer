@@ -1,0 +1,558 @@
+{
+  "id": "e17",
+  "title": "STO Engine Competency 17",
+  "source": "University of Cebu-METC - Engine",
+  "questionCount": 50,
+  "questions": [
+    {
+      "id": "e17-q01",
+      "question": "Oil discharge in large quantities form ______ which will affect birds at sea and may strand on beaches if these do not disperse into the water as water droplets before reaching shore:",
+      "options": {
+        "A": "slicks",
+        "B": "patches",
+        "C": "spills",
+        "D": "emulsions"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e17-q02",
+      "question": "The inspection of portable fire extinguishers on a vessel must be _______________.",
+      "options": {
+        "A": "recorded by the person‐in‐charge",
+        "B": "accomplished by an authorized servicing representative",
+        "C": "completed every six months",
+        "D": "all of the above"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e17-q03",
+      "question": "Which of the following statements concerning immersion suits is correct?",
+      "options": {
+        "A": "The suits provide for limited body movement such as walking, climbing a ladder, and picking up small objects like a pencil.",
+        "B": "All models will automatically turn an unconscious person faceup in the water.",
+        "C": "The immersion suit seals in all body heat and provides protection against hypothermia for weeks.",
+        "D": "The suit is flameproof and provides protection to the wearer while swimming through burning oil."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e17-q04",
+      "question": "The external floatation bladder on an immersion suit should be inflated ____________.",
+      "options": {
+        "A": "after you enter the water",
+        "B": "before you enter the water",
+        "C": "after one hour in the water",
+        "D": "after you notice that your suit is losing buoyancy"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e17-q05",
+      "question": "Which of the following statements is TRUE concerning lifejackets?",
+      "options": {
+        "A": "Kapok lifejackets must have plastic‐covered pad inserts.",
+        "B": "Buoyant vests may be substituted for lifejackets.",
+        "C": "Lifejackets must always be worn with the same side facing outwards.",
+        "D": "Lifejackets are not designed to turn a persons face clear of the water when unconscious."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e17-q06",
+      "question": "Topping lifts and runners supporting flexible cargo hoses should be made fast to the ____________.",
+      "options": {
+        "A": "cleats",
+        "B": "capstan",
+        "C": "gypsy head",
+        "D": "manifold riser"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e17-q07",
+      "question": "To determine the number of portable fire extinguishers required on a mobile offshore drilling unit, you should check the _____________.",
+      "options": {
+        "A": "Certificate of Inspection",
+        "B": "hot work permit",
+        "C": "Safety of Life at Sea Certificate",
+        "D": "operations manual"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e17-q08",
+      "question": "Which of the following statements concerning immersion suits is correct?",
+      "options": {
+        "A": "After purchasing, the suit should be stowed in the storage bag in which it was received.",
+        "B": "Immersion suits should be worn while performing routine work on deck.",
+        "C": "During the annual maintenance, the front zipper should be lubricated using light machine oil or mineral oil.",
+        "D": "Any tear or leak will render the suit unserviceable and it must be replaced."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e17-q09",
+      "question": "How is the external flotation bladder of an immersion suit inflated?",
+      "options": {
+        "A": "It is inflated by blowing through an inflation tube.",
+        "B": "It is inflated by a small CO2 bottle that is automatically tripped when the front zipper is at the top of zipper track.",
+        "C": "It is inflated by a small CO2 bottle that is manually tripped.",
+        "D": "It inflates by sea water bleeding into the flotation bladder and reacting with a chemical"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e17-q10",
+      "question": "Which of the following statements describes the correct procedure for closing a watertight door?",
+      "options": {
+        "A": "Loosely set up one dog on the opposite side from the hinges, snugly set up two dogs on the hinge side, then evenly set up all the remaining dogs.",
+        "B": "Loosely set up two dogs adjacent to the hinges, snugly set up one dog on the opposite side from the hinges, then evenly set up all the remaining dogs.",
+        "C": "Snugly set up two dogs on the opposite side from the hinges, then evenly set up all the remaining dogs.",
+        "D": "Loosely set up one dog on the hinge side, snugly set up two dogs on the opposite side from the hinges, then evenly set up all the remaining dogs."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e17-q11",
+      "question": "Each emergency generator on a mobile offshore drilling unit, when tested, must be run under a full load for at least ___________.",
+      "options": {
+        "A": "two hours",
+        "B": "one hour",
+        "C": "ten hours",
+        "D": "four hours"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e17-q12",
+      "question": "You are testing the external inflation bladder on an immersion suit and find it has a very slow leak. Which of the actions listed should be taken?",
+      "options": {
+        "A": "Contact the manufacturer for repair instruction.",
+        "B": "Replace the suit.",
+        "C": "Replace the inflation bladder.",
+        "D": "Some leakage should be expected and a topping off tube is provided; no other action is necessary."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e17-q13",
+      "question": "While on watch aboard a 900 psi steam vessel, you suddenly hear a loud, piercing, high‐pitch noise. Which of the following actions should you take?,Move away from the noise to find a broom",
+      "options": {
+        "A": "then cautiously advance",
+        "B": "sweeping the handle ahead of you to locate the source.",
+        "C": "Vacate everyone from the engine room immediately, as this the preliminary signal that the steam smothering system is about to be released.",
+        "D": "Rapidly move towards the direction of the noise to investigate the probable source."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e17-q14",
+      "question": "There is a fire aft aboard your vessel. To help fight the fire, you should put the __________.",
+      "options": {
+        "A": "Bow into the wind and decrease speed",
+        "B": "wind off either beam",
+        "C": "Stern into the wind and increase speed",
+        "D": "Stern into the wind and decrease speed"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e17-q15",
+      "question": "To prevent the spread of fire by convection you should __________.",
+      "options": {
+        "A": "close all openings to the area",
+        "B": "shut off all electrical power",
+        "C": "remove combustibles from direct exposure",
+        "D": "cool the bulkhead around the fire"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e17-q16",
+      "question": "Which fire‐fighting equipment is most efficient and with least side effects in case of a large fire in the engine room?",
+      "options": {
+        "A": "Central gas extinguishing system and/or water fog.",
+        "B": "Sprinkler system",
+        "C": "Powder extinguishing system",
+        "D": "Central foam extinguishing system"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e17-q17",
+      "question": "Which of the following statements concerning immersion suits is correct?",
+      "options": {
+        "A": "During the annual maintenance, the front zipper should be lubricated with paraffin or beeswax.",
+        "B": "Immersion suits should be worn during routine work on deck to provide maximum protection.",
+        "C": "After purchasing, the suit should be removed from its storage bag and hung on a hanger where it will be readily accessible.",
+        "D": "Small leaks or tears may be repaired using the repair kit packed with thesuit."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e17-q18",
+      "question": "Where would you find a list of the lifesaving equipment onboard your supply boat?",
+      "options": {
+        "A": "Certificate of Inspection",
+        "B": "Ships articles",
+        "C": "Station bill",
+        "D": "U. S. Coast Guard Regulations"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e17-q19",
+      "question": "How does low expansion foam act as an extinguishing agent when dealing with oil fires?",
+      "options": {
+        "A": "By smothering and also providing some cooling",
+        "B": "By smothering only",
+        "C": "The heat from the fire causes the foam to produce an inert gas which gradually extinguishes the fire.",
+        "D": "By cooling only"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e17-q20",
+      "question": "Which of the following is false why there may not be enough oxygen in an enclosed space or tank?",
+      "options": {
+        "A": "Enclosed space has no proper circulation of air.",
+        "B": "Cargo inside may have absorb the oxygen.",
+        "C": "Oxygen is depleted as oxidation may have taken place.",
+        "D": "Tank may have been coated with preservatives."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e17-q21",
+      "question": "The spread of fire is prevented by __________.",
+      "options": {
+        "A": "removing combustibles from the endangered area",
+        "B": "heating surfaces adjacent to the fire",
+        "C": "increasing the oxygen supply",
+        "D": "All of the above"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e17-q22",
+      "question": "Fire in an engine compartment is best extinguished with carbon dioxide gas (CO2) and by __________.",
+      "options": {
+        "A": "completely closing the compartment",
+        "B": "leaving the compartment open to the air",
+        "C": "closing the compartment except for the ventilators",
+        "D": "increasing the air flow to the compartment by blowers"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e17-q23",
+      "question": "Each hand portable fire extinguisher must be marked with __________.",
+      "options": {
+        "A": "an identification number",
+        "B": "the name of the vessel on which it is located",
+        "C": "the date that it was installed",
+        "D": ". the names of the individuals qualified to use it"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e17-q24",
+      "question": "An immersion suit should be equipped with a/an ____________.",
+      "options": {
+        "A": "whistle, strobe light, and reflective tape",
+        "B": "air bottle for breathing",
+        "C": "whistle and handheld flare",
+        "D": "whistle, handheld flare, and sea dye marker"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e17-q25",
+      "question": "At the required fire drill conducted aboard a MODU, all persons must report to their stations and demonstrate their ability to perform the duties assigned to them ____________.",
+      "options": {
+        "A": "in the station bill",
+        "B": "by the tool pusher",
+        "C": "by the person conducting the drill",
+        "D": "at the previous safety meeting"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e17-q26",
+      "question": "The station bill shows each crew lifeboat station, their duties during abandonment, basic instructions, and _______________.",
+      "options": {
+        "A": "all emergency signals",
+        "B": "instructions for lowering the survival capsule",
+        "C": "the time each weekly drill will be held",
+        "D": "work schedule"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e17-q27",
+      "question": "The knife edges and gaskets of watertight doors should be _____________.",
+      "options": {
+        "A": "clean and uncoated",
+        "B": "lightly coated with tallow",
+        "C": "coated with petroleum jelly",
+        "D": "painted to prevent weathering"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e17-q28",
+      "question": "Personnel who are moving or handling material aboard ship should NOT follow which of the listed practices?",
+      "options": {
+        "A": "Throwing materials form high places to the deck.",
+        "B": "Signaling that all personnel are clear before lifting or lowering material.",
+        "C": "Examining material for sharp edges or protruding points before handling.",
+        "D": "Closing, tagging, or securing valves that permit entrance of steam, water, or air into a fitting or other equipment."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e17-q29",
+      "question": "During a fire drill on a vessel, which of the following actions is required to be carried out?",
+      "options": {
+        "A": "Each fire pump is to be started.",
+        "B": "The lifeboat is to be launched and operated.",
+        "C": "An inventory of rescue and fire equipment is to be taken.",
+        "D": "An inspection and inventory of fire hoses is to be made."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e17-q30",
+      "question": "The maximum number of personnel allowed on a personnel transfer basket is __________.",
+      "options": {
+        "A": "4",
+        "B": "2",
+        "C": "3",
+        "D": "5"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e17-q31",
+      "question": "Fire hose stations shall be marked in red letters and figures such as Fire Station No. \"1\", \"2\", \"3\", etc. The height of the letters and figures must be at least __________.",
+      "options": {
+        "A": "2 inches",
+        "B": "1/2 inch",
+        "C": "1 inch",
+        "D": "1‐1/2 inches"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e17-q32",
+      "question": "One of the requirements for an oil tanker operating with Dedicated Clean Ballast shall be that it is equipped with_________.",
+      "options": {
+        "A": "An oil content meter",
+        "B": "A COW system",
+        "C": "Segregated Ballast Tanks and PL",
+        "D": "Two separate slop tanks"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e17-q33",
+      "question": "Which activity will have the greatest fire‐fighting effect in case of a fire?",
+      "options": {
+        "A": "Extinguishing attempt is started immediately",
+        "B": "Call the Chief Officer",
+        "C": "All possible fire‐fighting equipment is brought to the scene",
+        "D": "All fire‐fighting teams are organized as soon as possible"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e17-q34",
+      "question": "When bunkering is complete, the hoses should be __________.",
+      "options": {
+        "A": "drained, blanked off, and stored securely",
+        "B": "cleaned internally with a degreaser",
+        "C": "washed out with hot soapy water",
+        "D": "stowed vertically and allowed to drain"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e17-q35",
+      "question": "If you observe any situation which presents a safety or pollution hazard during fuel transfer operations which action should you take first ?",
+      "options": {
+        "A": "Shut down the operation.",
+        "B": "Close the valves at the manifold.",
+        "C": "Notify the person in charge of the shore facility.",
+        "D": "Sound the general alarm."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e17-q36",
+      "question": "If you have a fire in the engine room, your first act should be to __________.",
+      "options": {
+        "A": "secure the fuel supply and ventilation to the engine room.",
+        "B": "discharge the fixed CO2 system into the engine room",
+        "C": "maneuver your vessel into the wind",
+        "D": "have all of your crew get into the liferaft"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e17-q37",
+      "question": "Which extinguishing agent is the best for use on electrical fires?",
+      "options": {
+        "A": "CO2",
+        "B": "Dry chemical",
+        "C": "Water fog",
+        "D": "Foam"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e17-q38",
+      "question": "Injuries resulting from slips and falls constitute the largest percentage of accidents that occur in the catering department. What shall be done to reduce this high accident rate?",
+      "options": {
+        "A": "Keep the floors and decks free from fat and grease.",
+        "B": "Ensure that slippery substances are not left where several persons are expected to be around.",
+        "C": "Install thermostat to avoid water from freezing to ice.",
+        "D": "Do not wash off all rubbish to prevent persons slipping."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e17-q39",
+      "question": "If heavy smoke is coming from the paint locker, the FIRST firefighting response should be to __________.",
+      "options": {
+        "A": "Secure the ventilation",
+        "B": "Enter and use a portable extinguisher",
+        "C": "Open the door to evaluate the extent of the fire",
+        "D": "Release the CO2 flooding system"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e17-q40",
+      "question": "Control of fire should be addressed __________.",
+      "options": {
+        "A": "immediately",
+        "B": "immediately after restoring vital services",
+        "C": "following control of flooding",
+        "D": "following establishment of fire boundaries"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e17-q41",
+      "question": "After an engine is started you should __________.",
+      "options": {
+        "A": "check operating pressures and temperatures, and check for leaks",
+        "B": "increase engine speed to insure adequate flow of oil to all parts of the engine",
+        "C": ". pay no attention unless there are unusual noises from the engine",
+        "D": "run the engine at idle until the temperature has increased"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e17-q42",
+      "question": "One of the limitations of foam as an extinguishing agent is that foam_____.",
+      "options": {
+        "A": "conducts electricity",
+        "B": "is corrosive and a hazard to fire fighters",
+        "C": "is heavier than oil and sinks below its surface",
+        "D": "cannot be made with salt water"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e17-q43",
+      "question": "Which statement is TRUE of a gasoline spill?",
+      "options": {
+        "A": "It is visible for a shorter time than a fuel oil spill.",
+        "B": "It does little harm to marine life.",
+        "C": "It is not covered by the pollution laws.",
+        "D": "It will sink more rapidly than crude oil."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e17-q44",
+      "question": "Which statement is FALSE regarding Halon as a fire extinguishing agent?",
+      "options": {
+        "A": "It is always non‐toxic.",
+        "B": "It is more effective than CO2.",
+        "C": "It is noncorrosive.",
+        "D": "It leaves no residue."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e17-q45",
+      "question": "Before CPR is started, you should ____________.",
+      "options": {
+        "A": "establish an open airway",
+        "B": "make the victim comfortable",
+        "C": "treat any bleeding wounds",
+        "D": "Insure the victim is conscious"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e17-q46",
+      "question": "A patient in shock should NOT be placed in which position?",
+      "options": {
+        "A": "Arms above their head",
+        "B": "On their side if unconscious",
+        "C": "Head down and feet up, no injuries to face or head",
+        "D": "Flat on their back with head and feet at the same level"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e17-q47",
+      "question": "What is a contingency plan for ships?",
+      "options": {
+        "A": "Plan for safety preparedness",
+        "B": "Plan for maintenance and repair",
+        "C": "Loading plan for general cargo",
+        "D": "Plan for next voyage"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e17-q48",
+      "question": "The scuppers had been plugged as required at the time an oil spill occurs on deck. After shutting down the transfer, the engineroom should first be informed and then __________.",
+      "options": {
+        "A": "spread an absorbent material, such as sawdust",
+        "B": "rig a fire hose and call for water on deck",
+        "C": "remove the plugs from the scuppers",
+        "D": "sound the general alarm"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e17-q49",
+      "question": "Fire hose couplings __________.",
+      "options": {
+        "A": "are made of bronze, brass, or soft alloy metals",
+        "B": "should be painted red in order to identify hose lengths",
+        "C": "are specially hardened to prevent crushing",
+        "D": "should be greased frequently"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e17-q50",
+      "question": "To ensure the early and efficient collection and exchange of security‐related information is one of the objectives of_______.",
+      "options": {
+        "A": "ISPS Code",
+        "B": "STCW Code",
+        "C": "Code of Safe Practice for the Handling of Cargo",
+        "D": "FTP Code"
+      },
+      "correctOptionId": "A"
+    }
+  ]
+}

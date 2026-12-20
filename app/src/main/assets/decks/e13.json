@@ -1,0 +1,558 @@
+{
+  "id": "e13",
+  "title": "STO Engine Competency 13",
+  "source": "University of Cebu-METC - Engine",
+  "questionCount": 50,
+  "questions": [
+    {
+      "id": "e13-q01",
+      "question": "You have abandoned ship and after two days in a raft, you can see an aircraft near the horizon apparently carrying out a search pattern. You should:",
+      "options": {
+        "A": "Use visual distress signals in conjunction with the EPIRB",
+        "B": "Turn on the strobe light on the top of the EPIRB",
+        "C": "Use the voice transmission capability of the EPIRB to guide the aircraft to your raft",
+        "D": "Switch the EPIRB to the homing signal mode"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e13-q02",
+      "question": "Part of the required equipment for a lifeboat includes______________ .",
+      "options": {
+        "A": "all of the above",
+        "B": "a boathook",
+        "C": "painter",
+        "D": "whistle"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e13-q03",
+      "question": "The following information must be given on the SART",
+      "options": {
+        "A": "the MMSI number",
+        "B": "date of replacement of the hydrostatic release unit",
+        "C": "date of replacement of the battery",
+        "D": "Don't know"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e13-q04",
+      "question": "The center of flotation of a vessel is the point in the waterplane __________.",
+      "options": {
+        "A": "about which the vessel lists and trims",
+        "B": "which coincides with the center of buoyancy",
+        "C": "which, in the absence of external forces, is always vertically aligned with the center of gravity",
+        "D": "which is shown in the hydrostatic tables as VCB"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e13-q05",
+      "question": "The bypass valve on a self‐contained breathing apparatus (SCBA) bypasses_____.",
+      "options": {
+        "A": "the regulator in an emergency",
+        "B": "a breathing bag containing excessive pressure",
+        "C": "oxygen to the atmosphere",
+        "D": "the regenerator in an emergency"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e13-q06",
+      "question": "Prior to entering a compartment containing an atmosphere potentially dangerous to life or health, you should don an approved self‐contained breathing apparatus. Which one of the listed devices is a self‐contained breathing apparatus?",
+      "options": {
+        "A": "A demand‐type breathing apparatus",
+        "B": "A fresh‐air breathing apparatus",
+        "C": "A canister‐type gas mask",
+        "D": "All of the above"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e13-q07",
+      "question": "Why should you wear a self‐contained breathing apparatus before entering the engine room after the fixed CO2 system has been discharged to combat a major fire?",
+      "options": {
+        "A": "Because carbon dioxide dilutes the oxygen concentration in the atmosphere and may cause asphyxiation.",
+        "B": "Because carbon dioxide breaks down in a fire into carbon monoxide which may cause blood poisoning in the person breathing this gas.",
+        "C": "Because carbon dioxide is a colorless and odorless gas that becomes highly toxic in the presence of high temperatures and will quickly incapacitate a person exposed to this gas.",
+        "D": "This action is unnecessary as carbon dioxide is not poisonous nor toxic but is a relatively harmless gas."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e13-q08",
+      "question": "What is a major advantage of the demand‐type self‐contained breathing apparatus?",
+      "options": {
+        "A": "The speed with which it can be put into operation is around 45 seconds.",
+        "B": "The equipment is lightweight and the wearer can work without difficulty in confined spaces.",
+        "C": "The average operating time is over an hour.",
+        "D": "The regulator is designed to provide the user with quick adjustments to the air supply by a knob located near the high pressure hose connection."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e13-q09",
+      "question": "Which of the components listed are interchangeable between different backpack self‐contained breathing apparatus produced by various manufacturers?",
+      "options": {
+        "A": "The facepiece",
+        "B": "The regulator",
+        "C": "The air cylinder",
+        "D": "All of the above"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e13-q10",
+      "question": "The bypass valve on a self‐contained breathing apparatus (SCBA) bypasses_____.",
+      "options": {
+        "A": "the regulator in an emergency",
+        "B": "a breathing bag containing excessive pressure",
+        "C": "oxygen to the atmosphere",
+        "D": "the regenerator in an emergency"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e13-q11",
+      "question": "Prior to entering a compartment containing an atmosphere potentially dangerous to life or health, you should don an approved self‐contained breathing apparatus. Which one of the listed devices is a self‐contained breathing apparatus?",
+      "options": {
+        "A": "A demand‐type breathing apparatus",
+        "B": "A fresh‐air breathing apparatus",
+        "C": "A canister‐type gas mask",
+        "D": "All of the above"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e13-q12",
+      "question": "What is a major advantage of using a positive pressure type self‐contained breathing apparatus?",
+      "options": {
+        "A": "The speed with which it can be put into operation is around 45 seconds.",
+        "B": "The equipment is lightweight and the wearer can work without difficulty in confined spaces.",
+        "C": "The average operating time is over an hour.",
+        "D": "Facial hair will not affect the mask performance."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e13-q13",
+      "question": "Which of the components listed are interchangeable between different backpack self‐contained breathing apparatus produced by various manufacturers?",
+      "options": {
+        "A": "The facepiece",
+        "B": "The regulator",
+        "C": "The air cylinder",
+        "D": "All of the above"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e13-q14",
+      "question": "The purpose of the tripping line on a sea anchor is to __________.",
+      "options": {
+        "A": "aid in its recovery",
+        "B": "aid in casting off",
+        "C": "direct the drift of the vessel",
+        "D": "maintain maximum resistance to broaching"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e13-q15",
+      "question": "A rigid lifesaving device designed for a group of survivors to hold on to while in the water is defined as a_________________.",
+      "options": {
+        "A": "buoyant apparatus",
+        "B": "life raft",
+        "C": "life cushion",
+        "D": "life preserver"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e13-q16",
+      "question": "Fire and lifeboat stations are required to be listed In the________ .",
+      "options": {
+        "A": "muster list",
+        "B": "ship's articles",
+        "C": "bunk card",
+        "D": "official log book"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e13-q17",
+      "question": "When a sea anchor is used in landing stern first in a heavy surf, sternway is checked by __________.",
+      "options": {
+        "A": "slacking the tripping line and towing the sea anchor by the holding line",
+        "B": "slacking the tripping line and towing the sea anchor from the stern",
+        "C": "towing with the tripping line and leaving the holding line slack",
+        "D": "towing the apex end forward with the tripping line"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e13-q18",
+      "question": "While adrift in an inflatable liferaft in hot, tropical weather __________.",
+      "options": {
+        "A": "deflating the floor panels may help to cool personnel",
+        "B": "the canopy should be deflated so that it will not block cooling breezes",
+        "C": "the pressure valve may be periodically opened to prevent excessive air pressure",
+        "D": "the entrance curtains should never be opened"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e13-q19",
+      "question": "What is a major advantage of using a positive pressure type self‐contained breathing apparatus?",
+      "options": {
+        "A": "The speed with which it can be put into operation is around 45 seconds.",
+        "B": "The equipment is lightweight and the wearer can work without difficulty in confined spaces.",
+        "C": "The average operating time is over an hour.",
+        "D": "Facial hair will not affect the mask performance."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e13-q20",
+      "question": "Why should you wear a self‐contained breathing apparatus before entering the engine room after the fixed CO2 system has been discharged to combat a major fire?",
+      "options": {
+        "A": "Because carbon dioxide dilutes the oxygen concentration in the atmosphere and may cause asphyxiation.",
+        "B": "Because carbon dioxide breaks down in a fire into carbon monoxide which may cause blood poisoning in the person breathing this gas.",
+        "C": "Because carbon dioxide is a colorless and odorless gas that becomes highly toxic in the presence of high temperatures and will quickly incapacitate a person exposed to this gas.",
+        "D": "This action is unnecessary as carbon dioxide is not poisonous nor toxic but is a relatively harmless gas."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e13-q21",
+      "question": "You have abandoned ship and are in charge of a liferaft. How much water per day should you permit each occupant to drink after the first 24 hours?",
+      "options": {
+        "A": "1 pint",
+        "B": "1 can",
+        "C": "1 quart",
+        "D": "1 gallon"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e13-q22",
+      "question": "How often must inspection of proper working of the EPIRB ?s and SART ?s take place on board? Once per__________",
+      "options": {
+        "A": "week",
+        "B": "14 days",
+        "C": "month",
+        "D": "Don't know"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e13-q23",
+      "question": "Which is TRUE concerning immersion suits and their use?",
+      "options": {
+        "A": "They provide sufficient flotation to do away with the necessity of wearing a life jacket.",
+        "B": "A puncture in the suit will not appreciably reduce its value.",
+        "C": "They should be tight fitting.",
+        "D": "Only a light layer of clothing may be worn underneath."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e13-q24",
+      "question": "A life float on a fishing vessel must be equipped with __________.",
+      "options": {
+        "A": "pendants",
+        "B": "a righting line",
+        "C": "red hand flares",
+        "D": "drinking water"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e13-q25",
+      "question": "How are lifelines attached to a life float?",
+      "options": {
+        "A": "Securely attached around the outside in bights no longer than three feet",
+        "B": "By serving",
+        "C": "By splicing one end of the line around the apparatus",
+        "D": "With an approved safety hook or shackle"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e13-q26",
+      "question": "Which type of EPIRB must each ocean‐going ship carry?",
+      "options": {
+        "A": "Category 1",
+        "B": "Class A",
+        "C": "Class B",
+        "D": "Class C"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e13-q27",
+      "question": "The number 2 lifeboat on a tanker would be __________.",
+      "options": {
+        "A": "forwardmost on the port side",
+        "B": "forwardmost on the starboard side",
+        "C": "abaft #1 lifeboat port side",
+        "D": "abaft #1 lifeboat starboard side"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e13-q28",
+      "question": "The greatest effect on stability occurs from loose liquids flowing __________.",
+      "options": {
+        "A": "in and out of a vessel that is holed in a wing tank",
+        "B": "from side to side in the tanks of the vessel",
+        "C": "from fore to aft in the tanks of a vessel",
+        "D": "in and out of a vessel that is holed in a peak tank"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e13-q29",
+      "question": "The greatest effect on stability occurs from loose liquids flowing __________.",
+      "options": {
+        "A": "in and out of a vessel that is holed in a wing tank",
+        "B": "from side to side in the tanks of the vessel",
+        "C": "from fore to aft in the tanks of a vessel",
+        "D": "in and out of a vessel that is holed in a peak tank"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e13-q30",
+      "question": "Which one of the given requirements regarding survival craft muster and embarkation arrangements corresponds to the present SOLAS regulations?",
+      "options": {
+        "A": "Muster and embarkation stations shall be readily accessible from accommodation and work areas.",
+        "B": "Muster and embarkation stations are to be arranged separately to improve working conditions.",
+        "C": "Searchlights to be provided at the launching station.",
+        "D": "Davit‐launched survival craft muster and embarkation stations shall not be arranged to enable stretchers to be placed in survival craft."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e13-q31",
+      "question": "The number 2 lifeboat on a tanker would be found __________.",
+      "options": {
+        "A": "on the port side",
+        "B": "on the starboard side",
+        "C": "abaft #1 lifeboat on the port side",
+        "D": "abaft #1 lifeboat on the starboard side"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e13-q32",
+      "question": "The Muster List shall show the duties assigned to members of the crew. Which of the following duties shall be included in the \"muster list\" according to present regulations?",
+      "options": {
+        "A": "Closing of watertight doors, fire doors, valves, scuppers, side scuttles, skylights.",
+        "B": "Preparation of immersion suits and thermo protective aids for the ship's passengers.",
+        "C": "Preparation of survival craft's Emergency Positions Indicating Radio Beacons.",
+        "D": "Operation of the vessel's propulsion system."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e13-q33",
+      "question": "To disengage a survival craft suspended from the cable above the water, you must pull the safety pin and __________.",
+      "options": {
+        "A": "pull the hook release handle and use the ratchet bar",
+        "B": "pull the hook release handle",
+        "C": "use the ratchet bar and depress the retainer",
+        "D": "pull the hook release handle and depress the retainer"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e13-q34",
+      "question": "Most enclosed lifeboats will right themselves after capsizing IF the __________.",
+      "options": {
+        "A": "passengers are strapped to their seats",
+        "B": "sea anchor is deployed to windward",
+        "C": "fuel tanks are not less than half full",
+        "D": "lower ballast tanks are filled with water"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e13-q35",
+      "question": "A liferaft which has inflated bottom‐up on the water __________.",
+      "options": {
+        "A": "should be righted by standing on the carbon dioxide cylinder, holding the righting straps, and leaning backwards",
+        "B": "should be righted by standing on the life line, holding the righting straps, and leaning backwards",
+        "C": "will right itself when the canopy tubes inflate",
+        "D": "must be cleared of the buoyant equipment before it will right itself"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e13-q36",
+      "question": "A liferaft which has inflated bottom‐up on the water __________.",
+      "options": {
+        "A": "should be righted by standing on the carbon dioxide cylinder, holding the righting straps, and leaning backwards",
+        "B": "should be righted by standing on the life line, holding the righting straps, and leaning backwards",
+        "C": "will right itself when the canopy tubes inflate",
+        "D": "must be cleared of the buoyant equipment before it will right itself"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e13-q37",
+      "question": "The Master shall insure that the Emergency Position Indicating Radio beacon (EPIRB) is __________.",
+      "options": {
+        "A": "tested monthly",
+        "B": "tested annually",
+        "C": "secured inside the wheelhouse",
+        "D": "secured in the emergency locker"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e13-q38",
+      "question": "The vessel's Emergency Position Indicating Radio beacon (EPIRB) must be tested __________.",
+      "options": {
+        "A": "monthly",
+        "B": "weekly",
+        "C": "every 2 months",
+        "D": "every 3 months"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e13-q39",
+      "question": "While wearing a self‐contained breathing apparatus the alarm bell begins ringing. Which of the following conditions does this indicates? I. There is a 4‐5 minute supply of air remaining in the air cylinder II. There is approximately 500 psi (3.5 Mpa) of p",
+      "options": {
+        "A": "I, II & III",
+        "B": "I only",
+        "C": "I & II",
+        "D": "II & III"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e13-q40",
+      "question": "What should you do when the alarm bell on a self‐contained breathing apparatus sounds?",
+      "options": {
+        "A": "Immediately evacuate the contaminated area",
+        "B": "Open the bypass valve on the regulator and immediately evacuate the contaminated area.",
+        "C": "Move the reserve lever to the `reserve' position on the regulator and immediately evacuate the area when it sounds again.",
+        "D": "Move the tank selector lever to the full tank position and reset the alarm so you can evacuate the area when it sounds again."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e13-q41",
+      "question": "While donning the positive ‐pressure self‐contained breathing apparatus, you discover that the air cylinder pressure gage and the regulator pressure gage differ from each other by 500 psi. Which of the listed action should you consider as appropriate?",
+      "options": {
+        "A": "Replace the defective gages with a new pair from the spare parts inventory.",
+        "B": "Replace the air cylinder.",
+        "C": "Assume that the lower gage reading is correct.",
+        "D": "Take the average of the two gages as the correct pressure."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e13-q42",
+      "question": "While wearing a self‐contained breathing apparatus the alarm bell begins ringing. Which of the following conditions does this indicates? I. There is a 4‐5 minute supply of air remaining in the air cylinder II. There is approximately 500 psi (3.5 Mpa) of p",
+      "options": {
+        "A": "I, II &amp; III",
+        "B": "I only",
+        "C": "I &amp; II",
+        "D": "II &amp; III"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e13-q43",
+      "question": "While wearing a self‐contained breathing apparatus, the user must be aware of the bulkiness of the unit in order to avoid confined spaces. Of what other limitations should the user be aware? I. The weight of the unit changes the users center of gravity II",
+      "options": {
+        "A": "I, II &amp; III",
+        "B": "I only",
+        "C": "I &amp; II",
+        "D": "II &amp; III"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e13-q44",
+      "question": "What should you do when the alarm bell on a self‐contained breathing apparatus sounds?",
+      "options": {
+        "A": "Immediately evacuate the contaminated area",
+        "B": "Open the bypass valve on the regulator and immediately evacuate the contaminated area.",
+        "C": "Move the reserve lever to the `reserve position on the regulator and immediately evacuate the area when it sounds again.",
+        "D": "Move the tank selector lever to the full tank position and reset the alarm so you can evacuate the area when it sounds again."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e13-q45",
+      "question": "While donning the positive ‐pressure self‐contained breathing apparatus, you discover that the air cylinder pressure gage and the regulator pressure gage differ from each other by 500 psi. Which of the listed action should you consider as appropriate?",
+      "options": {
+        "A": "Replace the defective gages with a new pair from the spare parts inventory.",
+        "B": "Replace the air cylinder.",
+        "C": "Assume that the lower gage reading is correct.",
+        "D": "Take the average of the two gages as the correct pressure."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e13-q46",
+      "question": "A life float on a fishing vessel must be equipped with __________.",
+      "options": {
+        "A": "pendants",
+        "B": "a righting line",
+        "C": "red hand flares",
+        "D": "drinking water"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e13-q47",
+      "question": "Your vessel is equipped with totally enclosed lifeboats. Which statement is TRUE when the boat is enveloped in flames?",
+      "options": {
+        "A": "An air tank will provide about ten minutes of air for the survivors and the engine.",
+        "B": "A water spray system to cool the outside of the boat is operated by a high‐volume manual pump.",
+        "C": "The motor takes its air supply from outside the lifeboat to prevent asphyxiation of the crew.",
+        "D": "The ventilators will automatically close by the action of fusible links."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e13-q48",
+      "question": "Most lifeboats are equipped with __________.",
+      "options": {
+        "A": "unbalanced rudders",
+        "B": "balanced rudders",
+        "C": "contraguide rudders",
+        "D": "straight rudders"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e13-q49",
+      "question": "What should you do with your EPIRB if you are in a life raft during storm conditions?",
+      "options": {
+        "A": "bring it inside the life raft and leave it on",
+        "B": "bring it inside the life raft and turn it off until the storm passes",
+        "C": "bring it inside the life raft and turn it off until the storm passes",
+        "D": "bring it inside the life raft and turn it off until the storm passes"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e13-q50",
+      "question": "To turn over an inflatable liferaft that is upside down, you should pull on the __________.",
+      "options": {
+        "A": "righting strap",
+        "B": "canopy",
+        "C": "manropes",
+        "D": "sea painter"
+      },
+      "correctOptionId": "A"
+    }
+  ]
+}

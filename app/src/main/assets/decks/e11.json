@@ -1,0 +1,558 @@
+{
+  "id": "e11",
+  "title": "STO Engine Competency 11",
+  "source": "University of Cebu-METC - Engine",
+  "questionCount": 50,
+  "questions": [
+    {
+      "id": "e11-q01",
+      "question": "A vessel would be referred to as \"tender\" when the weight of the cargo is __________.",
+      "options": {
+        "A": "concentrated high and the double bottoms are empty",
+        "B": "evenly distributed vertically and the double bottoms are full",
+        "C": "concentrated low and the double bottoms are empty",
+        "D": "concentrated low and the double bottoms are full"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e11-q02",
+      "question": "GM is a measure of______.",
+      "options": {
+        "A": "The initial stability of the vessel",
+        "B": "The amount of reserve bouyancy",
+        "C": "both A & B",
+        "D": "neither A nor B"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e11-q03",
+      "question": "What will happen when cargo is shifted from the main deck into the lower hold of a vessel?",
+      "options": {
+        "A": "The GM will increase.",
+        "B": "The metacenter will move upward.",
+        "C": "The center of buoyancy will move upward.",
+        "D": "All of the above"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e11-q04",
+      "question": "A negative metacentric height __________.",
+      "options": {
+        "A": "should always be immediately corrected",
+        "B": "will always cause a vessel to capsize",
+        "C": "always results from off‐center weights",
+        "D": "All of the above are correct"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e11-q05",
+      "question": "On a tanker vessel, what is the required combined capacity of the inert gas generating system as compared to the total capacity of all the cargo pumps which can be operated simultaneously?",
+      "options": {
+        "A": "1.25",
+        "B": "0.5",
+        "C": "0.75",
+        "D": "1"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e11-q06",
+      "question": "Each inert gas system must be designed to supply the cargo tank with a gas, or mixture of gases, that has an oxygen content by volume of _____.",
+      "options": {
+        "A": "5% or less",
+        "B": "10% or less",
+        "C": "15% or less",
+        "D": "20% or less"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e11-q07",
+      "question": "What is the required gas supply capacity of an inert gas system?",
+      "options": {
+        "A": "125% of cargo pump capacity",
+        "B": "125% of forced draft rate",
+        "C": "125% of shore side loading rate",
+        "D": "125% of fan capacity"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e11-q08",
+      "question": "The difference between the initial trim of a vessel and the trim after anew load condition is known as ____________.",
+      "options": {
+        "A": "change of trim",
+        "B": "angle of list",
+        "C": "angle of trim",
+        "D": "change of draft"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e11-q09",
+      "question": "Static water pressure of a hull of a ship is greatest at the _____.",
+      "options": {
+        "A": "Keel",
+        "B": "Bow",
+        "C": "Stern",
+        "D": "Boot topping"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e11-q10",
+      "question": "When securing the operation of an inert gas system the final step should be _____.",
+      "options": {
+        "A": "Secure the salt water supply to the scrubber",
+        "B": "Close the deck isolating valve",
+        "C": "Close the flue gas isolating valve",
+        "D": "Secure the inert gas blower"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e11-q11",
+      "question": "On a tanker vessel, what is the required combined capacity of the inert gas generating system as compared to the total capacity of all the cargo pumps which can be operated simultaneously?",
+      "options": {
+        "A": "1.25",
+        "B": "0.5",
+        "C": "0.75",
+        "D": "1"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e11-q12",
+      "question": "Each inert gas system must be designed to supply the cargo tank with a gas, or mixture of gases, that has an oxygen content by volume of _____.",
+      "options": {
+        "A": "5% or less",
+        "B": "10% or less",
+        "C": "15% or less",
+        "D": "20% or less"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e11-q13",
+      "question": "What is the required gas supply capacity of an inert gas system?",
+      "options": {
+        "A": "125% of cargo pump capacity",
+        "B": "125% of forced draft rate",
+        "C": "125% of shore side loading rate",
+        "D": "125% of fan capacity"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e11-q14",
+      "question": "Each vessel designed to carry more than 49 passengers must have _____.",
+      "options": {
+        "A": "A collision bulkhead",
+        "B": "A continuous longitudinal watertight bulkhead",
+        "C": "At least one watertight bulkhead to prevent fire advancement for 2 hours",
+        "D": "A minimum of four watertight bulkheads"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e11-q15",
+      "question": "Static water pressure of a hull of a ship is greatest at the _____.",
+      "options": {
+        "A": "Keel",
+        "B": "Bow",
+        "C": "Stern",
+        "D": "Boot topping"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e11-q16",
+      "question": "When securing the operation of an inert gas system the final step should be _____.",
+      "options": {
+        "A": "Secure the salt water supply to the scrubber",
+        "B": "Close the deck isolating valve",
+        "C": "Close the flue gas isolating valve",
+        "D": "Secure the inert gas blower"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e11-q17",
+      "question": "An inert gas system incorporating a separately fired inert gas generator shall be provided with visual and audible alarms to indicate failure of the power supply to the generator, the automatic control system and _____.",
+      "options": {
+        "A": "Insufficient fuel supply",
+        "B": "Cooling water flow",
+        "C": "Combustion air temp too low high sea water temperature",
+        "D": "High sea water temperature"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e11-q18",
+      "question": "Which of the following methods is used to supply inert gas from a flue gas system to the cargo tanks?",
+      "options": {
+        "A": "High capacity fan",
+        "B": "Exhaust gas pressure",
+        "C": "Inert gas compressor",
+        "D": "Natural aspiration"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e11-q19",
+      "question": "The component in an inert gas system use for cleaning the gas of solid and sulfur combustion products, while simultaneously cooling the inert gas, is called the _____.",
+      "options": {
+        "A": "Scrubber",
+        "B": "Filter",
+        "C": "Cooler",
+        "D": "Purifier"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e11-q20",
+      "question": "If a vessel loses its reserve buoyancy, it will ________________.",
+      "options": {
+        "A": "most likely sink",
+        "B": "float upright with the main deck awash",
+        "C": "capsize and float on its side",
+        "D": "remain unaffected if the hull remains intact"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e11-q21",
+      "question": "The purpose of the deck seal in an inner gas system is to prevent _____.",
+      "options": {
+        "A": "Flow reversal of tank vapors into the machinery space",
+        "B": "Flue gas escaping to atmosphere",
+        "C": "Inert gas escaping to atmosphere",
+        "D": "Air entering inert gas system"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e11-q22",
+      "question": "A vessel which is subjected to hogging _____.",
+      "options": {
+        "A": "Has its main deck plating under tensile stress.",
+        "B": "Has its main deck under compressive stress.",
+        "C": "Has its bottom plate under tensile stress.",
+        "D": "Has its bottom plating under ductile stress."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e11-q23",
+      "question": "Excessive recirculation of inert gas is _____.",
+      "options": {
+        "A": "Undesirable and it may lead to high oxygen content of the inert gas",
+        "B": "Highly recommended",
+        "C": "Likely to over pressurize the cargo tanks",
+        "D": "Likely to overheat the deck water seal"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e11-q24",
+      "question": "Which of the following methods of finished applications is/are considered to be satisfactory for resisting corrosion? I. Electroplating with cadmium II Sherardizing III. Galvanizing",
+      "options": {
+        "A": "I, II &amp; III",
+        "B": "I only",
+        "C": "I &amp; II",
+        "D": "II &amp; III"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e11-q25",
+      "question": "Where are self‐closing doors required on a vessel?",
+      "options": {
+        "A": "in each stair tower",
+        "B": "In the galley",
+        "C": "To each sleeping room",
+        "D": "To the engine room"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e11-q26",
+      "question": "Yawing is the angular motion of the vessel about what axis?",
+      "options": {
+        "A": "Vertical",
+        "B": "Longitudinal",
+        "C": "Transverse",
+        "D": "Centerline"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e11-q27",
+      "question": "Which of the listed functions is the purpose of a gas scrubber in an inert gas generation system?",
+      "options": {
+        "A": "Cools the inert gas",
+        "B": "Maintains the oxygen content at 5% by volume",
+        "C": "Drains off static electricity in the inert gas",
+        "D": "Maintains the water seal on the gas main"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e11-q28",
+      "question": "The purpose of swash bulkheads is to _____.",
+      "options": {
+        "A": "Reduce liquid movement and surging within a tank",
+        "B": "Minimize the effect of a listing condition",
+        "C": "Restrict flooding within a tank",
+        "D": "Separate cargoes in a common tank"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e11-q29",
+      "question": "When a vessel is inclined, the tendency for it to return to its original position is caused by the _______________.",
+      "options": {
+        "A": "movement of the center of buoyancy toward the low side of the vessel",
+        "B": "movement of the center of gravity",
+        "C": "upward movement of the center of floatation",
+        "D": "increased free surface in the buoyant wedge"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e11-q30",
+      "question": "Penetrations and openings in watertight bulkheads in a vessel of less than 100 gross tons must _____.",
+      "options": {
+        "A": "Be kept as high and as far inboard as practicable.",
+        "B": "Only be placed in transverse watertight bulk heads that extend to the bulwark deck.",
+        "C": "Be provided with non‐packed slip joints for expansion to permit passage of piping of electric cable.",
+        "D": "Incorporate approved sluice valves."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e11-q31",
+      "question": "The result of a blow delivered by a heavy sea causing rapid vibrations of the elastic portions of the ships hull is identified as _____.",
+      "options": {
+        "A": "Pounding",
+        "B": "Pitching",
+        "C": "Hogging",
+        "D": "Sagging"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e11-q32",
+      "question": "The double bottom in a vessel is a space comprised of _____.",
+      "options": {
+        "A": "Compartments between the inner and outer bottoms",
+        "B": "Plating forming the engine room tank top",
+        "C": "Doubler plating installed over the flat keel plate",
+        "D": "A watertight boundary formed by the inner and outer bottoms"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e11-q33",
+      "question": "Which of the following describes the purpose of a striker or doubler plate?",
+      "options": {
+        "A": "Provides landing surface of the sounding bob of a tank sounding tape",
+        "B": "Provides a surface for the application of force, or the installation of machinery",
+        "C": "Absorbs machinery vibration",
+        "D": "Prevents valve stem over travel"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e11-q34",
+      "question": "What standard mathematical formula is commonly used to calculate a vessels waterplane area for stability purposes?",
+      "options": {
+        "A": "Simpson Rule",
+        "B": "Standard Logarithmic Rule",
+        "C": "Reynolds Number Rule",
+        "D": "Pythagorean Rule"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e11-q35",
+      "question": "Angular motion about the vertical axis of a vessel is known as _____________.",
+      "options": {
+        "A": "yaw",
+        "B": "surge",
+        "C": "hog",
+        "D": "roll"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e11-q36",
+      "question": "The part of deck machinery that is known as the bitter end, is the _____________.",
+      "options": {
+        "A": "end of anchor chain fastened to the vessel",
+        "B": "looped end of the mooring cable",
+        "C": "end of chain shackled to the anchor",
+        "D": "fixed end of the mooring cable fastened to mooring winch drum"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e11-q37",
+      "question": "A vessel's stability normally increases when tanks are ballasted because the vessel's______.",
+      "options": {
+        "A": "center of gravity is lowered",
+        "B": "center of buoyancy is lowered",
+        "C": "reserve buoyancy is increased",
+        "D": "freeboard is increased"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e11-q38",
+      "question": "The volume of all watertight enclosed spaces above water line is called_________.",
+      "options": {
+        "A": "reserved bouyancy",
+        "B": "freeboard",
+        "C": "free surface",
+        "D": "marginal stability"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e11-q39",
+      "question": "Which statement is TRUE of a stiff vessel?",
+      "options": {
+        "A": "She will have a large metacentric height.",
+        "B": "Her period of roll will be large due to her large metacentric height.",
+        "C": "She will have an unusually high center of gravity.",
+        "D": "She will pitch heavily."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e11-q40",
+      "question": "Addition of weight to a vessel will ALWAYS __________.",
+      "options": {
+        "A": "reduce reserve buoyancy",
+        "B": "increase righting moments",
+        "C": "increase GM",
+        "D": "All of the above"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e11-q41",
+      "question": "In regards to the center of bouyancy, which of the following statement is correct?",
+      "options": {
+        "A": "It is located in the same position regardless of displacement",
+        "B": "It moves toward the low side of an inclines vessel",
+        "C": "It moves toward the high side of an inclines vessel",
+        "D": "It is the measure of metacentric height"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e11-q42",
+      "question": "A continual change in the list, or trim of any floating MODU indicates______________ .",
+      "options": {
+        "A": "progressive flooding",
+        "B": "negative 'GM'",
+        "C": "structural failure",
+        "D": "an immediate need to counter flood"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e11-q43",
+      "question": "Where should you pay particular attention to be able to maintain adequate stability in loading deck cargo?",
+      "options": {
+        "A": "The vertical distribution of the deck cargo",
+        "B": "The horizontal distribution of the deck cargo",
+        "C": "The under deck cargo",
+        "D": "The cargo in the lower hold"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e11-q44",
+      "question": "Which factor has the greatest effect on the value of the free surface correction?",
+      "options": {
+        "A": "The width of the tank",
+        "B": "The length of the tank",
+        "C": "The draft of the vessel",
+        "D": "The specific gravity of the liquid in the tank"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e11-q45",
+      "question": "The tendency of a ship to resist a change in trim is call_______.",
+      "options": {
+        "A": "longitudinal stability",
+        "B": "the righting arm couple",
+        "C": "metacentric height",
+        "D": "transverse inclination"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e11-q46",
+      "question": "When making a turn (course change) on most merchant ships, the vessel will heel outwards if __________.",
+      "options": {
+        "A": "G is above the center of lateral resistance",
+        "B": "the vessel has very little draft",
+        "C": "G is below the center of lateral resistance",
+        "D": "the vessel is deeply laden"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e11-q47",
+      "question": "An intact bouyancy means________.",
+      "options": {
+        "A": "an intact space below the flooded area",
+        "B": "the volume of all intact spaces above the waterline",
+        "C": "an intact space when flooded will not cause the vessel to sink",
+        "D": "the space where all the vertical upward forces of buoyancy are considered to be concentrated"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e11-q48",
+      "question": "The difference between the initial trim of a vessel and the trim after anew load condition is known as ____________.",
+      "options": {
+        "A": "change of trim",
+        "B": "angle of list",
+        "C": "angle of trim",
+        "D": "change of draft"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e11-q49",
+      "question": "An inert gas system is designed to reduce the possibility of tank explosion by _____.",
+      "options": {
+        "A": "Reducing the oxygen concentration below levels necessary for combustion",
+        "B": "Eliminating sparks and fire in the vicinity of cargo tanks",
+        "C": "Removing all hydrocarbon gases from the cargo tanks",
+        "D": "Blanketing cargo tanks with inert foam"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e11-q50",
+      "question": "Which of the following conditions will result in an automatic shut down of the flue gas inert gas system?",
+      "options": {
+        "A": "High temperature gas discharge from inert gas blowers",
+        "B": "Oxygen content of the gas falls below 5%",
+        "C": "Low temperature water leaving the scrubber seal",
+        "D": "High temperature gas entering the scrubber"
+      },
+      "correctOptionId": "A"
+    }
+  ]
+}

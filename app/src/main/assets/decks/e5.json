@@ -1,0 +1,558 @@
+{
+  "id": "e5",
+  "title": "STO Engine Competency 5",
+  "source": "University of Cebu-METC - Engine",
+  "questionCount": 50,
+  "questions": [
+    {
+      "id": "e5-q01",
+      "question": "The ability of lubricating oil to resist viscosity changes during temperature changes is indicated by the________.",
+      "options": {
+        "A": "viscosity index number",
+        "B": "American Petroleum Institute number",
+        "C": "Seconds Saybolt Furol number",
+        "D": "Seconds Saybolt Universal number"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e5-q02",
+      "question": "If the capacity of a centrifugal pump decreases gradually over a long period of time, you should replace the _____ .",
+      "options": {
+        "A": "wear rings",
+        "B": "packing gland",
+        "C": "mechanical seals",
+        "D": "lantern rings"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e5-q03",
+      "question": "When securing a distillate pump on a low pressure fresh water evaporator, which of the listed steps should be carried out first?",
+      "options": {
+        "A": "Trip the three‐way solenoid dump valve",
+        "B": "Stop the pump",
+        "C": "Close the pressure gage valves",
+        "D": "Close the sealing line valves to the pump"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e5-q04",
+      "question": "A hydraulic system gear pump being fed from a reservoir frequently indicates signs of excessive pitting after two months of service. Which of the following would most likely contribute to this condition?",
+      "options": {
+        "A": "A vacuum condition has developed in the reservoir",
+        "B": "Abnormal pressurization is occurring in the reservoir",
+        "C": "A partial restriction in the return line has developed",
+        "D": "Operating oil temperature is determined to be below normal"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e5-q05",
+      "question": "The minimum delivery pressure required for diesel engine fuel oil injection depends primarily on the ___________.",
+      "options": {
+        "A": "firing pressure in the engine",
+        "B": "degree of cylinder air turbulence",
+        "C": "compression ratio of the engine",
+        "D": "duration of the combustion period"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e5-q06",
+      "question": "Fuel oil penetration into the cylinder of a diesel engine is ___________.",
+      "options": {
+        "A": "reduced by finer atomization",
+        "B": "dependent on fuel injection cut‐off",
+        "C": "increase by finer atomization",
+        "D": "nonexistent in the precombustion chamber system"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e5-q07",
+      "question": "Which of the following precautions should be observed concerning the introduction of a fire resistant fluid into a hydraulic system?",
+      "options": {
+        "A": "Deterioration of paints, seals, metals, and electrical insulation may occur.",
+        "B": "Fluid viscosity always increases as a normal result of its use.",
+        "C": "Decreased wear rates of components is an advantage of its use.",
+        "D": "Only chemically active filters may be used."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e5-q08",
+      "question": "A good quality oil used in main propulsion engine lubrication systems should be _____________.",
+      "options": {
+        "A": "resistant to permanent emulsification",
+        "B": "free from all chemical additives",
+        "C": "quickly chemically oxidized",
+        "D": "readily saponified with water"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e5-q09",
+      "question": "Fuel supplied by each unit injector on a two‐stroke/cycle single acting diesel engine is directed into each cylinder at a very high pressure through the ___________.",
+      "options": {
+        "A": "spray tip of the injector",
+        "B": "high pressure fuel line",
+        "C": "spill deflector",
+        "D": "check valve"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e5-q10",
+      "question": "Very small irregularities on the seat and disk of a globe valve may be manually repaired with the valve in place by the process known as _____________.",
+      "options": {
+        "A": "lapping in",
+        "B": "honing",
+        "C": "refacing",
+        "D": "spotting in"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e5-q11",
+      "question": "When assembling a run of liquid service piping, which of the following factors should be considered? I. How the type of fittings used will affect the flow II. What type of gasket material should be used III. What radius should be used for each bend in the",
+      "options": {
+        "A": "I, II & III",
+        "B": "I only",
+        "C": "I & II",
+        "D": "II & III"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e5-q12",
+      "question": "The injection pressure of a hydraulic fuel injection nozzle can be increased by _______.",
+      "options": {
+        "A": "increasing compression on the pressure spring",
+        "B": "increasing fuel oil booster pump pressure",
+        "C": "increasing the injector nozzle orifice size",
+        "D": "removing shims from under the nozzle spring"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e5-q13",
+      "question": "Zinc anodes are installed in a marine raw‐water cooling system to _____________.",
+      "options": {
+        "A": "control electrolysis",
+        "B": "inhibit oxidation",
+        "C": "prevent scaling",
+        "D": "eliminate corrosion"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e5-q14",
+      "question": "To correctly identifies the position of the journal when the shaft is ______.",
+      "options": {
+        "A": "just beginning to rotate",
+        "B": "just at the moment prior to being stopped",
+        "C": "increasing its speed to required operating speed",
+        "D": "operating at its normal operating speed"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e5-q15",
+      "question": "A hydraulic system gear pump being fed from a reservoir frequently indicates signs of excessive pitting after two months of service. Which of the following would most likely contribute to this condition?",
+      "options": {
+        "A": "A vacuum condition has developed in the reservoir",
+        "B": "Abnormal pressurization is occurring in the reservoir",
+        "C": "A partial restriction in the return line has developed",
+        "D": "Operating oil temperature is determined to be below normal"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e5-q16",
+      "question": "The minimum delivery pressure required for diesel engine fuel oil injection depends primarily on the ___________.",
+      "options": {
+        "A": "firing pressure in the engine",
+        "B": "degree of cylinder air turbulence",
+        "C": "compression ratio of the engine",
+        "D": "duration of the combustion period"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e5-q17",
+      "question": "Fuel oil penetration into the cylinder of a diesel engine is ___________.",
+      "options": {
+        "A": "reduced by finer atomization",
+        "B": "dependent on fuel injection cut‐off",
+        "C": "increase by finer atomization",
+        "D": "nonexistent in the precombustion chamber system"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e5-q18",
+      "question": "Which of the following precautions should be observed concerning the introduction of a fire resistant fluid into a hydraulic system?",
+      "options": {
+        "A": "Deterioration of paints, seals, metals, and electrical insulation may occur.",
+        "B": "Fluid viscosity always increases as a normal result of its use.",
+        "C": "Decreased wear rates of components is an advantage of its use.",
+        "D": "Only chemically active filters may be used."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e5-q19",
+      "question": "A good quality oil used in main propulsion engine lubrication systems should be _____________.",
+      "options": {
+        "A": "resistant to permanent emulsification",
+        "B": "free from all chemical additives",
+        "C": "quickly chemically oxidized",
+        "D": "readily saponified with water"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e5-q20",
+      "question": "Fuel supplied by each unit injector on a two‐stroke/cycle single acting diesel engine is directed into each cylinder at a very high pressure through the ___________.",
+      "options": {
+        "A": "spray tip of the injector",
+        "B": "high pressure fuel line",
+        "C": "spill deflector",
+        "D": "check valve"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e5-q21",
+      "question": "Very small irregularities on the seat and disk of a globe valve may be manually repaired with the valve in place by the process known as _____________.",
+      "options": {
+        "A": "lapping in",
+        "B": "honing",
+        "C": "refacing",
+        "D": "spotting in"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e5-q22",
+      "question": "The injection pressure of a hydraulic fuel injection nozzle can be increased by _______.",
+      "options": {
+        "A": "increasing compression on the pressure spring",
+        "B": "increasing fuel oil booster pump pressure",
+        "C": "increasing the injector nozzle orifice size",
+        "D": "removing shims from under the nozzle spring"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e5-q23",
+      "question": "Zinc anodes are installed in a marine raw‐water cooling system to _____________.",
+      "options": {
+        "A": "control electrolysis",
+        "B": "inhibit oxidation",
+        "C": "prevent scaling",
+        "D": "eliminate corrosion"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e5-q24",
+      "question": "Main propulsion engine lube oil sumps should be constructed _________.",
+      "options": {
+        "A": "with a sloped bottom",
+        "B": "so as to never be integral with the main engine foundation",
+        "C": "only of nonferrous, noncorrosive metals",
+        "D": "with drain/return lines terminating just above or at the designed normal level"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e5-q25",
+      "question": "The amount of fuel injected into a diesel engine cylinder by a unit injector, is controlled by ___________.",
+      "options": {
+        "A": "a metering helix inside the pump",
+        "B": "the firing pressure in the cylinder",
+        "C": "varying the physical length of the plunger stroke",
+        "D": "varying the clearance between the injector cam and the injector rocker arm"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e5-q26",
+      "question": "Gate valves should not be used for throttling as __________.",
+      "options": {
+        "A": "wire drawing of the disc will result",
+        "B": "the pressure drop will be excessive",
+        "C": "air binding will develop",
+        "D": "the installation of an equalizing line will be necessary"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e5-q27",
+      "question": "If the chemical analysis of a lube oil sample taken from the main propulsion machinery indicates an increased neutralization number the _______.",
+      "options": {
+        "A": "acidity has increased",
+        "B": "viscosity has decreased",
+        "C": "demulsibility has improved",
+        "D": "foaming is guaranteed to occur"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e5-q28",
+      "question": "Assuming oil and water flow rates remain the same, what would be the effect of scale formation occurring on the inside of the cooling water tubes of a lube oil heat exchanger?",
+      "options": {
+        "A": "water temperature outlet temperature will decrease and the lube oil temperature will increase",
+        "B": "water temperature outlet temperature will decrease and the lube oil temperature will decrease",
+        "C": "water temperature outlet temperature will increase and the lube oil temperature will decrease",
+        "D": "water temperature outlet temperature will increase and the lube oil temperature will increase"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e5-q29",
+      "question": "The combustible element in fuel that could cause major air pollution is _______.",
+      "options": {
+        "A": "sulphur",
+        "B": "hydrogen",
+        "C": "nitrogen",
+        "D": "carbon"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e5-q30",
+      "question": "The viscosity of fuel oil is indicated by its____________.",
+      "options": {
+        "A": "internal friction",
+        "B": "weight",
+        "C": "demulsibility",
+        "D": "S.A.E. number"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e5-q31",
+      "question": "The final heating of the feedwater in a flash type distilling plant is carried out by______.",
+      "options": {
+        "A": "low pressure steam admitted to the feedwater heater",
+        "B": "heat exchange in the first‐ stage feedbox",
+        "C": "vaporization in the first‐ stage flash chamber",
+        "D": "heat exchange in each stage distiller condenser"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e5-q32",
+      "question": "Which of the listed conditions can lead to cavitation in a centrifugal pump?",
+      "options": {
+        "A": "Vapor pockets formed in the suction flow stream.",
+        "B": "Rough casing volute surfaces.",
+        "C": "Worn wearing rings.",
+        "D": "Heavy fluid in the flow stream."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e5-q33",
+      "question": "If you attempt to tighten a leaking hydraulic fitting with pressure on the system, you will _____.",
+      "options": {
+        "A": "find that the pressure will prevent the components from being tightened",
+        "B": "be successful every time",
+        "C": "cause the system to vibrate",
+        "D": "dislodge any scale in the tubing, and it will damage the system"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e5-q34",
+      "question": "To correctly identifies the position of the journal when the shaft is ______.",
+      "options": {
+        "A": "just beginning to rotate",
+        "B": "just at the moment prior to being stopped",
+        "C": "increasing its speed to required operating speed",
+        "D": "operating at its normal operating speed"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e5-q35",
+      "question": "Tube scaling in heat exchangers causes the heat transfer rate to decrease because the _____.",
+      "options": {
+        "A": "thermal conductivity of the scale is very low",
+        "B": "surface area of the tube decreases",
+        "C": "cooling fluid outlet temperature decreases",
+        "D": "flow through the heat exchanger becomes more turbulent"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e5-q36",
+      "question": "While the oily‐water seperator is operating in the processing mode, if a low vacuum, what is the probable cause?",
+      "options": {
+        "A": "The coalescer beads are severely fouled.",
+        "B": "The bilge suction is completely flooded.",
+        "C": "The flow control valve 14 is completely open.",
+        "D": "There is minor air leakage into the separator."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e5-q37",
+      "question": "The harmful effect of sulfur present in the boiler fuel oil is that it ___________.",
+      "options": {
+        "A": "forms corrosive acids when mixed with water",
+        "B": "causes excessive smoke and soot when firing at low rates",
+        "C": "does not readily burn when mixed with oxygen",
+        "D": "frequently clogs fuel strainers"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e5-q38",
+      "question": "What do next after adding grease to a ball bearing with a hand held grease gun?",
+      "options": {
+        "A": "Run the machine with the bearing housing drain plug open for a short while",
+        "B": "Close the bearing housing drain and add a little extra grease to compensate for air pockets in the bearing",
+        "C": "Remove the grease fitting and leave open to allow excess grease to escape",
+        "D": "Save the used grease for chemical analysis"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e5-q39",
+      "question": "What happen when you heat the oil?",
+      "options": {
+        "A": "It makes the oil less viscous",
+        "B": "It makes the oil extremely viscous",
+        "C": "It makes the oil frictionless",
+        "D": "It makes the oil difficult to transfer"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e5-q40",
+      "question": "What instrument or process determines the BTU value of boiler fuel oil?",
+      "options": {
+        "A": "Calorimeter",
+        "B": "Open cup test",
+        "C": "Hydrometer",
+        "D": "Viscosimeter"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e5-q41",
+      "question": "Greases are generally produced by ____.",
+      "options": {
+        "A": "saponifying a metal base, to which oil is then added and mixed under controlled temperature",
+        "B": "reducing the temperature of an oil below its cloud point to create the gelatinous texture",
+        "C": "reducing tallow 50 degrees Fahrenheit below its pour point then mixing a base metal, such as barium, into solution",
+        "D": "saponifying an aluminium base, to which tallow and oil mixed into solution under a controlled temperature"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e5-q42",
+      "question": "If one of the bilge system manifold valves does not properly seat, the__________.",
+      "options": {
+        "A": "bilge system will lose vacuum and prevents the other bilges from being pumped out",
+        "B": "bilge well aft connected to that valve will siphon its contents to the forward bilge wells",
+        "C": "bilge well connected to that valve, plus the second bilge well being pumped will be completely emptied",
+        "D": "all of the above"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e5-q43",
+      "question": "When securing a centrifugal type distillate pump, which of the listed steps should be carried out first?",
+      "options": {
+        "A": "Trip the three way dump valve.",
+        "B": "Close the pressure gage isolation valves.",
+        "C": "Secure the casing vapor vent line.",
+        "D": "Secure the stuffing box sealing water line."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e5-q44",
+      "question": "Which of the following statements represents the proper relative direction of flow through a globe valve?",
+      "options": {
+        "A": "Direction of flow should be from below the seat.",
+        "B": "Direction of flow through the valve is unimportant.",
+        "C": "Direction of flow through the valve depends upon the type of seat design used in the valve.",
+        "D": "Direction of flow should be from above the seat."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e5-q45",
+      "question": "In a two stage flash evaporator, heated feedwater is vaporized in the_________.",
+      "options": {
+        "A": "first and second stage flash chambers",
+        "B": "distiller feedwater heater",
+        "C": "first and second stage vapor separators",
+        "D": "feed inlet box"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e5-q46",
+      "question": "In a centrifugal pumps operating with a high suction lift, foot valves are primarily designed to______. .",
+      "options": {
+        "A": "enable the pump and its suction line to remain primed prior to starting the pump",
+        "B": "give the pump motor, or driver, positive protection when operating in a shutoff condition",
+        "C": "provide a means of supplying sealing fluid for the impeller shaft stuffing box",
+        "D": "afford the pumping system protection against water hammer and surging"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e5-q47",
+      "question": "Which of the following centrifugal pump components converts the liquid velocity to pressure?",
+      "options": {
+        "A": "Volute",
+        "B": "Impeller",
+        "C": "Electric motor",
+        "D": "Eye"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e5-q48",
+      "question": "An oil fog lubrication system is recommended for______.",
+      "options": {
+        "A": "high speed continuous operation of roller bearings",
+        "B": "low and moderate speed ball bearings",
+        "C": "heavily loaded and high‐ speed ball bearings",
+        "D": "gear shaft bearings"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e5-q49",
+      "question": "The first step when beginning to set the slide valves on a duplex reciprocating pump is to _____ .",
+      "options": {
+        "A": "center the steam piston in the cylinders",
+        "B": "open the relief valve to prevent accidental starting",
+        "C": "ensure the balance piston is on the downstroke",
+        "D": "measure the present port openings to ensure reassembly will be the same"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e5-q50",
+      "question": "If you are operating a centrifugal water service pump with worn wear rings, the____ .",
+      "options": {
+        "A": "pump discharge capacity is reduced",
+        "B": "pump would be very noisy",
+        "C": "pump would vibrate excessively",
+        "D": "stuffing box would leak excessively"
+      },
+      "correctOptionId": "A"
+    }
+  ]
+}

@@ -1,0 +1,558 @@
+{
+  "id": "e12",
+  "title": "STO Engine Competency 12",
+  "source": "University of Cebu-METC - Engine",
+  "questionCount": 50,
+  "questions": [
+    {
+      "id": "e12-q01",
+      "question": "The supply of carbon dioxide used in a fixed extinguishing system aboard a cargo vessel MUST be at least sufficient for __________.",
+      "options": {
+        "A": "the space requiring the largest amount",
+        "B": "the engine room and largest cargo space",
+        "C": "all cargo spaces",
+        "D": "all the spaces of a vessel"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e12-q02",
+      "question": "By definition, spontaneous combustible is a result of_________.",
+      "options": {
+        "A": "chemical reactions within a substance",
+        "B": "an outside heat source heating a substance until it ignites",
+        "C": "conduction of heat through a wall of material to the substance",
+        "D": "All of the above."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e12-q03",
+      "question": "The piece of equipment shown in the illustration is used in conjunction with a fire hose to produce which of the listed fire extinguishing agents?",
+      "options": {
+        "A": "Mechanical foam",
+        "B": "Chemical foam",
+        "C": "Low velocity fog",
+        "D": "High velocity fog"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e12-q04",
+      "question": "Which of the following fire extinguishing agents is best suited for use on a large class \"B\" fire occurring on the open deck of a vessel?",
+      "options": {
+        "A": "Aqueous film forming foam",
+        "B": "CO2",
+        "C": "Dry chemical",
+        "D": "Steam smothering system"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e12-q05",
+      "question": "Which of the following fire extinguishing agents is best suited for use on a large class B fire occurring on the open deck of a vessel?",
+      "options": {
+        "A": "Aqueous film forming foam",
+        "B": "CO2",
+        "C": "Dry chemical",
+        "D": "Steam smothering system"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e12-q06",
+      "question": "An extinguishing agent which effectively cools, dilutes combustible vapors and provides a heat and smoke screen is ___________.",
+      "options": {
+        "A": "dry chemical",
+        "B": "Halon 1301",
+        "C": "water fog",
+        "D": "carbon dioxide"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e12-q07",
+      "question": "Through which of the listed process is sufficient heat produced to cause spontaneous ignition?",
+      "options": {
+        "A": "Heat of oxidation",
+        "B": "Heat of expansion",
+        "C": "Latent heat of sublimation",
+        "D": "Latent heat of condensation"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e12-q08",
+      "question": "Firefighting foam is only effective when the foam ___________.",
+      "options": {
+        "A": "completely covers the top of the burning liquid",
+        "B": "penetrates to the bottom of the fire",
+        "C": "is kept saturated with low velocity water fog",
+        "D": "mixes with the burning fuel oil"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e12-q09",
+      "question": "The advantage of using a dry chemical fire extinguishing agent is _________.",
+      "options": {
+        "A": "its good stability and nontoxicity",
+        "B": "permanent extinguishment reguardless of the reignition sources",
+        "C": "its excellent cooling ability",
+        "D": "all of the above"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e12-q10",
+      "question": "Dry chemical extinguishing agents extinguish a fire by _________.",
+      "options": {
+        "A": "breaking up the molecular chain reaction",
+        "B": "removing the fuel by absorbing the heated vapors",
+        "C": "cooling the fuel below ignition temperature",
+        "D": "smothering and removing the oxygen from the fuel"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e12-q11",
+      "question": "The total available supply of CO2 for use in a fixed extinguishing system of a cargo vessel shall be at least sufficient for_________________.",
+      "options": {
+        "A": "Space requiring largest amount",
+        "B": "All cargo‐space",
+        "C": "All the space of the vessel",
+        "D": "Engine room and largest cargo space"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e12-q12",
+      "question": "On an inspection of your tankship you notice that there are no portable fire extinguishers in the pumproom. To comply with regulations, you __________.",
+      "options": {
+        "A": "should arrange to have a B‐II extinguisher placed in the lower pumproom",
+        "B": "need not be concerned since no portable extinguishers are required in the pumproom",
+        "C": "should arrange to have a B‐II extinguisher placed in the vicinity of the exit",
+        "D": "may substitute sand for the required extinguishers"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e12-q13",
+      "question": "Chemical foam is most suitable for use on a fire involving _____________.",
+      "options": {
+        "A": "oil",
+        "B": "burning insulation",
+        "C": "hot bulkheads",
+        "D": "electrical machinery"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e12-q14",
+      "question": "One of the limitations of foam as a fire extinguishing agent is that foam ________.",
+      "options": {
+        "A": "conducts electricity",
+        "B": "cannot be made with salt water",
+        "C": "is heavier than oil and sinks below it surface",
+        "D": "is corrosive and a hazard to fire fighters"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e12-q15",
+      "question": "The use of which type of fire extinguishing agent involves covering the burning surface by deflecting the agent from a bulkhead to avoid undue agitation?",
+      "options": {
+        "A": "Foam",
+        "B": "Dry chemical",
+        "C": "Carbon dioxide",
+        "D": "Halon 1301"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e12-q16",
+      "question": "If flammable liquids are being pumped with a centrifugal pump, you should_______.",
+      "options": {
+        "A": "stop the pump immediately if it becomes vapor bound",
+        "B": "throttle the discharge valve to assure positive pumping",
+        "C": "throttle the discharge valve to control capacity",
+        "D": "gag relief valves to prevent recirculating and heating of the liquid"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e12-q17",
+      "question": "Dry chemical extinguishing agents are effective when used ___________.",
+      "options": {
+        "A": "with any other dry chemical extinguishing agents",
+        "B": "with any foam extinguishing agents",
+        "C": "strictly in a cooling capacity",
+        "D": "on materials that contain their own oxygen"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e12-q18",
+      "question": "How does foam extinguish an oil fire?",
+      "options": {
+        "A": "By excluding the oxygen from the fire",
+        "B": "By cooling the oil below the ignition temperature",
+        "C": "By removing the fuel source from the fire",
+        "D": "By increasing the weight of the oil"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e12-q19",
+      "question": "Except in rare cases, it is impossible to extinguish a shipboard fire by __________.",
+      "options": {
+        "A": "removing the fuel",
+        "B": ". interrupting the chain reaction",
+        "C": "removing the oxygen",
+        "D": "removing the heat"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e12-q20",
+      "question": "In the event of a fire, the doors to a stair tower must be closed to prevent the spread of fire by_______.",
+      "options": {
+        "A": "convection",
+        "B": "conduction",
+        "C": "radiation",
+        "D": "ventilation"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e12-q21",
+      "question": "Extinguishing oil fire is very effective when__________.",
+      "options": {
+        "A": "cutting off oxygen source",
+        "B": "cooling below its ignition temperature",
+        "C": "removing fuel",
+        "D": "spraying with water"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e12-q22",
+      "question": "Fire alarm system thermostats are actuated by_________.",
+      "options": {
+        "A": "the difference in thermal expansion of two dissimilar metals",
+        "B": "smoke sensors",
+        "C": "pressure loss due to air being heated",
+        "D": "an electric eye which actuates when smoke interferes with the beam"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e12-q23",
+      "question": "Valves on steam‐smothering lines to cargo tanks shall be set with __________.",
+      "options": {
+        "A": "the master control valve shut and valves to individual cargo tanks open",
+        "B": "the master control valve shut and valves to individual cargo tanks shut",
+        "C": "the master control valve open and valves to individual cargo tanks shut",
+        "D": "all valves open"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e12-q24",
+      "question": "Which extinguishing agent is most likely to allow reflash as a result of not cooling the fuel below its ignition temperature?",
+      "options": {
+        "A": "CO2",
+        "B": "Water stream",
+        "C": "Water spray",
+        "D": "Foam"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e12-q25",
+      "question": "Combustible gas indicator is operated by drawing an air sample into the instrument_______.",
+      "options": {
+        "A": "over an electrically heated platinum filament",
+        "B": "where it is mixed with nitrogen",
+        "C": "where it is ignited by a sparking device",
+        "D": "where its specific gravity is measured"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e12-q26",
+      "question": "Which of the following statements concerning chemical foam is TRUE?",
+      "options": {
+        "A": "It is formed as a result of the reaction between dry powder and water.",
+        "B": "It is recommended for use on fires in main propulsion electric motors.",
+        "C": "Foam bubbles are formed as a result of mechanical mixing with air.",
+        "D": "It is useful in fighting chemicals fires only."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e12-q27",
+      "question": "A fire extinguishing product produced by first mixing a foam concentrate with water to produce a foam solution, then mixing the foam solution with air is termed ____________.",
+      "options": {
+        "A": "mechanical foam",
+        "B": "light water",
+        "C": "Halon 1301",
+        "D": "chemical foam"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e12-q28",
+      "question": "When an electrical fire has been extinguished with a dry chemical agent, there is always a possibility of the __________.",
+      "options": {
+        "A": "electrical contacts or relays being rendered inoperative",
+        "B": "machinery suffering thermal shock damage",
+        "C": "fire being rekindled by spontaneous combustion",
+        "D": "chemical crystals suffocating the fire fighter"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e12-q29",
+      "question": "Each drilling unit equipped with helicopter fuel storage tanks must have the tanks installed as far as practicable from the ________.",
+      "options": {
+        "A": "landing area and sources of vapor ignition",
+        "B": "main deck",
+        "C": "engine room",
+        "D": "drill floor"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e12-q30",
+      "question": "In which of the circumstances listed would a carbon dioxide fire extinguishing agent be most effective?",
+      "options": {
+        "A": "Within a closed space",
+        "B": "On a magnesium fire",
+        "C": "At a range of 15 feet",
+        "D": "As a cooling agent"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e12-q31",
+      "question": "What danger to personnel exists when a carbon dioxide fire extinguisher is discharged in a small enclosed space?",
+      "options": {
+        "A": "Suffocation",
+        "B": "Second degree burns",
+        "C": "Electric shock",
+        "D": "Burst eardrums"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e12-q32",
+      "question": "Mechanically foam used for firefighting is produced by mechanically mixing and agitating ___________.",
+      "options": {
+        "A": "foam chemical with air and water",
+        "B": "soda acid and water",
+        "C": "dry chemical and water",
+        "D": "bicarbonate soda with air and water"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e12-q33",
+      "question": "A fire is considered 'under control' when_________________ .",
+      "options": {
+        "A": "the fire is contained and no longer spreading",
+        "B": "all hands are at their fire stations",
+        "C": "all firefighting equipment is at the scene",
+        "D": "the fixed systems are activated"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e12-q34",
+      "question": "A fire is considered 'under control' when_________.",
+      "options": {
+        "A": "the fire is contained and no longer spreading",
+        "B": "all hands are at their fire stations",
+        "C": "all firefighting equipment is at the scene",
+        "D": "the fixed systems are activated"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e12-q35",
+      "question": "A definite advantage of using water as a fire extinguishing agent is its characteristic of __________.",
+      "options": {
+        "A": "rapid expansion as water absorbs heat and changes to steam",
+        "B": "alternate expansion and contraction as water in a liquid state becomes a vapor",
+        "C": "absorption of smoke and gases as water is converted from a liquid to a vapor",
+        "D": "rapid contraction as water is converted from a liquid to a vapor"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e12-q36",
+      "question": "You are underway when a fire breaks out in the forward part of your vessel. If possible you should __________.",
+      "options": {
+        "A": "put the vessel's stern into the wind",
+        "B": "call for assistance",
+        "C": "abandon ship to windward",
+        "D": "keep going at half speed"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e12-q37",
+      "question": "A burning mattress is considered as which of the following classes of fire?",
+      "options": {
+        "A": "Class \"A\"",
+        "B": "Class \"B\"",
+        "C": "Class \"C\"",
+        "D": "Class \"D\""
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e12-q38",
+      "question": "A galley grease fire would be classified as .",
+      "options": {
+        "A": "Class B",
+        "B": "Class A",
+        "C": "Class C",
+        "D": "Class D"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e12-q39",
+      "question": "Which of the following classes of fire would probably occur in the engine room bilges?",
+      "options": {
+        "A": "Class B",
+        "B": "Class A",
+        "C": "Class C",
+        "D": "Class D"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e12-q40",
+      "question": "A fire in a pile of dunnage would be classified as a_______.",
+      "options": {
+        "A": "class A",
+        "B": "class B",
+        "C": "class C",
+        "D": "class D"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e12-q41",
+      "question": "Foam extinguishes fire by_____.",
+      "options": {
+        "A": "smothering",
+        "B": "cooling",
+        "C": "chemical action",
+        "D": "inerting the air"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e12-q42",
+      "question": "A class \"D\" fire would involve the burning of__________.",
+      "options": {
+        "A": "magnesium",
+        "B": "diesel oil",
+        "C": "dunnage",
+        "D": "electrical insulation"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e12-q43",
+      "question": "Fuel vents are fitted with corrosion resistant screen to prevent________.",
+      "options": {
+        "A": "flames entering the tank vent",
+        "B": "escape of flammable vapors",
+        "C": "corrosion in the tank vent",
+        "D": "damage to the ball check"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e12-q44",
+      "question": "Which fire extinguishing agent has the greatest capacity for absorbing heat?",
+      "options": {
+        "A": "Water",
+        "B": "Foam",
+        "C": "Carbon dioxide",
+        "D": "Dry chemical"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e12-q45",
+      "question": "When is the best time to vent the combustible products from the engine room after CO2 fire extinguishing system has released?",
+      "options": {
+        "A": "After the metal surfaces have cooled down.",
+        "B": "Immediately after the fire is extinguished.",
+        "C": "One half‐hour after the fire is extinguished.",
+        "D": "After any personnel in fireman outfits reenter the engine room."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e12-q46",
+      "question": "Annual servicing of a hand portable CO2 fire extinguisher includes_____________ .",
+      "options": {
+        "A": "weighing the cylinder and recharging if weight loss exceeds 10% of the weight of the charge",
+        "B": "inspecting the pressure gauge to ensure the needle is within operating range",
+        "C": "hydrostatic testing of the cylinder",
+        "D": "discharging, cleaning inside, and recharging"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e12-q47",
+      "question": "Except in rare cases, it is impossible to extinguish a shipboard fire by________.",
+      "options": {
+        "A": "removing the fuel",
+        "B": "interrupting the chain reaction",
+        "C": "removing the oxygen",
+        "D": "removing the heat"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e12-q48",
+      "question": "How often shall crew members participate in fire drills?",
+      "options": {
+        "A": "once every month",
+        "B": "once every 6 months",
+        "C": "once every year",
+        "D": "once every week"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e12-q49",
+      "question": "You are fighting a class \"B\" fire with a portable dry chemical extinguisher. The discharge should be directed __________.",
+      "options": {
+        "A": "at the seat of the fire, starting at the near edge",
+        "B": "to bank off a bulkhead onto the fire",
+        "C": "over the top of the fire",
+        "D": "at the main body of the fire"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e12-q50",
+      "question": "When using mechanical foam to fight a bilge fire, the stream of foam is most effective when directed ___________.",
+      "options": {
+        "A": "at a vertical surface",
+        "B": "at the overhead",
+        "C": "onto the deck",
+        "D": "directly into the bilge water"
+      },
+      "correctOptionId": "A"
+    }
+  ]
+}

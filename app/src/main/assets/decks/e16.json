@@ -1,0 +1,558 @@
+{
+  "id": "e16",
+  "title": "STO Engine Competency 16",
+  "source": "University of Cebu-METC - Engine",
+  "questionCount": 50,
+  "questions": [
+    {
+      "id": "e16-q01",
+      "question": "What are the factors that affect good working behaviors? I. Same nationality II. Same religion III. Same age",
+      "options": {
+        "A": "I & II",
+        "B": "I & III",
+        "C": "I, II & III",
+        "D": "II & III"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e16-q02",
+      "question": "Systems where Filipinos can be employed abroad as seafarer. I. Direct hire II. Manning agency III. Trade union",
+      "options": {
+        "A": "I & II",
+        "B": "I & III",
+        "C": "I, II, & III",
+        "D": "II & III"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e16-q03",
+      "question": "What are the factors that affect good working behaviors? I. Same nationality II. Same religion III. Same age",
+      "options": {
+        "A": "I &amp; II",
+        "B": "I &amp; III",
+        "C": "I, II &amp; III",
+        "D": "II &amp; III"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e16-q04",
+      "question": "Systems where Filipinos can be employed abroad as seafarer. I. Direct hire II. Manning agency III. Trade union",
+      "options": {
+        "A": "I &amp; II",
+        "B": "I &amp; III",
+        "C": "I, II, &amp; III",
+        "D": "II &amp; III"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e16-q05",
+      "question": "Which of the following is the most ideal in maintaining behavioral working group?",
+      "options": {
+        "A": "Same gender",
+        "B": "Same age bracket",
+        "C": "Same perspective",
+        "D": "Same nationality"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e16-q06",
+      "question": "What refers to establishing objectives and processes necessary to deliver results in accordance with customer requirements and the organizations policies?",
+      "options": {
+        "A": "Planning",
+        "B": "Doing",
+        "C": "Checking",
+        "D": "Acting"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e16-q07",
+      "question": "When required, the steering gear, whistle, and the means of communication between the pilothouse and the engine room on a passenger vessel shall be tested by an officer of the vessel within a period of not more than how many hours prior to departure?",
+      "options": {
+        "A": "12",
+        "B": "8",
+        "C": "10",
+        "D": "6"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e16-q08",
+      "question": "Before a vessel can pump oily water within a Special Area, it has to comply with the following conditions except______.",
+      "options": {
+        "A": "it must be more than 12 miles from the nearest coast",
+        "B": "be underway",
+        "C": "have an oily water separating system in operation",
+        "D": "that the filter system have an automatic cut‐off when the wastes are found to exceed 15 ppm of oily residue"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e16-q09",
+      "question": "In general, how often are sanitary inspections of passenger and crew quarters made aboard vessels?",
+      "options": {
+        "A": "Once a month",
+        "B": "Once a day",
+        "C": "Once a week",
+        "D": "Once a trip"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e16-q10",
+      "question": "Welding and burning are among the factors which give the highest risk of fire on board ships. Precaution has to be taken to avoid this risk. Which of the following safety rules may be regarded as the most important?",
+      "options": {
+        "A": "The welder shall have been instructed in the use of the ship's welding plant.",
+        "B": "Only holders of welding certificates shall be allowed to carry out welding on board ships.",
+        "C": "Only use electrodes from a well‐known manufacturer.",
+        "D": "Electric welding plants shall be controlled by a responsible engineer before use."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e16-q11",
+      "question": "Which of the following would fit MOST on motivation?",
+      "options": {
+        "A": "Factor that cause, channel and sustain people's behavior",
+        "B": "Special inner desire to excel",
+        "C": "Efforts at keeping employees \"cheered up\" at all times",
+        "D": "Managerial strategies to inspire the working force"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e16-q12",
+      "question": "Recruitment, training and development of organization members is ________",
+      "options": {
+        "A": "human resource management",
+        "B": "staffing",
+        "C": "organizing",
+        "D": "organizational development"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e16-q13",
+      "question": "The requirements for special welding procedures to be used on a MODU must be contained in the .",
+      "options": {
+        "A": "construction portfolio",
+        "B": "vessel plans",
+        "C": "Coast Guard file",
+        "D": "Certificate of Inspection"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e16-q14",
+      "question": "What refers to establishing objectives and processes necessary to deliver results in accordance with customer requirements and the organization's policies?",
+      "options": {
+        "A": "Planning",
+        "B": "Doing",
+        "C": "Checking",
+        "D": "Acting"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e16-q15",
+      "question": "MARINA was created and geared towards the following objectives except__________.",
+      "options": {
+        "A": "To create sub‐agencies for the safe transport of goods and passengers",
+        "B": "To create more job opportunities",
+        "C": "To increase production and productivity in the various islands and regions of the archipelago through the provision of linkage",
+        "D": "To provide for economical, safe, adequate and efficient shipment of raw materials, products, commodities and people"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e16-q16",
+      "question": "For the purpose of training and drills, if reasonable and practicable, rescue boats on an OSV must be launched with their assigned crew __________.",
+      "options": {
+        "A": "once a month",
+        "B": ". once a week",
+        "C": ". once a year",
+        "D": "twice a year"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e16-q17",
+      "question": "The standard outside diameter pipelines to enable pipes of reception facilities to be connected with the ships discharge pipelines for residues from machinery bilges should be_________.",
+      "options": {
+        "A": "215 mm",
+        "B": "225 mm",
+        "C": "235 mm",
+        "D": "250 mm"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e16-q18",
+      "question": "Watchkeepers should have a mandatory rest periods of _______ in any one week.",
+      "options": {
+        "A": "70 hours",
+        "B": "80 hours",
+        "C": "56 hours",
+        "D": "48 hours"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e16-q19",
+      "question": "On a vessel making a voyage more than 48 hours long, regulations require that __________.",
+      "options": {
+        "A": "the entire steering gear be tested within 12 hours prior to departure",
+        "B": "a lifeboat drill be held within 12 hours prior to departure",
+        "C": "fire pumps be tested by starting within 12 hours prior to departure",
+        "D": "the emergency generator and lighting system be tested by starting and operating within 12 hours prior to departure"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e16-q20",
+      "question": "You are preparing to contain an oil spill. You must first receive approval from the Federal On‐Scene Coordinator (OSC) prior to __________.",
+      "options": {
+        "A": "applying chemical agents",
+        "B": "employing a boom",
+        "C": "using suction equipment",
+        "D": ". deploying skimmers"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e16-q21",
+      "question": "In bridge resource management, which of the following statements are example of \"hazardous thoughts\" I.) I can do it II.) It won't happen to me III.) Why takes chances IV.) it's not my job V.) Don't tell me what to do VI.) We're all in the same ship",
+      "options": {
+        "A": "I, II, III, IV, V",
+        "B": "IV, V, VI",
+        "C": "I, II, IV, V",
+        "D": "I,II,III"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e16-q22",
+      "question": "When a vessel violates the oil pollution laws, who may be held responsible?",
+      "options": {
+        "A": "Any individual connected with the vessel involved in the operation",
+        "B": "Licensed officers only",
+        "C": "Owners only",
+        "D": "Master only"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e16-q23",
+      "question": "The person on a MODU who is responsible for maintaining the engineering spaces in a clean and sanitary condition is the __________.",
+      "options": {
+        "A": "Chief Engineer, or engineer in charge if no chief engineer is required",
+        "B": "Master, or person in charge",
+        "C": "senior mechanic, or mechanic on duty if no senior mechanic designated",
+        "D": "senior electrician, or electrician on duty if no senior electrician designated"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e16-q24",
+      "question": "This is the most effective management development technique.",
+      "options": {
+        "A": "Coaching",
+        "B": "Modeling",
+        "C": "Irritation",
+        "D": "Training"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e16-q25",
+      "question": "The routes, zones or areas of operations of domestic ship operators are prescribed by which government agency?",
+      "options": {
+        "A": "MARINA",
+        "B": "Office of the President of the Philippines",
+        "C": "PCG",
+        "D": "DOTC"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e16-q26",
+      "question": "Managerial performance is based upon accomplishment of _____________.",
+      "options": {
+        "A": "objectives",
+        "B": "responsibilities",
+        "C": "duties",
+        "D": "choices"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e16-q27",
+      "question": "When oil is accidentally discharged into the water, what should you do after reporting the discharge?",
+      "options": {
+        "A": "Contain the oil and remove as much of it as possible from the water.",
+        "B": "Throw chemical agents on the water to disperse the oil.",
+        "C": "Throw sand on the water to sink the oil.",
+        "D": "Obtain your permit from the Corps of Engineers"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e16-q28",
+      "question": "When two fire hose teams are attacking a fire they should __________.",
+      "options": {
+        "A": "not attack the fire from opposite sides",
+        "B": "use different fire hose pressures",
+        "C": "use fire hoses of different sizes",
+        "D": "not wear protective clothing"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e16-q29",
+      "question": "What does onboard leader needs to possess an important quality so he will be respected well by his subordinates? I. Honest and fair in all matters II. Treating all crew in equal basis III. Avoid cause of disappointment",
+      "options": {
+        "A": "I, II and III",
+        "B": "I and II",
+        "C": "II and III",
+        "D": "I and III"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e16-q30",
+      "question": "Which should be done with the ashes from your vessel?s incinerator which has burned packages containing plastic?",
+      "options": {
+        "A": "Discharge to shore facility only",
+        "B": "Discharge overboard provided you are not in a river or estuary",
+        "C": "Discharge at sea provided you are more than 25 miles offshore",
+        "D": "Discharge at sea provided you are at least 12 miles offshore"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e16-q31",
+      "question": "When required, the steering gear, whistle, and the means of communication between the pilothouse and the engine room on a passenger vessel shall be tested by an officer of the vessel within a period of not more than how many hours prior to departure?",
+      "options": {
+        "A": "12",
+        "B": "8",
+        "C": "10",
+        "D": "6"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e16-q32",
+      "question": "MARINA was created and geared towards the following objectives except__________.",
+      "options": {
+        "A": "To create sub‐agencies for the safe transport of goods and passengers",
+        "B": "To create more job opportunities",
+        "C": "To increase production and productivity in the various islands and regions of the archipelago through the provision of linkage",
+        "D": "To provide for economical, safe, adequate and efficient shipment of raw materials, products, commodities and people"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e16-q33",
+      "question": "For the purpose of training and drills, if reasonable and practicable, rescue boats on an OSV must be launched with their assigned crew __________.",
+      "options": {
+        "A": "once a month",
+        "B": ". once a week",
+        "C": ". once a year",
+        "D": "twice a year"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e16-q34",
+      "question": "The standard outside diameter pipelines to enable pipes of reception facilities to be connected with the ships discharge pipelines for residues from machinery bilges should be_________.",
+      "options": {
+        "A": "215 mm",
+        "B": "225 mm",
+        "C": "235 mm",
+        "D": "250 mm"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e16-q35",
+      "question": "On a vessel making a voyage more than 48 hours long, regulations require that __________.",
+      "options": {
+        "A": "the entire steering gear be tested within 12 hours prior to departure",
+        "B": "a lifeboat drill be held within 12 hours prior to departure",
+        "C": "fire pumps be tested by starting within 12 hours prior to departure",
+        "D": "the emergency generator and lighting system be tested by starting and operating within 12 hours prior to departure"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e16-q36",
+      "question": "Before a vessel can pump oily water within a Special Area, it has to comply with the following conditions except______.",
+      "options": {
+        "A": "it must be more than 12 miles from the nearest coast",
+        "B": "be underway",
+        "C": "have an oily water separating system in operation",
+        "D": "that the filter system have an automatic cut‐off when the wastes are found to exceed 15 ppm of oily residue"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e16-q37",
+      "question": "Which should be done with the ashes from your vessel’s incinerator which has burned packages containing plasc?",
+      "options": {
+        "A": "Discharge to shore facility only",
+        "B": "Discharge overboard provided you are not in a river or estuary",
+        "C": "Discharge at sea provided you are more than 25 miles offshore",
+        "D": "Discharge at sea provided you are at least 12 miles offshore"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e16-q38",
+      "question": "You are preparing to contain an oil spill. You must first receive approval from the Federal On‐Scene Coordinator (OSC) prior to __________.",
+      "options": {
+        "A": "applying chemical agents",
+        "B": "employing a boom",
+        "C": "using suction equipment",
+        "D": ". deploying skimmers"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e16-q39",
+      "question": "What are the factors that affect good working behaviors? I. Same nationality II. Same religion III. Same age",
+      "options": {
+        "A": "I & II",
+        "B": "I & III",
+        "C": "I, II & III",
+        "D": "II & III"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e16-q40",
+      "question": "Systems where Filipinos can be employed abroad as seafarer. I. Direct hire II. Manning agency III. Trade union",
+      "options": {
+        "A": "I & II",
+        "B": "I & III",
+        "C": "I, II, & III",
+        "D": "II & III"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e16-q41",
+      "question": "What does onboard leader needs to possess an important quality so he will be respected well by his subordinates? I. Honest and fair in all matters II. Treating all crew in equal basis III. Avoid cause of disappointment",
+      "options": {
+        "A": "I, II and III",
+        "B": "I and II",
+        "C": "II and III",
+        "D": "I and III"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e16-q42",
+      "question": "What are the key factors to good human relations?",
+      "options": {
+        "A": "Treat people as individuals",
+        "B": "Let the crew plan for their own work and expect good result",
+        "C": "Do not let the crew plan for their own work and expect good result",
+        "D": "Treat people as ordinary"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e16-q43",
+      "question": "When a vessel violates the oil pollution laws, who may be held responsible?",
+      "options": {
+        "A": "Any individual connected with the vessel involved in the operation",
+        "B": "Licensed officers only",
+        "C": "Owners only",
+        "D": "Master only"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e16-q44",
+      "question": "When manager and employees define goals for every department, project and person and use them to monitor performance, the method is called __________.",
+      "options": {
+        "A": "Management by objectives",
+        "B": "Management system",
+        "C": "Functions of management",
+        "D": "Maslow’s Hierarchy of Needs"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e16-q45",
+      "question": "The person on a MODU who is responsible for maintaining the engineering spaces in a clean and sanitary condition is the __________.",
+      "options": {
+        "A": "Chief Engineer, or engineer in charge if no chief engineer is required",
+        "B": "Master, or person in charge",
+        "C": "senior mechanic, or mechanic on duty if no senior mechanic designated",
+        "D": "senior electrician, or electrician on duty if no senior electrician designated"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e16-q46",
+      "question": "The routes, zones or areas of operations of domestic ship operators are prescribed by which government agency?",
+      "options": {
+        "A": "MARINA",
+        "B": "Office of the President of the Philippines",
+        "C": "PCG",
+        "D": "DOTC"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e16-q47",
+      "question": "In general, how often are sanitary inspections of passenger and crew quarters made aboard vessels?",
+      "options": {
+        "A": "Once a month",
+        "B": "Once a day",
+        "C": "Once a week",
+        "D": "Once a trip"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e16-q48",
+      "question": "Welding and burning are among the factors which give the highest risk of fire on board ships. Precaution has to be taken to avoid this risk. Which of the following safety rules may be regarded as the most important?",
+      "options": {
+        "A": "The welder shall have been instructed in the use of the ship's welding plant.",
+        "B": "Only holders of welding certificates shall be allowed to carry out welding on board ships.",
+        "C": "Only use electrodes from a well‐known manufacturer.",
+        "D": "Electric welding plants shall be controlled by a responsible engineer before use."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e16-q49",
+      "question": "When oil is accidentally discharged into the water, what should you do after reporting the discharge?",
+      "options": {
+        "A": "Contain the oil and remove as much of it as possible from the water.",
+        "B": "Throw chemical agents on the water to disperse the oil.",
+        "C": "Throw sand on the water to sink the oil.",
+        "D": "Obtain your permit from the Corps of Engineers"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e16-q50",
+      "question": "When two fire hose teams are attacking a fire they should __________.",
+      "options": {
+        "A": "not attack the fire from opposite sides",
+        "B": "use different fire hose pressures",
+        "C": "use fire hoses of different sizes",
+        "D": "not wear protective clothing"
+      },
+      "correctOptionId": "A"
+    }
+  ]
+}

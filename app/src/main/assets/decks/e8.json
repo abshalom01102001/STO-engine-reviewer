@@ -1,0 +1,558 @@
+{
+  "id": "e8",
+  "title": "STO Engine Competency 8",
+  "source": "University of Cebu-METC - Engine",
+  "questionCount": 50,
+  "questions": [
+    {
+      "id": "e8-q01",
+      "question": "What type of gasket is used on high pressure steam flange joints?",
+      "options": {
+        "A": "metallic",
+        "B": "wire inserted asbestos",
+        "C": "rubber",
+        "D": "wire‐inserted rubber"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e8-q02",
+      "question": "When using a chisel, you should _____.",
+      "options": {
+        "A": "wear safety glasses",
+        "B": "wear gloves",
+        "C": "hold the tool lightly",
+        "D": "be certain it is a nonsparking type"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e8-q03",
+      "question": "Before boring a blind tapered hole, a good shop practice to follow is to _____.",
+      "options": {
+        "A": "drill to the small diameter of the taper",
+        "B": "use a taper reamer",
+        "C": "drill to the large diameter of the taper",
+        "D": "bore a straight hole"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e8-q04",
+      "question": "Which of the following types of files will produce a fine finish when draw filing?",
+      "options": {
+        "A": "Mill cut",
+        "B": "Bastard",
+        "C": "Double cut",
+        "D": "Second cut"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e8-q05",
+      "question": "Mill files are always _____.",
+      "options": {
+        "A": "single cut",
+        "B": "double cut",
+        "C": "Swiss patterned",
+        "D": "second cut"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e8-q06",
+      "question": "Heavy pressure on the ends of a file will cause the work surface to become _____.",
+      "options": {
+        "A": "rounded",
+        "B": "tapered",
+        "C": "smooth",
+        "D": "rough"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e8-q07",
+      "question": "A new file should be broken in carefully by filing a piece of _____.",
+      "options": {
+        "A": "bronze stock using light pressure",
+        "B": "monel stock using heavy pressure",
+        "C": "brass stock using heavy pressure",
+        "D": "stainless steel stock using light pressure"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e8-q08",
+      "question": "The proper use of a flat chisel is for cutting _____.",
+      "options": {
+        "A": "flat stock",
+        "B": "inside corners",
+        "C": "slots or keyways",
+        "D": "half‐round grooves"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e8-q09",
+      "question": "Which of the chisels listed should be used for cutting oil grooves?",
+      "options": {
+        "A": "Round nose",
+        "B": "Diamond point",
+        "C": "Flat cold",
+        "D": "Square nose"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e8-q10",
+      "question": "Before boring a blind tapered hole, a good shop practice to follow is to _____.",
+      "options": {
+        "A": "drill to the small diameter of the taper",
+        "B": "use a taper reamer",
+        "C": "drill to the large diameter of the taper",
+        "D": "bore a straight hole"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e8-q11",
+      "question": "Which of the following types of files will produce a fine finish when draw filing?",
+      "options": {
+        "A": "Mill cut",
+        "B": "Bastard",
+        "C": "Double cut",
+        "D": "Second cut"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e8-q12",
+      "question": "Pinning is often caused by _____.",
+      "options": {
+        "A": "bearing too hard on the file",
+        "B": "dropping the file",
+        "C": "chalking the file",
+        "D": "cleaning the file"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e8-q13",
+      "question": "Heavy pressure on the ends of a file will cause the work surface to become _____.",
+      "options": {
+        "A": "rounded",
+        "B": "tapered",
+        "C": "smooth",
+        "D": "rough"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e8-q14",
+      "question": "A new file should be broken in carefully by filing a piece of _____.",
+      "options": {
+        "A": "bronze stock using light pressure",
+        "B": "monel stock using heavy pressure",
+        "C": "brass stock using heavy pressure",
+        "D": "stainless steel stock using light pressure"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e8-q15",
+      "question": "The terms rough, coarse, bastard, second cut, smooth and dead smooth refer to the _____.",
+      "options": {
+        "A": "both A and C are correct",
+        "B": "distance between the parallel cuts of a file",
+        "C": "size of the file",
+        "D": "coarseness of file teeth"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e8-q16",
+      "question": "A file coated with oil and stowed away will _____.",
+      "options": {
+        "A": "both B and C are correct",
+        "B": "cause the file to overheat",
+        "C": "cause the file to slide across the work and prevent fast, clean cutting",
+        "D": "cause dust and metal particles to collect in the teeth"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e8-q17",
+      "question": "Pushing the file endways (or with axis), under pressure, against the work, is called _____.",
+      "options": {
+        "A": "cross filing",
+        "B": "stroke filing",
+        "C": "draw filing",
+        "D": "standard form filing"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e8-q18",
+      "question": "When cutting with a handheld hacksaw, you should apply downward pressure on the hacksaw frame _____.",
+      "options": {
+        "A": "only on the forward stroke",
+        "B": "on the forward stroke and backward stroke",
+        "C": "only on the backward stroke",
+        "D": "only when cutting non ferrous metals"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e8-q19",
+      "question": "A hacksaw blade with 14 teeth per inch should be used to cut _____.",
+      "options": {
+        "A": "cast iron and soft steel",
+        "B": "angle iron and heavy pipe",
+        "C": "thin tubing or sheet metal",
+        "D": "drill rod and tool steels"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e8-q20",
+      "question": "The type of tooth set on a hacksaw blade where every third tooth remains straight, while the other two are alternately set is known as _____.",
+      "options": {
+        "A": "Rake",
+        "B": "Alternate",
+        "C": "Double alternate",
+        "D": "Wave"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e8-q21",
+      "question": "To finish tapping a blind hole, it is best to use a _____.",
+      "options": {
+        "A": "bottoming tap",
+        "B": "taper tap",
+        "C": "finishing tap",
+        "D": "plug tap"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e8-q22",
+      "question": "A taper tap is correctly used for _____.",
+      "options": {
+        "A": "starting threads in a hole",
+        "B": "producing tapered threads in a hole",
+        "C": "deepening the extent of existing threads in a hole",
+        "D": "finishing the threading operation in a blind hole"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e8-q23",
+      "question": "Round split dies are usually adjustable to _____.",
+      "options": {
+        "A": "control the tightness of the thread fit",
+        "B": "allow threading on oversized stock",
+        "C": "to help start the die squarely on the round stock",
+        "D": "allow threading up to a shoulder"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e8-q24",
+      "question": "A thread die will be easier to start if the end of the shaft to be threaded is slightly _____.",
+      "options": {
+        "A": "chamfered",
+        "B": "peened",
+        "C": "reamed",
+        "D": "center drilled"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e8-q25",
+      "question": "Round split dies are usually adjustable to _____.",
+      "options": {
+        "A": "control the tightness of the thread fit",
+        "B": "allow threading on oversized stock",
+        "C": "to help start the die squarely on the round stock",
+        "D": "allow threading up to a shoulder"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e8-q26",
+      "question": "The type of tooth set on a hacksaw blade where every third tooth remains straight, while the other two are alternately set is known as _____.",
+      "options": {
+        "A": "Rake",
+        "B": "Alternate",
+        "C": "Double alternate",
+        "D": "Wave"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e8-q27",
+      "question": "A hacksaw blade with 14 teeth per inch should be used to cut _____.",
+      "options": {
+        "A": "cast iron and soft steel",
+        "B": "angle iron and heavy pipe",
+        "C": "thin tubing or sheet metal",
+        "D": "drill rod and tool steels"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e8-q28",
+      "question": "A hacksaw blade will start a cut more easily if you _____.",
+      "options": {
+        "A": "file a nick where the cut is to be started",
+        "B": "apply maximum pressure at the start of the cut",
+        "C": "coat the saw blade with soap before starting the cut",
+        "D": "turn the saw blade at right angles to the saw frame"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e8-q29",
+      "question": "Which of the following types of files will produce a fine finish when draw filing?",
+      "options": {
+        "A": "Mill cut",
+        "B": "Bastard",
+        "C": "Double cut",
+        "D": "Second cut"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e8-q30",
+      "question": "If you are cutting external threads by hand and you start the die at an angle, the threads will _____.",
+      "options": {
+        "A": "be cut crooked on the work",
+        "B": "be out of round on the work",
+        "C": "be rough, weak and easily broken",
+        "D": "straighten out after the third revolution"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e8-q31",
+      "question": "A file coated with oil and stowed away will _____.",
+      "options": {
+        "A": "both B and C are correct",
+        "B": "cause the file to overheat",
+        "C": "cause the file to slide across the work and prevent fast, clean cutting",
+        "D": "cause dust and metal particles to collect in the teeth"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e8-q32",
+      "question": "The tang of a file is the part that _____.",
+      "options": {
+        "A": "fits into the handle",
+        "B": "does the cutting",
+        "C": "has crosscut teeth",
+        "D": "is opposite the handle"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e8-q33",
+      "question": "Pinning is often caused by _____.",
+      "options": {
+        "A": "bearing too hard on the file",
+        "B": "dropping the file",
+        "C": "chalking the file",
+        "D": "cleaning the file"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e8-q34",
+      "question": "A Reed and Prince screwdriver should be used only on a Reed and Prince screw, and a Phillips screwdriver should only be used on a Phillips screw in order to avoid damaging the _____. I. tool II. screwhead",
+      "options": {
+        "A": "both I and II",
+        "B": "I only",
+        "C": "II only",
+        "D": "neither I or II"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e8-q35",
+      "question": "One of the steps required to increase the drilling speed of a drill press is to _____.",
+      "options": {
+        "A": "move the drive belt to a smaller diameter spindle pulley",
+        "B": "move the drive belt to a smaller diameter motor pulley",
+        "C": "change the terminal connections of the drive motor",
+        "D": "change to a larger diameter spindle"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e8-q36",
+      "question": ".A thread die will be easier to start if the end of the shaft to be threaded is slightly _____.",
+      "options": {
+        "A": "chamfered",
+        "B": "peened",
+        "C": "reamed",
+        "D": "center drilled"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e8-q37",
+      "question": "The term referring to the amount or degree the teeth of a hacksaw blade are pushed out or canted from the blade center is known as _____.",
+      "options": {
+        "A": "set",
+        "B": "pitch",
+        "C": "choke",
+        "D": "blade cut"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e8-q38",
+      "question": "A taper tap is correctly used for _____.",
+      "options": {
+        "A": "starting threads in a hole",
+        "B": "producing tapered threads in a hole",
+        "C": "deepening the extent of existing threads in a hole",
+        "D": "finishing the threading operation in a blind hole"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e8-q39",
+      "question": "Pushing the file endways (or with axis), under pressure, against the work, is called _____.",
+      "options": {
+        "A": "cross filing",
+        "B": "stroke filing",
+        "C": "draw filing",
+        "D": "standard form filing"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e8-q40",
+      "question": "Rapid wear on the extreme outer corners to the cutting edges of a drill bit is the result of the drill having _____.",
+      "options": {
+        "A": "too much clearance angle",
+        "B": "too much cutting speed",
+        "C": "not enough cutting speed",
+        "D": "not enough margin width"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e8-q41",
+      "question": "Some heavy duty screwdrivers are made with a square shank to _____________.",
+      "options": {
+        "A": "allow turning with wrench",
+        "B": "allow it to be used as pry bar",
+        "C": "prevent the shank from bending",
+        "D": "permit striking with a hammer"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e8-q42",
+      "question": "Pipe threads are made with the use of __________.",
+      "options": {
+        "A": "File a nick where the cut is to be started",
+        "B": "Apply maximum pressure at the start of the cut",
+        "C": "Coat the saw blade with oil before starting the cut",
+        "D": "Place the saw blade facing the saw frame"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e8-q43",
+      "question": "A side from welding, the best material to use in bonding pipes carrying low temoerature liquids or fluids is _____________.",
+      "options": {
+        "A": "Reamer",
+        "B": "Boring tool",
+        "C": "High speed drill",
+        "D": "Inside cutting tool"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e8-q44",
+      "question": "The type of force that tends to move toward the center is ______________.",
+      "options": {
+        "A": "centripetal force",
+        "B": "centrifugal force",
+        "C": "rotary force",
+        "D": "accelerated force"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e8-q45",
+      "question": "Which among the cutting tool materials retains the lowest wear resistance when the tool bit is used in machining hard metal materials through the modern center lathe machine onboard?",
+      "options": {
+        "A": "High speed steel",
+        "B": "Ceramics",
+        "C": "Cast alloy",
+        "D": "Cemented carbide"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e8-q46",
+      "question": "Cutting tools in a shaper can also be used in a ___________.",
+      "options": {
+        "A": "planer",
+        "B": "circular saw",
+        "C": "grinder",
+        "D": "lathe"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e8-q47",
+      "question": "Which of the following involves the shaping of metals usually into a rod or tube cross section, by forcing a block of material through appropriate shape disc?",
+      "options": {
+        "A": "Extruding",
+        "B": "Forging",
+        "C": "Casting",
+        "D": "Sintering"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e8-q48",
+      "question": "Which of the parts of the center lathe listed below is needed to turn a right head thread into a left head thread?",
+      "options": {
+        "A": "Feed screw",
+        "B": "Indexing dial",
+        "C": "Tool post",
+        "D": "Universal chuck"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e8-q49",
+      "question": "How do you make it easier for a hand hacksaw to cut a work piece?",
+      "options": {
+        "A": "It will dig into the work piece and tend to whirl around",
+        "B": "It will not break cleanly through the bottom of the work piece",
+        "C": "It will cut an elongated hole in the bottom of the work piece",
+        "D": "It will form a tapered hole in the bottom of the work oiece"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e8-q50",
+      "question": "One of the steps required to increase the drilling speed of the drill press is to _____________.",
+      "options": {
+        "A": "move the drive belt to a smaller diameter spindle pulley",
+        "B": "move the drive belt to a smaller diameter motor pulley",
+        "C": "change the terminal connections of the drive motor",
+        "D": "change to a larger diameter spindle"
+      },
+      "correctOptionId": "A"
+    }
+  ]
+}

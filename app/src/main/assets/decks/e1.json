@@ -1,0 +1,558 @@
+{
+  "id": "e1",
+  "title": "STO Engine Competency 1",
+  "source": "University of Cebu-METC - Engine",
+  "questionCount": 50,
+  "questions": [
+    {
+      "id": "e1-q01",
+      "question": "Which steam plant watch operating condition will require priority attention over the other conditions listed?",
+      "options": {
+        "A": "Low water level main boiler",
+        "B": "High level main condenser",
+        "C": "High level lube oil storage tank",
+        "D": "Deareating tank pressure 2 psig above normal"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e1-q02",
+      "question": "The watch engineer finds the refrigeration compressor has blown the shaft seal. In this situation, he should __________.",
+      "options": {
+        "A": "secure the compressor at once and close the suction and discharge valves",
+        "B": "pump the system down and isolate the leak",
+        "C": "close the suction valve, secure the compressor, and then replace the shaft seal",
+        "D": "tighten the shaft seal packing to reduce leakage, slow the compressor, and operate the expansion valves by hand until repairs can be made"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e1-q03",
+      "question": "What is the proper way of storing an oxygen and acetylene cylinders?",
+      "options": {
+        "A": "Horizontal with the cylinder caps screwed on",
+        "B": "Upright with the cylinder caps off",
+        "C": "Upright with the cylinder caps screwed on",
+        "D": "Horizontal with the cylinder caps off"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e1-q04",
+      "question": "What is the main reason that live auxiliary steam is normally attemporated before entering the feed heater of a flash evaporator?",
+      "options": {
+        "A": "To reduce the rate of scale formation on heating surfaces",
+        "B": "To increase the brine overboard density",
+        "C": "To increase the pressure in the heat exchanger",
+        "D": "To increase the pressure in the first stage flash chamber"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e1-q05",
+      "question": "If the temperature in a hot air manifold were found to be 122oF, what will be the equivalent reading on the centigrade scale?",
+      "options": {
+        "A": "50°C",
+        "B": "35°C",
+        "C": "40°C",
+        "D": "45°C"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e1-q06",
+      "question": "Which of the listed fuel oil ignition methods are commonly found on automatically fired auxiliary boilers aboard merchant vessels?",
+      "options": {
+        "A": "A high energy electric spark",
+        "B": "A gas pilot light",
+        "C": "An incandescent glow plug",
+        "D": "A manually‐operated friction igniter"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e1-q07",
+      "question": "What maybe the cause of injection lag in a diesel engine?",
+      "options": {
+        "A": "The diesel fuel used having a high viscosity",
+        "B": "A higher cetane number of fuel oil",
+        "C": "Mechanical rigidity in the lube pump mechanism",
+        "D": "A decrease in the fuel pump delivery pressure"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e1-q08",
+      "question": "A lube oil filter can be used to remove most contaminants from lube oil. What contaminant will remain in the lube oil after filtering?",
+      "options": {
+        "A": "Fuel/Diesel oil",
+        "B": "Acid",
+        "C": "Sediment",
+        "D": "Water"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e1-q09",
+      "question": "Diesel engines driving alternators operating in parallel must maintain a set frequency regardless of load changes. What is the governor characteristic used to accomplish this?",
+      "options": {
+        "A": "Compensation",
+        "B": "Actuation",
+        "C": "Sensitivity",
+        "D": "Promptness"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e1-q10",
+      "question": "What might be the cause of excessive vibration of an automatically fired auxiliary boiler?",
+      "options": {
+        "A": "Combustion pulses",
+        "B": "Air or water in the furnace",
+        "C": "Fuel oil pump failure",
+        "D": "flame failure"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e1-q11",
+      "question": "A pneumercator is an instrument used to indicate _____.",
+      "options": {
+        "A": "tank fluid level",
+        "B": "air pressure in the diesel engine starting circuit",
+        "C": "phosphates in boiler water",
+        "D": "micro ohms in condensate"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e1-q12",
+      "question": "What reading will be obtained if we use a dry uncoated sounding rod or tape to measure the depth of water in a reserve feed water tank?",
+      "options": {
+        "A": "Very inaccurate",
+        "B": "Always be 100% accurate",
+        "C": "Thoroughly contaminate the feed water",
+        "D": "Be satisfactory if a small amount of oil is floating on the surface"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e1-q13",
+      "question": "If the temperature in a hot air manifold were found to be 122oF, what will be the equivalent reading on the centigrade scale?",
+      "options": {
+        "A": "50°C",
+        "B": "35°C",
+        "C": "40°C",
+        "D": "45°C"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e1-q14",
+      "question": "Which of the listed fuel oil ignition methods are commonly found on automatically fired auxiliary boilers aboard merchant vessels?",
+      "options": {
+        "A": "A high energy electric spark",
+        "B": "A gas pilot light",
+        "C": "An incandescent glow plug",
+        "D": "A manually‐operated friction igniter"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e1-q15",
+      "question": "What maybe the cause of injection lag in a diesel engine?",
+      "options": {
+        "A": "The diesel fuel used having a high viscosity",
+        "B": "A higher cetane number of fuel oil",
+        "C": "Mechanical rigidity in the lube pump mechanism",
+        "D": "A decrease in the fuel pump delivery pressure"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e1-q16",
+      "question": "A lube oil filter can be used to remove most contaminants from lube oil. What contaminant will remain in the lube oil after filtering?",
+      "options": {
+        "A": "Fuel/Diesel oil",
+        "B": "Acid",
+        "C": "Sediment",
+        "D": "Water"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e1-q17",
+      "question": "Diesel engines driving alternators operating in parallel must maintain a set frequency regardless of load changes. What is the governor characteristic used to accomplish this?",
+      "options": {
+        "A": "Compensation",
+        "B": "Actuation",
+        "C": "Sensitivity",
+        "D": "Promptness"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e1-q18",
+      "question": "What might be the cause of excessive vibration of an automatically fired auxiliary boiler?",
+      "options": {
+        "A": "Combustion pulses",
+        "B": "Air or water in the furnace",
+        "C": "Fuel oil pump failure",
+        "D": "flame failure"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e1-q19",
+      "question": "A pneumercator is an instrument used to indicate _____.",
+      "options": {
+        "A": "tank fluid level",
+        "B": "air pressure in the diesel engine starting circuit",
+        "C": "phosphates in boiler water",
+        "D": "micro ohms in condensate"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e1-q20",
+      "question": "What reading will be obtained if we use a dry uncoated sounding rod or tape to measure the depth of water in a reserve feed water tank?",
+      "options": {
+        "A": "Very inaccurate",
+        "B": "Always be 100% accurate",
+        "C": "Thoroughly contaminate the feed water",
+        "D": "Be satisfactory if a small amount of oil is floating on the surface"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e1-q21",
+      "question": "Where is the contaminated oil enters the centrifuge in a disk type centrifugal purifier?",
+      "options": {
+        "A": "At the top through the regulating tube",
+        "B": "At the bottom through the oil inlet",
+        "C": "Through the neck of the top disk",
+        "D": "Through the funnel body"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e1-q22",
+      "question": "Why is condensate being pumped from the condenser to the DC heater instead of directly to the boiler?",
+      "options": {
+        "A": "Condensate should be deaerated before entering the boiler",
+        "B": "Boiler feed pumps must operate with a negative suction head",
+        "C": "Suspended solids in the condensate must be eliminated",
+        "D": "Condensate at condensing temperature is too hot and will cause thermal stress in the boiler"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e1-q23",
+      "question": "The device most commonly used to measure the exhaust gas temperature of a diesel engine cylinder is called a _______.",
+      "options": {
+        "A": "pyrometer",
+        "B": "calorimeter",
+        "C": "dynamometer",
+        "D": "tachometer"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e1-q24",
+      "question": "Exhaust valve grooving and corrosion is caused by certain components of residual fuel oil. These components are sodium, sulfur, and ___________.",
+      "options": {
+        "A": "vanadium",
+        "B": "carbon",
+        "C": "copper",
+        "D": "ash"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e1-q25",
+      "question": "A dirty atomizer sprayer plate in the burner of an auxiliary boiler, would be indicated by ________.",
+      "options": {
+        "A": "an unevenly shaped burner flame",
+        "B": "carbon on the register doors",
+        "C": "a dazzling white atomizer flame",
+        "D": "fluctuating pressure in the windbox"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e1-q26",
+      "question": "Why do most temperature control valves in diesel engine closed freshwater cooling systems bypass the flow of jacket water around the cooler instead of around the engine?",
+      "options": {
+        "A": "excessive cooling would take place in the heat exchangers at high loads",
+        "B": "changing the rate of flow in the jackets could cause localized hot spots",
+        "C": "emergency hand control would not be possible if water flow through the jackets were controlled",
+        "D": "excessive cavitation erosion would take place in the coolers"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e1-q27",
+      "question": "A pyrometer is capable of producing a voltage by _____.",
+      "options": {
+        "A": "heating a junction of two dissimilar metals",
+        "B": "chemical reaction",
+        "C": "light striking a photo sensitive substance",
+        "D": "squeezing crystals of certain substances"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e1-q28",
+      "question": "The DC heater functions to _____.",
+      "options": {
+        "A": "Store, heat, and deaeratefeedwater",
+        "B": "Chemically treat feedwater to remove carbonic gas",
+        "C": "Ensure recirculation in the feedwater system",
+        "D": "Remove the major amount of noncondensable gases from the main condenser"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e1-q29",
+      "question": "Excessive lubricating oil consumption in a running diesel engine can be caused by _________.",
+      "options": {
+        "A": "excessive valve‐guide clearance",
+        "B": "clogged lube oil piping",
+        "C": "high lube oil viscosity",
+        "D": "low lube oil temperature"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e1-q30",
+      "question": "Increasing the valve clearance between a valve stem and rocker arm, will in the valve ________.",
+      "options": {
+        "A": "staying open for a shorter period of time",
+        "B": "closing later",
+        "C": "opening sooner",
+        "D": "staying open for a longer period of time"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e1-q31",
+      "question": "Oil accumulating in the exhaust piping or manifold of a diesel engine can be caused by ______.",
+      "options": {
+        "A": "worn valve guides",
+        "B": "collapsed hydraulic valve lifters",
+        "C": "excessive crankcase vacuum",
+        "D": "excessive lube oil pressure"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e1-q32",
+      "question": "Valve lash, or clearance refers to the _________.",
+      "options": {
+        "A": "clearance between the top of the valve stem and the rocker arm",
+        "B": "compression force of the valve springs",
+        "C": "clearance between the valve seat inserts and the valve head",
+        "D": "fuel injection cam profile"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e1-q33",
+      "question": "Crank web deflection readings will give a positive indication of ___________.",
+      "options": {
+        "A": "worn main bearing journals",
+        "B": "crankpin misalignment",
+        "C": "slack thrust bearings",
+        "D": "bearing shells shim dimension"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e1-q34",
+      "question": "Cooling water pumps driven by direct‐reversing diesel engines are usually ______.",
+      "options": {
+        "A": "straight impeller vane with concentric housing",
+        "B": "curved impeller vane with tangential outlet",
+        "C": "curved impeller vane with concentric outlet",
+        "D": "straight impeller vane with tangential housing"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e1-q35",
+      "question": "Rapidly discharging condensate into the DC heater during normal steaming conditions could cause _____.",
+      "options": {
+        "A": "Decrease in auxiliary exhaust pressure",
+        "B": "Decrease in dissolved oxygen in the feedwater",
+        "C": "Water hammer in the economizer",
+        "D": "Increase in auxiliary exhaust pressure"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e1-q36",
+      "question": "Most large main propulsion diesel engines use a duplex lube oil strainer to _______.",
+      "options": {
+        "A": "ensure a positive flow of oil at all times",
+        "B": "decrease the time required between cleanings",
+        "C": "remove all large and small foreign objects",
+        "D": "ensure that all lube oil has been treated twice"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e1-q37",
+      "question": "Throttling a burner air register on an auxiliary boiler could result in ________.",
+      "options": {
+        "A": "smoky boiler operation",
+        "B": "decreased fuel consumption",
+        "C": "improved fuel combustion",
+        "D": "fewer soot deposits"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e1-q38",
+      "question": "Which of the following problems can cause fluctuating pressure in the closed cooling system of a main propulsion diesel engine?",
+      "options": {
+        "A": "cavitation in the cooling water pump",
+        "B": "defective temperature controls in the system",
+        "C": "opened vent in the cooling system",
+        "D": "restricted water passages in the engine"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e1-q39",
+      "question": "The effective stroke of a constant‐stroke, individual, fuel injection pump is varied by the __________.",
+      "options": {
+        "A": "control rack",
+        "B": "delivery valve",
+        "C": "governor speed",
+        "D": "plunger crossbar"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e1-q40",
+      "question": "The minimum design height of the DC heater is determined by the _____.",
+      "options": {
+        "A": "Minimum net positive suction head required by the main feedpump",
+        "B": "Dew point temperature of the stack gases",
+        "C": "Maximum condensate pump discharge pressure",
+        "D": "Desuperheter outlet temperature"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e1-q41",
+      "question": "You are operating a main propulsion diesel engine at a constant load when the jacket temperature begins to rise. This could be caused by _________.",
+      "options": {
+        "A": "a piston about to seize",
+        "B": "dirty fuel oil filter",
+        "C": "fuel oil being too heavy (viscous)",
+        "D": "high water level in the expansion tank"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e1-q42",
+      "question": "The bulk of the solid material entering a centrifugal purifier with lube oil is ________.",
+      "options": {
+        "A": "trapped in the bowl",
+        "B": "discharged with the water",
+        "C": "trapped in the filter",
+        "D": "forced out the overflow"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e1-q43",
+      "question": "The DC heater automatic level dump valve is used to _____.",
+      "options": {
+        "A": "Drain excess feedwater to the distilled water tank",
+        "B": "Divert the flow of condensate from the first stage heater to the vent condenser",
+        "C": "Maintain a proper condensate level in the condenser hotwell",
+        "D": "Recirculate condensate to the atmospheric drain tank"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e1-q44",
+      "question": "While at sea, the flash type evaporator is discharging the output to the distill tanks. If it becomes necessary to reduce the feed water temperature below 165oF, you should _____.",
+      "options": {
+        "A": "Continue the current evaporator operation",
+        "B": "Dump the evaporator to the bilge",
+        "C": "Secure the evaporator until the feedwater temperature can be raised to 165oF or more",
+        "D": "Raise the tripping point at the salinity indicating panel for the three‐way valve"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e1-q45",
+      "question": "Exhaust pyrometer readings provide an indication of the _______.",
+      "options": {
+        "A": "distribution of the load between engine cylinders",
+        "B": "effectiveness of water‐cooled exhaust elbows",
+        "C": "amount of fuel penetration into the engine cylinders",
+        "D": "indicated horsepower of the engine cylinders"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e1-q46",
+      "question": "Fuel combustion in a diesel engine cylinder should begin just before the piston reaches top dead center and should ___________.",
+      "options": {
+        "A": "continue through the after‐burning period",
+        "B": "end when fuel injection has been completed",
+        "C": "end at bottom dead center",
+        "D": "be completed exactly at top dead center"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e1-q47",
+      "question": "Which of the filters listed will deplete the additives in lubricating oil?",
+      "options": {
+        "A": "Adsorbent filter",
+        "B": "Extended area membrane filter",
+        "C": "Cloth bag extractor",
+        "D": "Absorbent filter"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e1-q48",
+      "question": "A change in engine speed is required before a governor is able to make a corrective movement of fuel rack. This aspect of governing is commonly expressed as a percent and is known as ___________.",
+      "options": {
+        "A": "governor sensitivity",
+        "B": "governor promptness",
+        "C": "speed droop",
+        "D": "isochronous governing"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e1-q49",
+      "question": "Reducing the clearance between a valve stem and rocker arm will result in the valve __________.",
+      "options": {
+        "A": "having a longer duration of opening",
+        "B": "having a shorter duration of opening",
+        "C": "closing sooner",
+        "D": "opening later"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e1-q50",
+      "question": "Diesel engine injection lag is caused by ____________.",
+      "options": {
+        "A": "compressibility of the fuel",
+        "B": "high fuel oil supply flow",
+        "C": "low cetane value of the fuel",
+        "D": "excessive air turbulence"
+      },
+      "correctOptionId": "A"
+    }
+  ]
+}

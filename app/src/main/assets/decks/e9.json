@@ -1,0 +1,558 @@
+{
+  "id": "e9",
+  "title": "STO Engine Competency 9",
+  "source": "University of Cebu-METC - Engine",
+  "questionCount": 50,
+  "questions": [
+    {
+      "id": "e9-q01",
+      "question": "A fixed displacement pump is a hydraulic pump in which the________.",
+      "options": {
+        "A": "discharge capacity is constant",
+        "B": "discharge pressure is constant",
+        "C": "discharge capacity is changing",
+        "D": "discharge capacity is dependent on the consumption"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e9-q02",
+      "question": "The following are parts of the main bowl of purifier except___________.",
+      "options": {
+        "A": "bolt",
+        "B": "hood",
+        "C": "nut",
+        "D": "body"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e9-q03",
+      "question": "In hydraulic system, all machines which are consumers of hydraulic power equipped with ________.",
+      "options": {
+        "A": "motor",
+        "B": "pump",
+        "C": "relief valve",
+        "D": "tank"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e9-q04",
+      "question": "Which of the following statements concerning braze welding is/are correct?",
+      "options": {
+        "A": "Braze welding is an exceptionally good method of repairing malleable (special heattreated) iron.",
+        "B": "A braze welded joint should be cooled immediately with cold water or forced air draft to reduce the intensity of the heat path.",
+        "C": "Repairs to working parts or containers used in chemical processes, especially strong alkaline solutions, are effectively accomplished with braze welding.",
+        "D": "All of the above."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e9-q05",
+      "question": "Which of the following statements concerning braze welding is/are correct?",
+      "options": {
+        "A": "Braze welding is an acceptable method of repairing malleable iron and mild steel.",
+        "B": "A braze welded joint should be cooled immediately with cold water to obtain the highest strength.",
+        "C": "Repairs to containers used in chemical processes, especially strong alkaline solutions, are effectively accomplished with braze welding.",
+        "D": "All of the above."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e9-q06",
+      "question": "If the intercooler relief valve lifts while an air compressor is operating under load, you should check for _____.",
+      "options": {
+        "A": "leaking high pressure discharge valves",
+        "B": "a defective pressure switch or pilot valve",
+        "C": "a leak in the intercooler piping",
+        "D": "leakage through the low pressure unloaded control diaphragm"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e9-q07",
+      "question": "Acetylene should never be used at pressures in excess of 15 psig because the _____.",
+      "options": {
+        "A": "slightest shock could cause an explosion",
+        "B": "acetylene cylinders have a maximum allowable pressure of 15 pisg",
+        "C": "fusible plug will blow out",
+        "D": "relief valve will lift"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e9-q08",
+      "question": "The tool used to makeup connection fittings for small diameter copper tubing is called a/an _____.",
+      "options": {
+        "A": "flaring tool",
+        "B": "adjustable tube roller",
+        "C": "adjustable belling tool",
+        "D": "tubing expander"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e9-q09",
+      "question": "If a small auxiliary diesel engine will not crank but can be barred over, the trouble may be due to _________.",
+      "options": {
+        "A": "Corrosion of starting battery terminal connections",
+        "B": "Air bound fuel injectors",
+        "C": "A leaky fuel pump relief valve",
+        "D": "A defective engine governor"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e9-q10",
+      "question": "You should never watch the arc generated during electric arc welder with the naked eye because _____.",
+      "options": {
+        "A": "serious flash burns will result",
+        "B": "arc blow will burn our face",
+        "C": "the fumes are highly toxic",
+        "D": "slag and metal splatter will get in your eyes"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e9-q11",
+      "question": "When a waste heat boiler is installed in the exhaust gas bypass would be used _____.",
+      "options": {
+        "A": "at low loads to prevent corrosion in the boiler",
+        "B": "at high loads to prevent overheating",
+        "C": "during periods of high steam demand",
+        "D": "when the turbocharger is in operation"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e9-q12",
+      "question": "An exhaust gas bypass is installed on a waste heat boiler in order to ______.",
+      "options": {
+        "A": "minimize moisture condensation in the boiler gas passages at low loads",
+        "B": "bypass exhaust gas at high loads to prevent excessive back pressure",
+        "C": "bypass a portion of the exhaust gas at peak loads for better efficiency",
+        "D": "recycle exhaust gas to the turbocharger"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e9-q13",
+      "question": "Which of the following problems would be the probable cause for the faulty operation of a reciprocating air compressor suction valve?",
+      "options": {
+        "A": "faulty operation of a cylinder unloader",
+        "B": "carbon build up in the piston ring belt",
+        "C": "compressor operation in an area of high relative humidity",
+        "D": "lifting of intercooler relief valve"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e9-q14",
+      "question": "If the drive belts on an air compressor were squealing during start up, you should _____.",
+      "options": {
+        "A": "check the operation of the unloaders",
+        "B": "check the air filter",
+        "C": "check for a receiver outlet valve which may be partially closed",
+        "D": "check for a defective high‐pressure cut‐out switch"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e9-q15",
+      "question": "Thermocouple pyrometers are sued on large, main propulsion diesel engines to indicate the temperature of the ______.",
+      "options": {
+        "A": "exhaust gases at various locations",
+        "B": "cooling water leaving each cylinder",
+        "C": "fuel oil entering the injector",
+        "D": "lube oil at the bearing supplies"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e9-q16",
+      "question": "Flux is used when soldering, in order to _____.",
+      "options": {
+        "A": "decrease the surface tension of the solder",
+        "B": "decrease the melting point of the solder",
+        "C": "ensure proper tinning",
+        "D": "control the soldering iron temperature"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e9-q17",
+      "question": "A dirty intercooler inn the ship service air compressor will result in _____.",
+      "options": {
+        "A": "higher than normal power consumption",
+        "B": "decreased compression ratio",
+        "C": "unloader malfunction",
+        "D": "water in the lubricating oil"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e9-q18",
+      "question": "Protective equipment to be used while carrying out oxy‐acetylene welding should always include _____.",
+      "options": {
+        "A": "tinted goggles",
+        "B": "ear plugs",
+        "C": "non‐sparking tools",
+        "D": "steel toe safety shoes"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e9-q19",
+      "question": "Critical speeds occurring within the operating speed range of a main propulsion diesel engine may be changed, or have their damaging effects reduced by a/an _________.",
+      "options": {
+        "A": "definer or viscous fluid damper",
+        "B": "engine support vibration isolator",
+        "C": "lightened crankshaft flywheel",
+        "D": "spherically seated crankshaft bearing"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e9-q20",
+      "question": "The leaking valves in a low pressure, reciprocating, air compressor can result from _____.",
+      "options": {
+        "A": "abrasion by dust and dirt",
+        "B": "excessive compressor discharge pressure",
+        "C": "operating the compressor at excessive speed",
+        "D": "uneven piston stroke in the compressor"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e9-q21",
+      "question": "Black smoke exhausting from a diesel engine may be caused by ______.",
+      "options": {
+        "A": "a clogged air cleaner",
+        "B": "excessive scavenging air pressure",
+        "C": "high coolant temperature",
+        "D": "insufficient fuel"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e9-q22",
+      "question": "Cylinder inlet valve failure in a low pressure air compressor can be caused by _____.",
+      "options": {
+        "A": "mechanical failure in the unloader",
+        "B": "flywheel misalignment with the driving motor",
+        "C": "insufficient rocker arm clearance",
+        "D": "excessive moisture build‐up in the receiver"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e9-q23",
+      "question": "White smoke exhausting from a diesel engine can be caused by a _______.",
+      "options": {
+        "A": "cracked cylinder liner",
+        "B": "high combustion temperature",
+        "C": "high compression pressure",
+        "D": "fuel with a high vanadium content"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e9-q24",
+      "question": "Combustion knock occurring in a diesel engine can be caused by ______.",
+      "options": {
+        "A": "Low coolant temperature",
+        "B": "Insufficient fuel",
+        "C": "High ambient temperature",
+        "D": "Carbon buildup on the nozzle holder"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e9-q25",
+      "question": "If a diesel engine is smoking excessively under load, the cause could be ________.",
+      "options": {
+        "A": "plugged injector holes",
+        "B": "low exhaust back pressure",
+        "C": "early fuel injection in one of the cylinders",
+        "D": "compression pressure in one of the cylinders"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e9-q26",
+      "question": "Which of the following statements is correct concerning welding sequences?",
+      "options": {
+        "A": "First, weld the joints that will tend to contract the most.",
+        "B": "First, weld attachments which will restrain the points of maximum contraction.",
+        "C": "Make a weld across an unwelded plate joint in adjoining members.",
+        "D": "Each successive welded part should be restrained to lock in stresses and avoid cracking."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e9-q27",
+      "question": "In certain circumstances, weldments are preheated before each pass to _____.",
+      "options": {
+        "A": "reduce internal stresses",
+        "B": "increase the temperature gradients in the weld areas",
+        "C": "allow the user the use of smaller welding rods",
+        "D": "eliminate the need for post heating"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e9-q28",
+      "question": "Excessive lube oil consumption by a reciprocating air compressor can be caused by _____.",
+      "options": {
+        "A": "carrying the oil level higher than normal",
+        "B": "increasing the operating pressure differential",
+        "C": "using oil having an excessive viscosity",
+        "D": "intercooler or aftercooler leaks"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e9-q29",
+      "question": "When welding or burning with an oxy‐acetylene torch, _____.",
+      "options": {
+        "A": "never allow more than 15 PSIG pressure in the acetylene hose",
+        "B": "it is important to remember that the oxygen cylinder and hose thread connections are left handed",
+        "C": "never allow more than 10 PSIG pressure in the oxygen hose",
+        "D": "it is important to remember that the acetylene hose thread connections are right handed"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e9-q30",
+      "question": "If an electric motor driven air compressor fails to start, it may be due to a _____.",
+      "options": {
+        "A": "tripped overload relay",
+        "B": "leaking discharge valve",
+        "C": "jammed suction valve",
+        "D": "broken discharge unloader"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e9-q31",
+      "question": "The loss of a diesel engine cylinder air charge through leaky valves, pistons rings, worn or scored liners, would be indicated by which of the following sets of exhaust of conditions?",
+      "options": {
+        "A": "Low compression pressure and high exhaust temperature",
+        "B": "Low firing pressure and high mean effective pressure",
+        "C": "Low compression pressure and low exhaust temperature",
+        "D": "Low firing pressure and low exhaust temperature"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e9-q32",
+      "question": "4/3 Way valve is a type of directional valve with ___________ .",
+      "options": {
+        "A": "4 ports and 3 positions",
+        "B": "4 positions and 3 ports",
+        "C": "4 positions and 3 method of operation",
+        "D": "2 ports and 3 positions"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e9-q33",
+      "question": "A welding procedure used for joining dissimilar metals used in the construction of a MODU would be recorded in the",
+      "options": {
+        "A": "welding plan",
+        "B": "ASTM specifications",
+        "C": "construction portfolio",
+        "D": "Coast Guard file"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e9-q34",
+      "question": "Which of the following will speed up the recovery process when performing maintenance on a refrigeration system _______?",
+      "options": {
+        "A": "chilling the recovery vessel and heating the appliance",
+        "B": "chilling the recovery vessel only",
+        "C": "heating the appliance only",
+        "D": "close the cooling water valve of condenser"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e9-q35",
+      "question": "An aligning punch is used to_______________.",
+      "options": {
+        "A": "line up corresponding holes in adjacent parts",
+        "B": "completely loosen a jammed bolt",
+        "C": "mark centers and lines in layout work",
+        "D": "make a starting mark for a drill"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e9-q36",
+      "question": "What factors shorten the life of valve springs?",
+      "options": {
+        "A": "Fatigue and compression",
+        "B": "Corrosion and fatigue",
+        "C": "Compression and corrosion",
+        "D": "Misalignment and compression"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e9-q37",
+      "question": "Which of the fittings listed should be used for the installation of piping to permit removal of the pump for servicing?",
+      "options": {
+        "A": "Union",
+        "B": "Coupling",
+        "C": "Quick disconnect",
+        "D": "Nipple"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e9-q38",
+      "question": "Expansion valve maintenance should include which of the following procedures?",
+      "options": {
+        "A": "Ensuring that the thermal bulb is in good contact with the suction line.",
+        "B": "lapping the seat",
+        "C": "clean the seat with abrasive",
+        "D": "heat up the expansion valve"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e9-q39",
+      "question": "A dial indicator is used to measure________.",
+      "options": {
+        "A": "shaft eccentricity",
+        "B": "positive readings only",
+        "C": "scribed layout lines on vertical surfaces",
+        "D": "torque of a shaft"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e9-q40",
+      "question": "Important check to be done during overhauling of the pump is the______.",
+      "options": {
+        "A": "wear ring clearance against impeller",
+        "B": "pump shaft condition",
+        "C": "mechanical seal condition",
+        "D": "impeller condition"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e9-q41",
+      "question": "An oil film of a lubricant is affected by the______.",
+      "options": {
+        "A": "working temperature of the engine",
+        "B": "thinner grade of oil",
+        "C": "excessive \"drag\" of the moving parts of the engine",
+        "D": "thicker grade of oil"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e9-q42",
+      "question": "Engine operating conditions may be indicated by the color of the exhaust smoke. Black smoke could indicate ________.",
+      "options": {
+        "A": "an overloaded engine",
+        "B": "an insufficient speed droop setting",
+        "C": "clogged drain holes in the oil control rings",
+        "D": "complete combustion"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e9-q43",
+      "question": "A reciprocating air compressor is running roughly and vibrating excessively, indicating that the _____.",
+      "options": {
+        "A": "foundation bolts are loose",
+        "B": "compressor is overloaded",
+        "C": "motor is overloaded",
+        "D": "belts are too tight"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e9-q44",
+      "question": "When arc welding, the flux that covers the electrode is used to _____.",
+      "options": {
+        "A": "reduce oxidation",
+        "B": "control penetration",
+        "C": "reduce metal fatigue and warpage",
+        "D": "increase heat transfer"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e9-q45",
+      "question": "In order to minimize distortion in a weldment due to shrinkage, you should _____. I. use intermittent welds rather than continuous welds wherever possible II. make fewer passes with large electrodes as opposed to many passes with small electrodes III. use",
+      "options": {
+        "A": "I, II & III",
+        "B": "I only",
+        "C": "I & II",
+        "D": "II & III"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e9-q46",
+      "question": "A flare‐type tubing connector is used in the hydraulic hatch‐cover system and has developed a slight leak. To stop the leak you should __________.",
+      "options": {
+        "A": "shut down the power unit and use two wrenches to avoid damaging the tubing when tightening",
+        "B": "keep the system in operation and tighten the flare nut",
+        "C": "replace both the tubing sections and the fitting",
+        "D": "stop the system and use only one wrench to tighten the flare nut"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e9-q47",
+      "question": "If the electric motor driving an air compressor fails to start, the cause may be a _____.",
+      "options": {
+        "A": "tripped circuit breaker",
+        "B": "leaking unloader",
+        "C": "control line leak",
+        "D": "defective pop valve"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e9-q48",
+      "question": "The nut of the bowl assembly is confirmed tight___________.",
+      "options": {
+        "A": "when marks on the body and nut are aligned",
+        "B": "by a torque wrench",
+        "C": "when the nut is no longer move after several hammer blows",
+        "D": "by hand only"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e9-q49",
+      "question": "The size of flexible hose used in a hydraulic system is indicated by______________.",
+      "options": {
+        "A": "the numerical designation found on the 'skin' of the hose",
+        "B": "a color code on the armor",
+        "C": "the thickness of the tube wall",
+        "D": "the inside diameter of the tube"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e9-q50",
+      "question": "Good maintenance is decisive and best be achieved in the engine room if there is________________.",
+      "options": {
+        "A": "high degree of safety",
+        "B": "all engine personnel are present",
+        "C": "natural routine work",
+        "D": "maintenance work"
+      },
+      "correctOptionId": "A"
+    }
+  ]
+}

@@ -1,0 +1,558 @@
+{
+  "id": "e7",
+  "title": "STO Engine Competency 7",
+  "source": "University of Cebu-METC - Engine",
+  "questionCount": 50,
+  "questions": [
+    {
+      "id": "e7-q01",
+      "question": "A solid‐state circuit is inoperative; the first action that should be taken is to_______.",
+      "options": {
+        "A": "check the DC supply voltage",
+        "B": "wiggle all the components to check for loose connections",
+        "C": "check all the resistors",
+        "D": "change all transistors"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e7-q02",
+      "question": "When troubleshooting an electronic circuit, a cold solder joint can be located with the aid of an ohmmeter. Once the problem has been located, you should______.",
+      "options": {
+        "A": "reheat connection with a soldering tool and recheck with an ohmmeter",
+        "B": "do nothing as this is the normal condition",
+        "C": "reheat the circuit in an oven to an even temperature and recheck with an ohmmeter",
+        "D": "reheat the connection with a match and recheck with an ohmmeter"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e7-q03",
+      "question": "When a nickel‐cadmium battery begins gassing while connected to the battery charging circuit, you should____.",
+      "options": {
+        "A": "do nothing as this is a normal condition when charging",
+        "B": "add distilled water to each cell to increase the specific gravity of the electrolyte",
+        "C": "add potassium hydroxide to each cell to reduce the specific gravity of the electrolyte",
+        "D": "increase the charging rate"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e7-q04",
+      "question": "Four lamps are connected in parallel in a single circuit. If one of the lamp burns out, the others will _____.",
+      "options": {
+        "A": "burn with their original intensities",
+        "B": "all go out",
+        "C": "become dimmer",
+        "D": "become brighter"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e7-q05",
+      "question": "When charging lead‐acid batteries the charging rate should be reduced as the battery nears its full charge to ____.",
+      "options": {
+        "A": "prevent damaging battery plates",
+        "B": "allow equalization of cell voltages",
+        "C": "reduce lead sulfate deposits",
+        "D": "increase lead peroxide formation"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e7-q06",
+      "question": "If you disconnect and arrange both ends of a three conductor cable, without any contact between the individual conductors. A low ohmic value between the ends of a single conductor would indicate _____.",
+      "options": {
+        "A": "continuity of the conductor",
+        "B": "an infinite resistance",
+        "C": "the presence of a partial ground",
+        "D": "that the conductor is not circuit"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e7-q07",
+      "question": "The proper way to apply plastic electrical tape to an electric cable splice is to______.",
+      "options": {
+        "A": "wind the tape so that each turn overlaps the turn before it",
+        "B": "apply tape to the braided cover, but avoid touching it",
+        "C": "apply the tape in one non ‐overlapping layer only",
+        "D": "heat the tape with a soldering iron for good bonding"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e7-q08",
+      "question": "If violent gassing occurs when a lead‐acid storage battery is first placed on charge, the ____.",
+      "options": {
+        "A": "charging rate is too high",
+        "B": "battery must be given an emergency charge",
+        "C": "charging rate is too low",
+        "D": "specific gravity of the electrolyte solution is too low"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e7-q09",
+      "question": "When a lead‐acid battery begins gassing freely while receiving a normal charge, the charging should ____",
+      "options": {
+        "A": "be decreased",
+        "B": "be increased",
+        "C": "remain unchanged",
+        "D": "shut off"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e7-q10",
+      "question": "Maintenance of alkaline batteries should include_____.",
+      "options": {
+        "A": "making certain connections are tight and clean",
+        "B": "checking the electrolyte weekly using a hydrometer",
+        "C": "replacing the electrolyte every 5 years",
+        "D": "top off with sulfuric acid as needed"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e7-q11",
+      "question": "Air gap readings should be periodically taken for electrical generation equipment. The best tool to use to take these measurements is a ____.",
+      "options": {
+        "A": "tapered, long blade gage",
+        "B": "cloth (non‐metallic) tape measure",
+        "C": "dial indicator",
+        "D": "inside micrometer"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e7-q12",
+      "question": "Which of the following statements is true concerning the cleaning of electrical contacts?",
+      "options": {
+        "A": "Delicate parts should be cleaned with a brush and an approved safety solvent.",
+        "B": "Compressed air should be used to blow out metallic dust.",
+        "C": "Magnetic brushes should be used to remove metallic dust.",
+        "D": "The contact surfaces should be greased to increase contact resistance."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e7-q13",
+      "question": "Air gap readings should be taken periodically on electrical generation equipment to ___.",
+      "options": {
+        "A": "determine the condition of the bearings",
+        "B": "determine the amount of varnish that can be applied to correct insulation problems",
+        "C": "provide for the correct proper tightening of the field coil bolts and correct lateral adjustment of the field coils",
+        "D": "increase machine efficiency"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e7-q14",
+      "question": "Which of the following statements best describes the material known as varnished cambric?",
+      "options": {
+        "A": "Cotton cloth coated with insulating varnish.",
+        "B": "Felted asbestos sealed with varnish.",
+        "C": "Rubber insulation coated with a layer of tin.",
+        "D": "Paper impregnated with mineral oil, specially wrapped with nonmetallic tape, and coated with varnish."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e7-q15",
+      "question": "Which of the following methods should be used to dress the face of silver‐plated contacts?",
+      "options": {
+        "A": "Sanding with 0000 sandpaper",
+        "B": "Filing",
+        "C": "Burnishing",
+        "D": "All of the above are correct."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e7-q16",
+      "question": "Which of the following materials is recommended for finishing the slip rings after grinding or turning?",
+      "options": {
+        "A": "crocus cloth",
+        "B": "grade 00 sandpaper",
+        "C": "canvas wiper",
+        "D": "smooth file"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e7-q17",
+      "question": "If a small motor has been immersed in salt water, it should be ___. I. Thoroughly rinsed in fresh water and completely dried II. Initially started with reduced voltage",
+      "options": {
+        "A": "both I and II",
+        "B": "I only",
+        "C": "II only",
+        "D": "neither I nor II"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e7-q18",
+      "question": "When shipboard electrical distribution circuits are connected in parallel, additional parallel circuits will cause the total circuit resistance to ____.",
+      "options": {
+        "A": "decrease, causing an increase in the line current",
+        "B": "increase, causing a drop in the line current",
+        "C": "increase, causing a decrease in the line voltage",
+        "D": "decrease, causing an increase in the line voltage"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e7-q19",
+      "question": "Which of the following problems is indicated if lead‐acid battery begins to gas violently when it is first placed on charge?",
+      "options": {
+        "A": "An excessive charging rate is being applied to the battery",
+        "B": "insufficient compartment ventilation is being provided",
+        "C": "a short circuit exists in one of the battery cells",
+        "D": "The battery is undergoing its normal charging rate"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e7-q20",
+      "question": "When a replacing a fuse with one of a higher rating than the original, which of the following is true?",
+      "options": {
+        "A": "It endangers the apparatus it is supposed to protect",
+        "B": "It reduces the possibility of short circuits",
+        "C": "It increases the efficiency of the equipment by allowing more current to be used",
+        "D": "It creates a larger voltage drop in the circuit being protected"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e7-q21",
+      "question": "If an alternator is to be inactive for a considerable period of time, which of the following action should be taken?",
+      "options": {
+        "A": "The brushed should be lifted off the slip rings to prevent pitting of the metal by electrolytic action",
+        "B": "It should be disconnected from the prime mover and raised off its bearing supports",
+        "C": "Insulation resistance readings should be taken weekly to ensure resistance is not deteriorating",
+        "D": "The windings and collector rings should be protected with a thin coat of grease or oil"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e7-q22",
+      "question": "Proper storage battery maintenance includes ____.",
+      "options": {
+        "A": "keeping connections light and casing surface clean",
+        "B": "making sure electrolyte level is below the separator plates",
+        "C": "insulating the terminals with naval jelly",
+        "D": "maintaining a high charging rate at all time"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e7-q23",
+      "question": "When a nickel‐cadmium battery begins gassing while connected to the battery charging circuit, you should____.",
+      "options": {
+        "A": "do nothing as this is a normal condition when charging",
+        "B": "add distilled water to each cell to increase the specific gravity of the electrolyte",
+        "C": "add potassium hydroxide to each cell to reduce the specific gravity of the electrolyte",
+        "D": "increase the charging rate"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e7-q24",
+      "question": "Four lamps are connected in parallel in a single circuit. If one of the lamp burns out, the others will _____.",
+      "options": {
+        "A": "burn with their original intensities",
+        "B": "all go out",
+        "C": "become dimmer",
+        "D": "become brighter"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e7-q25",
+      "question": "When charging lead‐acid batteries the charging rate should be reduced as the battery nears its full charge to ____.",
+      "options": {
+        "A": "prevent damaging battery plates",
+        "B": "allow equalization of cell voltages",
+        "C": "reduce lead sulfate deposits",
+        "D": "increase lead peroxide formation"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e7-q26",
+      "question": "If you disconnect and arrange both ends of a three conductor cable, without any contact between the individual conductors. A low ohmic value between the ends of a single conductor would indicate _____.",
+      "options": {
+        "A": "continuity of the conductor",
+        "B": "an infinite resistance",
+        "C": "the presence of a partial ground",
+        "D": "that the conductor is not circuit"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e7-q27",
+      "question": "The proper way to apply plastic electrical tape to an electric cable splice is to______.",
+      "options": {
+        "A": "wind the tape so that each turn overlaps the turn before it",
+        "B": "apply tape to the braided cover, but avoid touching it",
+        "C": "apply the tape in one non ‐overlapping layer only",
+        "D": "heat the tape with a soldering iron for good bonding"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e7-q28",
+      "question": "Regarding battery charging rooms, ventilation should be provided __________.",
+      "options": {
+        "A": "at the highest point of the room",
+        "B": "at the lowest point of the room",
+        "C": "horizontally near the batteries",
+        "D": "only when charging is in progress"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e7-q29",
+      "question": "If violent gassing occurs when a lead‐acid storage battery is first placed on charge, the ____.",
+      "options": {
+        "A": "charging rate is too high",
+        "B": "battery must be given an emergency charge",
+        "C": "charging rate is too low",
+        "D": "specific gravity of the electrolyte solution is too low"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e7-q30",
+      "question": "When a lead‐acid battery begins gassing freely while receiving a normal charge, the charging should ____",
+      "options": {
+        "A": "be decreased",
+        "B": "be increased",
+        "C": "remain unchanged",
+        "D": "shut off"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e7-q31",
+      "question": "Maintenance of alkaline batteries should include_____.",
+      "options": {
+        "A": "making certain connections are tight and clean",
+        "B": "checking the electrolyte weekly using a hydrometer",
+        "C": "replacing the electrolyte every 5 years",
+        "D": "top off with sulfuric acid as needed"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e7-q32",
+      "question": "Air gap readings should be periodically taken for electrical generation equipment. The best tool to use to take these measurements is a ____.",
+      "options": {
+        "A": "tapered, long blade gage",
+        "B": "cloth (non‐metallic) tape measure",
+        "C": "dial indicator",
+        "D": "inside micrometer"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e7-q33",
+      "question": "Which of the following statements is true concerning the cleaning of electrical contacts?",
+      "options": {
+        "A": "Delicate parts should be cleaned with a brush and an approved safety solvent.",
+        "B": "Compressed air should be used to blow out metallic dust.",
+        "C": "Magnetic brushes should be used to remove metallic dust.",
+        "D": "The contact surfaces should be greased to increase contact resistance."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e7-q34",
+      "question": "Air gap readings should be taken periodically on electrical generation equipment to ___.",
+      "options": {
+        "A": "determine the condition of the bearings",
+        "B": "determine the amount of varnish that can be applied to correct insulation problems",
+        "C": "provide for the correct proper tightening of the field coil bolts and correct lateral adjustment of the field coils",
+        "D": "increase machine efficiency"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e7-q35",
+      "question": "A lead‐acid battery is considered fully charged when the ____.",
+      "options": {
+        "A": "specific gravity of all cells reaches the correct value and no longer increases over a period of 1 to 4 hours",
+        "B": "electrolyte gasses freely",
+        "C": "battery charger ammeter indicates a positive reading",
+        "D": "terminal voltage reaches a constant value at a given temperature"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e7-q36",
+      "question": "Which of the following statements best describes the material known as varnished cambric?",
+      "options": {
+        "A": "Cotton cloth coated with insulating varnish.",
+        "B": "Felted asbestos sealed with varnish.",
+        "C": "Rubber insulation coated with a layer of tin.",
+        "D": "Paper impregnated with mineral oil, specially wrapped with nonmetallic tape, and coated with varnish."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e7-q37",
+      "question": "Which of the following methods should be used to dress the face of silver‐plated contacts?",
+      "options": {
+        "A": "Sanding with 0000 sandpaper",
+        "B": "Filing",
+        "C": "Burnishing",
+        "D": "All of the above are correct."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e7-q38",
+      "question": "Which of the following materials is recommended for finishing the slip rings after grinding or turning?",
+      "options": {
+        "A": "crocus cloth",
+        "B": "grade 00 sandpaper",
+        "C": "canvas wiper",
+        "D": "smooth file"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e7-q39",
+      "question": "Air gap readings should be taken on electrical generation machinery periodically to ___. I. determine the need for cleaning II. check the condition of the bearings",
+      "options": {
+        "A": "both I and II",
+        "B": "I only",
+        "C": "II only",
+        "D": "neither I nor II"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e7-q40",
+      "question": "If a small motor has been immersed in salt water, it should be ___. I. Thoroughly rinsed in fresh water and completely dried II. Initially started with reduced voltage",
+      "options": {
+        "A": "both I and II",
+        "B": "I only",
+        "C": "II only",
+        "D": "neither I nor II"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e7-q41",
+      "question": "When shipboard electrical distribution circuits are connected in parallel, additional parallel circuits will cause the total circuit resistance to ____.",
+      "options": {
+        "A": "decrease, causing an increase in the line current",
+        "B": "increase, causing a drop in the line current",
+        "C": "increase, causing a decrease in the line voltage",
+        "D": "decrease, causing an increase in the line voltage"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e7-q42",
+      "question": "Which of the following problems is indicated if lead‐acid battery begins to gas violently when it is first placed on charge?",
+      "options": {
+        "A": "An excessive charging rate is being applied to the battery",
+        "B": "insufficient compartment ventilation is being provided",
+        "C": "a short circuit exists in one of the battery cells",
+        "D": "The battery is undergoing its normal charging rate"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e7-q43",
+      "question": "When a replacing a fuse with one of a higher rating than the original, which of the following is true?",
+      "options": {
+        "A": "It endangers the apparatus it is supposed to protect",
+        "B": "It reduces the possibility of short circuits",
+        "C": "It increases the efficiency of the equipment by allowing more current to be used",
+        "D": "It creates a larger voltage drop in the circuit being protected"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e7-q44",
+      "question": "If an alternator is to be inactive for a considerable period of time, which of the following action should be taken?",
+      "options": {
+        "A": "The brushed should be lifted off the slip rings to prevent pitting of the metal by electrolytic action",
+        "B": "It should be disconnected from the prime mover and raised off its bearing supports",
+        "C": "Insulation resistance readings should be taken weekly to ensure resistance is not deteriorating",
+        "D": "The windings and collector rings should be protected with a thin coat of grease or oil"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e7-q45",
+      "question": "Proper storage battery maintenance includes ____.",
+      "options": {
+        "A": "keeping connections light and casing surface clean",
+        "B": "making sure electrolyte level is below the separator plates",
+        "C": "insulating the terminals with naval jelly",
+        "D": "maintaining a high charging rate at all time"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e7-q46",
+      "question": "A common type of protective covering used on electrical conductors is _____________.",
+      "options": {
+        "A": "fibrous braid",
+        "B": "plain paper",
+        "C": "silver sheathing",
+        "D": "babbitt sheathing"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e7-q47",
+      "question": "Which of the following statements represents the FIRSTstep in seating new brushes on slip rings?",
+      "options": {
+        "A": "Lay sandpaper between the brush and the slip ring and slide the sandpaper back and forth under the brush.",
+        "B": "Press the brushes against the slip ring with a woodblock.",
+        "C": "Increase brush pressure and run at no load for 3 to 4hours.",
+        "D": "Apply seating compound under the brushes and run atno load for 2 hours."
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e7-q48",
+      "question": "Two contributors of electronic console failures are heat and vibration. To combine some of their effect, preventive maintenance procedures should include ____.",
+      "options": {
+        "A": "periodic changing or cleaning of console ventilation and control room air conditioning filters",
+        "B": "systematic rotation of circuit cards with those from spares to allow component cooling",
+        "C": "daily inspection of console foundation bolts",
+        "D": "all of the above"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e7-q49",
+      "question": "The removal of paint from electrical equipment such as generators, should be cautiously undertaken because ____.",
+      "options": {
+        "A": "the paint dust is composed of abrasive and semi‐conducting materials which impair insulation",
+        "B": "the mechanical shock of paint removal lessens the di‐electric strength of the insulation",
+        "C": "paint dust build up has a tendency to cause corrosion",
+        "D": "phase windings frequently become isolated from each other due to dust interference at the terminals"
+      },
+      "correctOptionId": "A"
+    },
+    {
+      "id": "e7-q50",
+      "question": "When mixing electrolyte, which if the following precautions should always be observed?",
+      "options": {
+        "A": "Add the acid to the water",
+        "B": "Use a heavy duty aluminum pail",
+        "C": "Add the water to the acid",
+        "D": "Mix the solution outdoors"
+      },
+      "correctOptionId": "A"
+    }
+  ]
+}
